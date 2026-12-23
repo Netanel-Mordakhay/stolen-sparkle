@@ -1,0 +1,27 @@
+{
+ "_note": "Foreground silhouettes for the 2.5D screen edges (PixelLab, 2026-12-18). Near-black with a faint rim light; draw large (3-6x), blurred, drifting faster than the world. Trimmed to content.",
+ "fg-branch-leafy": {
+  "file": "fg-branch-leafy.png",
+  "size": [
+   71,
+   100
+  ],
+  "use": "meadow/harbour: leafy branch hanging from the top edge"
+ },
+ "fg-palm-frond": {
+  "file": "fg-palm-frond.png",
+  "size": [
+   140,
+   77
+  ],
+  "use": "dunes: two palm fronds, reach in from a side edge"
+ },
+ "fg-branch-bare": {
+  "file": "fg-branch-bare.png",
+  "size": [
+   99,
+   111
+  ],
+  "use": "tower trail: bare twisted branch with two caught crow feathers, corner piece"
+ }
+}

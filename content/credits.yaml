@@ -1,0 +1,30 @@
+# Credits, shown in Options → Credits. Code owns the format; Assets and Cinematics add the lines
+# (they keep the full list in docs/). CC BY works need: title, author, source, licence.
+# heading: one of music, art, cinematics, sound, fonts, tools, thanks (text in locales/<lang>/menus.yaml credits.sections).
+# Keep it neutral: nothing here may hint at the finale.
+sections:
+  - heading: music
+    lines:
+      - '"Legends of Long Ago" by Eric Matyas, www.soundimage.org (CC BY 3.0)'
+      - '"The Legend Begins" by Eric Matyas, www.soundimage.org (CC BY 3.0)'
+      - 'Town, harbour and route music by Juhani Junkala (CC0)'
+      - '"King''s Feast" by RandomMind (CC0)'
+      - 'Battle and victory music by cynicmusic (CC0)'
+      - 'Battle music: "JRPG Music Pack #5 [Action]" by Juhani Junkala (CC0)'
+      - '"8bit Dungeon Boss" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/'
+  - heading: cinematics
+    lines:
+      - 'Opening narration voice: ElevenLabs'
+      - 'Cinematic stills and clips made with Kling AI'
+  - heading: sound
+    lines:
+      - 'Sound effects by Kenney (kenney.nl), Juhani Junkala and rubberduck (CC0)'
+      - 'Cat sounds from Freesound (CC0): mbpl, sokworks, tbmcqueen, patchytherat, steprock, vrymaa'
+      - 'Character voices: ElevenLabs'
+  - heading: fonts
+    lines:
+      - 'Pixelated Elegance by GGBotNet, Hebrew by Niv Baehr (CC0)'
+      - 'Caveat by The Caveat Project Authors (SIL Open Font License 1.1)'
+#  - heading: music
+#    lines:
+#      - '"Track Title" by Eric Matyas, soundimage.org (CC BY 4.0)'

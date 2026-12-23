@@ -1,0 +1,120 @@
+# The Crow Tower and the Crow King. Story-owned. Text: locales/<lang>/dialogue/crow_tower.yaml
+
+tower_sign:
+  - narrator: sign
+
+# The tower wall: her three notes, stolen back out of Sir Nati's bag and pinned up. One image, one or two lines.
+tower_wall_notes:
+  - narrator: look
+  - nati: robbed
+
+# One small thing from each stop (the hoard on floors 1-2). Code places them.
+hoard_coin:
+  - narrator: look
+  - nati: kiryat_gat
+hoard_candle:
+  - narrator: look
+  - nati: ashdod
+hoard_lanyard:
+  - narrator: look
+  - nati: campus
+hoard_pizza_sign:
+  - narrator: look
+  - nati: be_er_sheva
+hoard_pick:
+  - narrator: look
+  - nati: band
+hoard_clipboard:
+  - narrator: look
+  - fx: grace hide
+  - narrator: shudder
+
+# The laser pointer by the throne (the Red Dot's owner).
+hoard_laser:
+  - narrator: look
+  - fx: linux alert
+  - narrator: turn_on
+  - grace: no
+
+hoard_buttons:
+  - narrator: look
+  - fx: linux crumbs
+  - narrator: eat
+
+hoard_spoons:
+  - narrator: look
+  - fx: grace glow
+  - narrator: spoon
+
+hoard_foil:
+  - narrator: look
+  - cutin: nati_pose
+  - narrator: reflect
+
+hoard_tv:
+  - narrator: look
+  - fx: grace sigh
+  - narrator: show
+
+crown_mirror:
+  - narrator: look
+  - cutin: nati_pose
+  - narrator: pose
+
+crow_king_throne:
+  - narrator: heart_note
+  - card: heart_card
+  - nati: heart_react
+  - card: close
+  - narrator: throne
+  - crow_king: greet
+  - crow_king: vain
+  - nati: demand
+  - crow_king: poem
+  - crow_king: challenge
+  - battle: crow_king_fight
+  - set: crow_king_beaten
+  - goto: crow_king_defeated
+
+crow_king_defeated:
+  - fx: crow_king shake
+  - narrator: sulk
+  - crow_king: confess
+  - crow_king: hands_back
+  - item: shiny_thing
+  - set: got_shiny_thing
+  - crow_king: button
+  - nati: thanks
+  - fx: grace sigh
+  - narrator: sigh
+  - fx: linux crumbs
+  - narrator: snack
+  - fx: nati glow
+  - narrator: leave
+  - set: finale_ready
+
+# Battle-scripted lines (crow_king)
+crow_king_taunt_start:
+  - crow_king: start
+crow_king_taunt_half:
+  - crow_king: half
+crow_king_taunt_low:
+  - crow_king: low
+
+# Second stage (Code-2 wires these in when the second stage exists).
+crow_king_stage2:
+  - narrator: fall
+  - crow_king: fury
+  - narrator: shake
+crow_king_taunt_rage_1:
+  - crow_king: rage
+crow_king_taunt_rage_2:
+  - crow_king: rage
+crow_king_taunt_rage_3:
+  - crow_king: rage
+crow_king_finish:
+  - narrator: finish
+
+# The Crow King standing on the throne (after he is beaten).
+crow_king_after_chat:
+  - crow_king: chat

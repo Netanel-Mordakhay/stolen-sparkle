@@ -1,0 +1,19 @@
+# Area name cards: shown when entering a map. Key: areas.<map_id>.tagline (the name itself is names.map.<id>).
+hadera_hearth:
+  tagline: "Home. The good bed is here."
+meadow_road:
+  tagline: "Everyday Hadera. The pavement is contested."
+gatt_gate:
+  tagline: "Where it all started."
+harbor_road:
+  tagline: "Salt, crates, and a wind with plans."
+port_ashdod_tavern:
+  tagline: "Where the first date was. Wear a coat."
+dusty_dunes:
+  tagline: "Sand, a campus, and a very loud phone."
+pizza_oasis:
+  tagline: "Our Be'er Sheva years. Palms, a pond, a mall, pizza."
+tower_trail:
+  tagline: "Do not look at the red thing."
+crow_tower:
+  tagline: "Every shiny thing you ever lost, in one tower."

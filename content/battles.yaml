@@ -1,0 +1,55 @@
+# foe_hp: this fight's own HP multiplier (else party.yaml foe_hp).
+# Encounters. enemies: fought in order. trainer: npc id (name shown). Winning sets the flag beat_<battle id>.
+
+route_trainer:
+  trainer: bug_kid
+  enemies: [puddle_beetle, grumpy_moth]
+
+# The first fight (Story: home.yaml → water_bowl). Its lesson lines: LESSONS in src/scenes/BattleParty.ts.
+water_bowl_fight:
+  enemies: [water_bowl]
+
+# Round 2: the Red Dot on the Tower Trail (Story: tower_trail.yaml) and the Crow King (Story: crow_tower.yaml).
+red_dot_fight:
+  trainer: red_dot
+  enemies: [red_dot]
+  scripted:
+    red_dot: red_dot_taunt_1
+
+crow_king_fight:
+  trainer: crow_king
+  enemies: [crow_king]
+  foe_hp: 2.9
+  scripted:
+    crow_king: crow_king_taunt_start
+
+# Foes v2 (Story: docs/story/foes-v2.md, "Hand-off"). Started from Story's scripts.
+water_lady_fight:
+  enemies: [water_lady]
+
+night_siren_fight:
+  enemies: [night_siren]
+  foe_hp: 0.8
+  scripted:
+    night_siren: night_siren_scene
+
+gastro_fight:
+  enemies: [manager_gastro]
+  scripted:
+    manager_gastro: gastro_clipboard
+
+volt_boys_fight:
+  trainer: volt_boys
+  enemies: [volt_boys]
+  scripted:
+    volt_boys: volt_boys_swagger
+
+sea_wind_fight:
+  enemies: [freezing_sea_wind]
+  scripted:
+    freezing_sea_wind: sea_wind_howl
+
+exam_week_fight:
+  enemies: [exam_week]
+  scripted:
+    exam_week: exam_week_quiz

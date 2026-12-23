@@ -1,0 +1,200 @@
+{
+ "_notes": {
+  "what": "Crow Tower interior props. Files are tiles/objects/tower-<name>.png. Fields as objects-maps.json: canvas, footprint [x0,y0,x1,y1] (blocking box), origin_px/origin (feet point for y-sorting), cast."
+ },
+ "crow-perch": {
+  "file": "tower-crow-perch.png",
+  "canvas": [
+   24,
+   35
+  ],
+  "origin_px": [
+   12,
+   34
+  ],
+  "origin": [
+   0.5,
+   0.9714
+  ],
+  "cast": "prop",
+  "footprint": [
+   1,
+   26,
+   22,
+   34
+  ],
+  "note": "T-stand perch; a crow-perch creature can sit on top"
+ },
+ "banner": {
+  "file": "tower-banner.png",
+  "canvas": [
+   27,
+   40
+  ],
+  "origin_px": [
+   13,
+   39
+  ],
+  "origin": [
+   0.5,
+   0.975
+  ],
+  "cast": "none",
+  "blocks": false,
+  "note": "wall decal: hang on a wall-front tile, does not block"
+ },
+ "candles": {
+  "file": "tower-candles.png",
+  "canvas": [
+   28,
+   28
+  ],
+  "origin_px": [
+   14,
+   27
+  ],
+  "origin": [
+   0.5,
+   0.9643
+  ],
+  "cast": "prop",
+  "footprint": [
+   1,
+   17,
+   26,
+   27
+  ],
+  "note": "pair with amb-lantern-flame flicker or a light glow in code"
+ },
+ "junk-shelf": {
+  "file": "tower-junk-shelf.png",
+  "canvas": [
+   34,
+   33
+  ],
+  "origin_px": [
+   17,
+   32
+  ],
+  "origin": [
+   0.5,
+   0.9697
+  ],
+  "cast": "prop",
+  "footprint": [
+   1,
+   18,
+   31,
+   32
+  ],
+  "note": "the crows' stolen household junk; good for an inspect line"
+ },
+ "feather-pile": {
+  "file": "tower-feather-pile.png",
+  "canvas": [
+   31,
+   28
+  ],
+  "origin_px": [
+   15,
+   27
+  ],
+  "origin": [
+   0.5,
+   0.9643
+  ],
+  "cast": "none",
+  "blocks": false,
+  "note": "flat floor decor, walk-through"
+ },
+ "broken-chair": {
+  "file": "tower-broken-chair.png",
+  "canvas": [
+   26,
+   30
+  ],
+  "origin_px": [
+   13,
+   29
+  ],
+  "origin": [
+   0.5,
+   0.9667
+  ],
+  "cast": "prop",
+  "footprint": [
+   1,
+   19,
+   24,
+   29
+  ]
+ },
+ "birdcage": {
+  "file": "tower-birdcage.png",
+  "canvas": [
+   27,
+   38
+  ],
+  "origin_px": [
+   13,
+   37
+  ],
+  "origin": [
+   0.5,
+   0.9737
+  ],
+  "cast": "prop",
+  "footprint": [
+   1,
+   27,
+   24,
+   37
+  ],
+  "note": "empty cage with a sock inside"
+ },
+ "sock-pile": {
+  "file": "tower-sock-pile.png",
+  "canvas": [
+   30,
+   29
+  ],
+  "origin_px": [
+   15,
+   28
+  ],
+  "origin": [
+   0.5,
+   0.9655
+  ],
+  "cast": "prop",
+  "footprint": [
+   1,
+   18,
+   28,
+   28
+  ],
+  "note": "stolen single socks; good for an inspect line"
+ },
+ "wall-sconce": {
+  "file": "tower-wall-sconce.png",
+  "canvas": [
+   12,
+   27
+  ],
+  "origin_px": [
+   6,
+   26
+  ],
+  "origin": [
+   0.5,
+   0.963
+  ],
+  "cast": "none",
+  "blocks": false,
+  "flame_anchor_px": [
+   6,
+   0
+  ],
+  "note": "wall decal: hang on a wall-front tile. Put fx/amb-torch on it: its anchor_px (flame base) at flame_anchor_px. Unlit torch drawn, so it also works without the flame."
+ }
+}

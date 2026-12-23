@@ -1,0 +1,140 @@
+# Ambient lines. Keys: ambient.<npc_id>.<a|b|c>: rotate when the NPC is talked to again (after their main script).
+# ambient.passing.<map_id>.<a|b|c>: remarks villagers make near the player (small bubble, no box).
+# No invented facts about real people: only warm, general lines.
+
+natasha:
+  a: "Take care of those cats."
+  b: "Eat something. A knight needs strength."
+  c: "Go on. Don't mind me."
+albert:
+  a: "Steady hands, son."
+  b: "Mind the crow. And the window."
+  c: "Off you go."
+anatoli_bro:
+  a: "Nice cape."
+  b: "Still here?"
+  c: "Good luck. Really."
+fisher:
+  a: "Shh. The fish are thinking."
+  b: "Nothing yet. Nothing ever. Perfect."
+  c: "Kiryat Gat is that way. Fish are that way."
+baker:
+  a: "North! Up the road!"
+  b: "Cinnamon rolls. Three left. Not for crows."
+  c: "Fresh bread! Free for heroes!"
+grandma:
+  a: "Remember: fluffy beats splashy."
+  b: "In my day we fought with spoons."
+  c: "Eat a biscuit."
+bug_kid:
+  a: "Rematch someday!"
+  b: "I'm training my beetle."
+  c: "You were good. For a knight."
+lena:
+  a: "More cake?"
+  b: "Eat, eat. Don't worry about the crow."
+  c: "Come back for dinner."
+anatoli:
+  a: "Harbor Road, past the fountain."
+  b: "Good luck out there, Sir Nati."
+  c: "Mind the wind."
+genia:
+  a: "Sit down. Drink water."
+  b: "Mind the crow."
+  c: "Go catch that bird."
+katia:
+  a: "Go, knight, go!"
+  b: "I believe in you. Loudly."
+  c: "Beat that bird!"
+roei:
+  a: "Any loot?"
+  b: "Remember: always check the corners."
+  c: "Do not skip dialogue."
+omer:
+  a: "Share the snacks. Or don't. The cats will tell me."
+  b: "You've got this. Probably."
+  c: "Hurry up, it's getting late."
+yonatan:
+  a: "Go get him!"
+  b: "We're tuning up."
+  c: "Nice cape. Seriously."
+eli:
+  a: "Break a leg."
+  b: "Sound check in five."
+  c: "The crow's tower is northeast. Up the trail."
+crow_king:
+  a: "Don't tell the other birds."
+  b: "Do you think the crown suits me?"
+  c: "I have another button. Don't ask."
+
+passing:
+  hadera_hearth:
+    a: "Is that a cat on the roof?"
+    b: "Nice cottage. Needs a window."
+    c: "Mind the garden path."
+  meadow_road:
+    a: "Don't step on the cucumbers."
+    b: "Hadera is lovely this time of day."
+    c: "Those e-bikes are a menace."
+  gatt_gate:
+    a: "Lovely fountain, isn't it?"
+    b: "A knight! And two cats!"
+    c: "Careful, the pigeons are judging."
+  harbor_road:
+    a: "Hold onto your chips."
+    b: "The cranes never sleep."
+    c: "Seagull! Seagull! Seagull!"
+  port_ashdod_tavern:
+    a: "The fish is excellent. The wind is not."
+    b: "Nice lanterns. Stand close to one."
+    c: "That is a brave cape for this wind."
+  dusty_dunes:
+    a: "Sand in my sandwich."
+    b: "I saw a mirage. It was a library."
+    c: "Is that a university gate? Out here?"
+  pizza_oasis:
+    a: "That smell. Pizza."
+    b: "Anyone seen my bicycle?"
+    c: "The band is tuning up again."
+  tower_trail:
+    a: "Don't stare at the dot."
+    b: "Tower's close. Be careful."
+    c: "Who put a sign in the middle of the trail?"
+  crow_tower:
+    a: "So many buttons."
+    b: "Careful, it's slippery with feathers."
+    c: "Shiny. Everything is shiny."
+
+# Livelier world: repeat lines.
+laundry_neighbour:
+  a: "That cape needs a wash. I'm just saying."
+  b: "Sheets first. Heroes second."
+street_cat:
+  a: "(The street cat has seen everything. It is not impressed.)"
+pizza_courier:
+  a: "Left at the big tree, they said. There are forty big trees."
+pizza_courier_oasis:
+  a: "Cold pizza is still pizza. That is my motto now."
+backgammon_a:
+  a: "Your move. No, wait. Mine."
+backgammon_b:
+  a: "Look at the board. Still."
+matkot_a:
+  a: "Tok."
+  b: "Tok."
+matkot_b:
+  a: "Tok."
+  b: "Tok."
+gull:
+  a: "Squawk."
+  b: "Squawk. (Eight to seven.)"
+camel:
+  a: "Still here. Still not blocking."
+camel_trail:
+  a: "Tell it to the pigeon."
+sleeping_student:
+  a: "...zzz..."
+trolley_grandma:
+  a: "Move aside, dear. The trolley is old and in a hurry."
+lost_tourist:
+  a: "The sea is up there. No? Down? My map says up."

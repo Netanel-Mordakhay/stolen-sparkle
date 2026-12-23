@@ -1,0 +1,206 @@
+{
+ "cottage": {
+  "canvas": [
+   94,
+   103
+  ],
+  "split_row": 52,
+  "footprint": [
+   3,
+   53,
+   91,
+   89
+  ],
+  "origin_px": [
+   47,
+   89
+  ],
+  "origin": [
+   0.5,
+   0.8641
+  ],
+  "cast": "wall"
+ },
+ "tree": {
+  "canvas": [
+   36,
+   50
+  ],
+  "split_row": 36,
+  "footprint": [
+   10,
+   40,
+   26,
+   48
+  ],
+  "origin_px": [
+   18,
+   48
+  ],
+  "origin": [
+   0.5,
+   0.96
+  ],
+  "cast": "tree"
+ },
+ "fence": {
+  "canvas": [
+   62,
+   19
+  ],
+  "footprint": [
+   1,
+   5,
+   61,
+   17
+  ],
+  "origin_px": [
+   31,
+   17
+  ],
+  "origin": [
+   0.5,
+   0.8947
+  ],
+  "cast": "prop"
+ },
+ "sign": {
+  "canvas": [
+   16,
+   22
+  ],
+  "footprint": [
+   2,
+   12,
+   14,
+   20
+  ],
+  "origin_px": [
+   8,
+   20
+  ],
+  "origin": [
+   0.5,
+   0.9091
+  ],
+  "cast": "prop"
+ },
+ "flowers": {
+  "canvas": [
+   19,
+   18
+  ],
+  "footprint": null,
+  "origin_px": [
+   9,
+   18
+  ],
+  "origin": [
+   0.5,
+   1.0
+  ],
+  "cast": "none"
+ },
+ "_notes": {
+  "sort": "y-sort each object by its origin y (feet line); draw <name>-above over the player only when splitting into tiles; with y-sorted whole sprites, <name>.png alone is enough.",
+  "cottage_door": "door at the footprint bottom centre; warp trigger just below origin.",
+  "flowers": "walkable decor, no footprint",
+  "new_objects": "arch-gate has two footprints (pillars); walk through the middle, draw arch-gate-above over the player. Doors: harbour-house and adobe-house at the bottom centre."
+ },
+ "arch-gate": {
+  "canvas": [
+   103,
+   98
+  ],
+  "split_row": 22,
+  "footprint": [
+   [
+    11,
+    26,
+    33,
+    93
+   ],
+   [
+    69,
+    26,
+    91,
+    93
+   ]
+  ],
+  "origin_px": [
+   51,
+   93
+  ],
+  "origin": [
+   0.5,
+   0.949
+  ],
+  "cast": "wall"
+ },
+ "tree-tall": {
+  "canvas": [
+   92,
+   106
+  ],
+  "split_row": 80,
+  "footprint": [
+   34,
+   87,
+   58,
+   101
+  ],
+  "origin_px": [
+   46,
+   101
+  ],
+  "origin": [
+   0.5,
+   0.9528
+  ],
+  "cast": "tree"
+ },
+ "harbour-house": {
+  "canvas": [
+   104,
+   100
+  ],
+  "split_row": 64,
+  "footprint": [
+   13,
+   64,
+   92,
+   89
+  ],
+  "origin_px": [
+   52,
+   89
+  ],
+  "origin": [
+   0.5,
+   0.89
+  ],
+  "cast": "wall"
+ },
+ "adobe-house": {
+  "canvas": [
+   90,
+   91
+  ],
+  "split_row": 50,
+  "footprint": [
+   18,
+   50,
+   72,
+   80
+  ],
+  "origin_px": [
+   45,
+   80
+  ],
+  "origin": [
+   0.5,
+   0.8791
+  ],
+  "cast": "wall"
+ }
+}

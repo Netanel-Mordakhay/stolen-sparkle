@@ -1,0 +1,97 @@
+# Menu text. Keys are used by the game as menus.<path>, e.g. menus.title.new_game.
+
+title:
+  logo_text: Stolen Sparkle       # placeholder until the logo image arrives
+  new_game: New Game
+  new_game_sure: "Start over? Press again"
+  # There is a save this version can't open: it is kept aside, and a new game starts.
+  new_game_old: "Old save kept. Press again"
+  continue: Continue
+  how_to: How to Play
+  memories: Memories
+  options: Options
+
+options:
+  heading: Options
+  music: Music
+  sfx: Sound effects
+  text_speed: Text speed
+  fullscreen: Fullscreen
+  language: Language
+  credits: Credits
+  back: Back
+  row: "{label}   {value}"          # how a setting and its value are shown together
+  percent: "{n}%"
+  "on": On
+  "off": Off
+  speeds:
+    slow: Slow
+    normal: Normal
+    fast: Fast
+
+pause:
+  heading: Paused
+  memories: "Memories {found}/{total}"
+  resume: Keep going
+  how_to: How to play
+  title: Return to title
+  title_sure: "Leave? Press again"
+  saved: Your progress is saved.
+  snack: Snack for the cats
+
+# The memory album (src/scenes/Album.ts).
+album:
+  title: Memories
+  count: "{found} of {total}"
+  empty: An empty frame
+  hint: More memories are waiting along the road.
+  back: Back
+
+# The "How to Play" page (src/scenes/HowTo.ts).
+howto:
+  heading: How to Play
+  back: Back
+  in_use: "● In use"
+  connected: "● Connected"
+  or: "{first} or {last}"
+  tabs:
+    keys: Keyboard
+    pad: Controller
+    touch: Touch
+  use:
+    move: Move
+    run: Run
+    a: Talk / OK
+    b: Back
+    snack: Feed the cats
+    map: Map
+    menu: Pause
+    auto: Auto-fight
+  # Names for keys that aren't a single letter (a key with no name here isn't shown).
+  keys:
+    move: WASD or arrows
+    Enter: Enter
+    Space: Space
+    Escape: Esc
+  # How to run: the button is held.
+  run:
+    keys: Hold Shift
+    pad: Hold LT or RT
+    touch: Stick all the way
+  hint:
+    keys: Hold Back to hurry the text and the fights.
+    pad: Hold Back to hurry the text and the fights.
+    touch: Tap anywhere to read on. Tap a choice to pick it.
+
+credits:
+  heading: Credits
+  none: Credits will appear here.
+  hint: "↑ ↓ to scroll"
+  sections:
+    music: Music
+    art: Art
+    cinematics: Cinematics
+    sound: Sound effects
+    fonts: Fonts
+    tools: Made with
+    thanks: Thanks

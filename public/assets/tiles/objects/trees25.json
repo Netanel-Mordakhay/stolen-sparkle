@@ -1,0 +1,88 @@
+{
+ "tree": {
+  "trunk": "t25-tree-trunk.png",
+  "crown": "t25-tree-crown.png",
+  "canvas": [
+   36,
+   50
+  ],
+  "crown_bbox": [
+   0,
+   0,
+   36,
+   37
+  ],
+  "crown_pivot_px": [
+   18,
+   35
+  ]
+ },
+ "tree-tall": {
+  "trunk": "t25-tree-tall-trunk.png",
+  "crown": "t25-tree-tall-crown.png",
+  "canvas": [
+   92,
+   106
+  ],
+  "crown_bbox": [
+   0,
+   0,
+   92,
+   80
+  ],
+  "crown_pivot_px": [
+   46,
+   78
+  ]
+ },
+ "fruit-tree": {
+  "trunk": "t25-fruit-tree-trunk.png",
+  "crown": "t25-fruit-tree-crown.png",
+  "canvas": [
+   34,
+   39
+  ],
+  "crown_bbox": [
+   0,
+   0,
+   34,
+   33
+  ],
+  "crown_pivot_px": [
+   17,
+   31
+  ]
+ },
+ "palm": {
+  "trunk": "t25-palm-trunk.png",
+  "crown": "t25-palm-crown.png",
+  "canvas": [
+   34,
+   53
+  ],
+  "crown_bbox": [
+   0,
+   0,
+   34,
+   28
+  ],
+  "crown_pivot_px": [
+   17,
+   26
+  ]
+ },
+ "gnarled-tree": {
+  "trunk": "t25-gnarled-tree-trunk.png",
+  "crown": "t25-gnarled-tree-crown.png",
+  "canvas": [
+   50,
+   60
+  ],
+  "crown_pivot_px": [
+   25,
+   58
+  ],
+  "note": "leaf clumps on branch tips: sway the crown only 1 px, pivot at the foot"
+ },
+ "_note": "2.5D trees: trunk + crown on the same canvas and origin as the flat tree (gnarled-tree is new: origin = bottom centre of its canvas). Sway the crown around crown_pivot_px (a skew or a 1-2 px shift); the trunk is painted up under the crown so nothing shows through. <part>_n.png = normal maps (opengl)."
+}

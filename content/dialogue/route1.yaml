@@ -1,0 +1,74 @@
+# The streets of Hadera (map id meadow_road; the old name is gone from the game). Story-owned. Text: locales/<lang>/dialogue/route1.yaml
+# Round 3: Omer lives here (gives snacks); the Volt Boys block the way out of town. Gastro, the phone and Exam Week moved away.
+
+route1_sign:
+  - narrator: sign
+
+pond_sign:
+  - narrator: sign
+
+cucumber_patch:
+  - narrator: look
+  - fx: grace alert
+  - fx: grace hop
+  - cutin: grace_jump
+  - narrator: nope
+  - fx: linux hop
+  - narrator: sniff
+  - narrator: leave
+
+pond_fisher_talk:
+  - if: fisher_met
+    then: fisher_again
+  - fisher: hello
+  - nati: bird
+  - fisher: saw
+  - fisher: types_hint
+  - set: fisher_met
+
+fisher_again:
+  - fisher: again
+
+# Omer, his best friend, is out for a walk. He gives snacks (flag omer_snacks: Code adds +1 to the Snack bag).
+omer_talk:
+  - if: omer_met
+    then: omer_again
+  - omer: hello
+  - nati: ask
+  - omer: tease
+  - omer: snacks
+  - nati: thanks
+  - omer: cover
+  - set: omer_snacks
+  - set: omer_met
+
+omer_again:
+  - omer: again
+
+# The Volt Boys: a challenger with a comic setup. They block the way out of town.
+volt_boys_spotted:
+  - narrator: silent
+  - fx: screen notes
+  - nati: groan
+  - fx: linux hide
+  - cutin: linux_hide
+  - narrator: linux_hides
+  - volt_boys: challenge
+  - nati: step_up
+  - battle: volt_boys_fight
+  - set: volt_boys_beaten
+  - goto: volt_boys_after
+
+volt_boys_after:
+  - volt_boys: after
+  - volt_boys: sorry
+  - fx: linux hop
+  - narrator: peek
+
+# Battle-scripted
+volt_boys_swagger:
+  - narrator: pose
+  - volt_boys: brake
+
+pizza_courier_talk:
+  - pizza_courier: hello

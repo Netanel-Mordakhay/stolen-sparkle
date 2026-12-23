@@ -1,0 +1,47 @@
+# English text for Kiryat Gat.
+
+gate_sign:
+  sign: "KIRYAT GAT. Population: friendly. Please use the gate. We insist."
+
+fountain:
+  look: "A big, round fountain in the middle of the square. Pigeons stand about like tiny, judgemental mayors."
+  water: "Linux stares at the water. Linux tilts his head. Linux is seriously considering it."
+  no: "Grace gives him a look. Linux changes his mind."
+
+meeting_bench:
+  look: "Kiryat Gat. The square, the fountain, the streets. Nothing special at first glance."
+  smile: "Sir Nati stops walking. This is the town where it started. For a moment he forgets about the crow."
+  knowing: "Grace looks around the square. Then at Sir Nati. Then, very slightly, purrs."
+  # NOTE: a real detail of where they first met goes here later (ask Netanel).
+
+meeting_bench_again:
+  again: "Kiryat Gat. Where a very good day began."
+
+lena_talk:
+  hello: "Sir Nati! Cats! Over here, quick, before the food gets cold."
+  too_thin: "Look at you, all that armour. Sit, sit."
+  no_time: "Lena, a crow stole my... a crow took something very important. I can't stay."
+  eat: "Then eat fast. Cake for the knight, fish for Grace, and something loud and crunchy for Linux."
+  fed: "The whole party is fed and happy. Linux has finished before the plates landed."
+  cats: "Take care of those two. And of yourself. Come back for dinner."
+
+lena_again:
+  again: "Back so soon? Eat first. Chase crows after."
+
+anatoli_talk:
+  hello: "Sir Nati! My boy! A hero at my gate!"
+  name: "Anatoli! Always good to see you."
+  bird: "Have you seen a black bird with a tiny crown?"
+  saw: "Seen him? He flew over the square at breakfast, scattering poetry. A pigeon fainted."
+  harbor: "He flew off toward the harbor, along Harbor Road. The sea is that way."
+
+anatoli_again:
+  again: "Harbor Road, past the fountain. Mind the wind. It gets colder the closer you get."
+
+backgammon_a_talk:
+  hello: "I am winning. Look at the board."
+  board: "The board has not changed since you last looked. It will not change before you leave."
+
+backgammon_b_talk:
+  hello: "Same game since 1987. He is still losing."
+  board: "The board has not changed since you last looked. It will not change before you leave."

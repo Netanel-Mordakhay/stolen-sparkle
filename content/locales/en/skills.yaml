@@ -1,0 +1,51 @@
+# Party skills (round 2 battle: each fighter has Attack / Skills / Snack / Guard).
+# Keys: skills.<id>.name / .desc / .use   (.use = optional custom line instead of "{user} used {move}!"; {user} and {target} are filled in)
+# Types and numbers are Code's; types listed in docs/story/battle-text.md.
+
+# Sir Nati
+heroic_lunge:
+  name: Heroic Lunge
+  desc: A lunge so dramatic the cape does half the damage.
+  use: "Sir Nati lunges! The cape billows. {target} is very impressed."
+canteen_splash:
+  name: Canteen Splash
+  desc: Sir Nati's water canteen. Finally useful.
+  use: "Sir Nati unscrews his canteen and flings it. SPLOSH."
+  use_2: "Sir Nati flings the canteen. Water, and a lot of confidence."
+  use_3: "SPLOSH! Sir Nati would like the canteen back."
+dramatic_speech:
+  name: Dramatic Speech
+  desc: So long and so moving that the enemy loses the will to hit hard.
+  use: "Sir Nati clears his throat. 'Friends. Foes. Pigeons. Hear me…'"
+
+# Grace
+precise_swipe:
+  name: Precise Swipe
+  desc: One paw. One swipe. No wasted effort.
+  use: "Grace stretches out one paw. Swipe. Back to looking calm."
+  use_2: "Grace's paw flicks out. One swipe. Done."
+  use_3: "Grace swipes once, then checks her claws."
+fluff_up:
+  name: Fluff Up
+  desc: Grace becomes twice her size. Physics disagrees.
+  use: "Grace fluffs up into a very soft, very angry cloud."
+judging_stare:
+  name: Judging Stare
+  desc: The enemy suddenly questions all its choices.
+  use: "Grace looks at {target}. Just looks. For a long time."
+
+# Linux
+pounce:
+  name: Pounce
+  desc: Wiggle, wiggle, wiggle… JUMP.
+  use: "Linux wiggles his whole back end. Wiggle, wiggle… JUMP!"
+water_bowl_tip:
+  name: Water Bowl Tip
+  desc: Linux tips the water bowl. On purpose. Probably.
+  use: "Linux knocks the water bowl over. He was not even thirsty."
+  use_2: "Linux shoves the bowl. Water everywhere. He looks proud."
+  use_3: "Linux taps the bowl, listens to it slosh, and taps harder."
+loud_meow:
+  name: Loud Meow
+  desc: At a volume no small cat should be able to make.
+  use: "Linux takes a very deep breath…"

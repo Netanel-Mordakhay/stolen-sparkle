@@ -1,0 +1,33 @@
+# Placeholder lines for the test town. Story replaces these with the real script.
+
+town_sign:
+  text: "TESTVILLE — Population: small. Cats: plenty."
+
+door_locked:
+  locked: The door is locked. A note says "Back in 5 minutes."
+
+baker_intro:
+  hello: Oh! A knight! And… two cats?
+  bird: Good baker! Did a large, rude bird fly past here?
+  crown: Fly past? He landed on my counter and stole a cinnamon roll. Wore a tiny crown, too.
+  mrrp: Mrrp.
+  ask_where: Which way did he go?
+  ask_bread: Is there any cinnamon roll left?
+
+baker_where:
+  north: North, up the road. He was laughing the whole way.
+  sigh: "Grace sighs the sigh of a cat who knew this would happen."
+
+baker_bread:
+  bread: Not one. Not even crumbs. He took the crumbs.
+  north: He went north, up the road.
+
+baker_again:
+  again: North! Up the road! And bring me back a cinnamon roll if you find one.
+
+grandma_hint:
+  hint: Careful on Route 1, dear. Little Tom battles anyone who walks past him.
+  types: Remember — Fluffy beats Splashy, Splashy beats Sharp, Sharp beats Fluffy.
+
+grandma_after:
+  proud: You beat little Tom? Ha! He needed that.

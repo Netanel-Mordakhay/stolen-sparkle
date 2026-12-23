@@ -1,0 +1,126 @@
+# English text for Hadera. Keys never renumbered (see tech-plan §3).
+
+intro:
+  morning: "Hadera. A warm morning. A very tidy cottage. Sir Nati is guarding the Shiny Thing with his whole body."
+  ready: "Everything is ready. The Shiny Thing is safe. It is... perfect."
+  polished: "You have checked on it nine times since breakfast."
+  crunch: "Crunch crunch crunch."
+  perfect: "Grace, a knight does not fuss. A knight *prepares*."
+  window: "A knight also closes the window."
+  no_time: "There will be time. There is always time."
+  crash: "CRASH! Something black and very pleased with itself bursts through the window."
+  entrance: "Caw! Behold! The Crow King has arrived!"
+  poem_1: "Oh gleaming thing, so bright and fair, I saw thee shine and did not care!"
+  poem_2: "Who owns thee? Not this knight! I'll take thee now, with great delight!"
+  not_yours: "Give that back! That is NOT yours!"
+  poem_3: "Caw-caw! Farewell, slow knight so brave! Catch me! (You will not. Caw.)"
+  gone: "The Crow King flaps off over the garden wall, a tiny crown glinting on his head. The Shiny Thing glints right back."
+  told_you: "I said close the window."
+  zoom: "Linux yells at nothing in particular."
+  speech: "TO THE ROAD, MY FAITHFUL COMPANIONS! No bird, no matter how crowned, shall keep from me... the Shiny Thing!"
+  sigh: "Grace sighs the sigh of a cat who has heard this speech before."
+
+after_theft:
+  wrecked: "Hadera, dawn. Sir Nati stands in the middle of the kitchen in full armour. Behind him, a bird-shaped hole in the window."
+  told_you: "I said close the window."
+  zoom: "Linux yells at nothing in particular."
+  speech: "TO THE ROAD, MY FAITHFUL COMPANIONS! No bird, no matter how crowned, shall keep from me... the Shiny Thing!"
+  sigh: "Grace sighs the sigh of a cat who has heard this speech before."
+
+anastasia_note:
+  mugs: "The kitchen table. Two mugs, one with a little heart on it. Both still warm."
+
+broken_window:
+  window_look: "A bird-shaped hole in the window. Sir Nati will be explaining this to the Royal Glazier."
+
+bed:
+  bed_comment: "Mrrp. (Grace gazes at the bed. The bed gazes back. It is the best spot in the kingdom.)"
+  bed_zzz: "Grace has napped here for a hundred days and will not be hurried."
+
+cat_bowl:
+  bowl_empty: "Stares at the bowl. The bowl is empty. Linux has already checked twice."
+  bowl_note: "Linux has been fed. He insists he has not been fed."
+
+water_bowl:
+  start: "The crow is gone. Time to run. But Linux has stopped, nose to nose with his water bowl."
+  hurry: "Linux! The crow! We're in a hurry!"
+  bowl: "Linux bats the bowl. Water goes everywhere. The bowl opens its eyes. SLOSH! It has had enough of being the floor's problem."
+  after_1: "Linux is sure he won. The floor lost."
+  after_2: "Four dry paws. This is how it's done."
+  after_3: "Right! The crow! Go, go, go!"
+
+water_bowl_lesson_1:
+  type: "Splashy things hate fluffy things. Grace, you are very fluffy."
+water_bowl_lesson_2:
+  hit: "Hit it! Hit it where it's wet!"
+water_bowl_lesson_3:
+  grace: "Grace has no comment. Grace has dry paws and intends to keep them."
+
+home_tv:
+  look: "The old TV in the corner of the living room. The good evenings happen right here."
+  show: "Grace settles in, very comfortable. Somewhere, a blanket appears. Two cats on top of someone. A good evening."
+
+home_tv_again:
+  again: "The TV is off, but the couch still remembers every show."
+
+moving_in_boxes:
+  look: "A tower of old moving boxes stacked by the garden gate, kept just in case. Something in there smells strongly of cat."
+  smile: "Sir Nati smiles. The day all of this became home."
+
+moving_in_again:
+  again: "The boxes, still here. Still holding a little of moving-in day."
+
+garden_sign:
+  sign: "HADERA. The cottage of Sir Nati and Anastasia. Also Grace, Linux and one very good bed. Please wipe your boots. Please don't feed the knight."
+
+garden_gate:
+  gate_not_yet: "The gate to the road. Sir Nati has something to attend to first."
+
+gate_open:
+  gate_go: "The road to Kiryat Gat lies ahead. Time to chase a crow!"
+
+natasha_talk:
+  hello: "Sweetheart! I popped in for a coffee and heard a crash. Did a bird just fly through your window?"
+  proud: "You always make me proud. Even when you are chasing crows in a cape."
+  thanks: "Mum! It's a bird, not a dragon."
+  pastry: "Take this pastry. For the road. Go on, go!"
+
+natasha_again:
+  again: "Take care of the cats. And eat something. And come back soon."
+
+albert_talk:
+  hello: "Son. I saw the bird go over. Big crown, bad poetry. A professional."
+  tip: "A knight's first lesson: if the foe is fast, don't chase it. Let it come to you."
+  road: "And mind the road ahead. Three kids on e-bikes have been terrorising the pavement all morning."
+  albert_right: "Grace nods. At last, someone sensible."
+
+albert_again:
+  again: "Go on. We believe in you. We always did."
+
+anatoli_bro_talk:
+  hello: "Hey. Nice window."
+  stolen: "A crow took my Shiny Thing."
+  lost: "Lost? Well, get it back! What are you waiting for?"
+
+bro_again:
+  again: "Still here? The bird isn't going to wait for you."
+
+anastasia_meets:
+  appears: "The cottage door opens. Anastasia comes out onto the garden path, a mug in her hand, and looks straight past Sir Nati at the window."
+  window: "Why is there a bird-shaped hole in our window?"
+  bird: "A bird. It was a bird. A… very determined bird."
+  linux: "...Linux."
+  linux_blurt: "Linux takes a deep breath, ready to tell her everything. Grace bonks him on the head. Linux has forgotten what he was going to say."
+  where: "Hey, where are you going?"
+  excuse: "Oh… just meeting a friend…"
+  cape: "A friend. In a cape."
+  new_look: "It's… a new look. Very in this season."
+  grace_look: "Grace gives Anastasia a long, knowing look. Grace knows exactly what he's up to."
+  okay: "Mm-hm. Okay. Be careful. Take a snack. Back before dark?"
+  bye: "Back soon! Bye!"
+
+laundry_neighbour_talk:
+  hello: "Lovely morning for laundry. Terrible morning for knights. Mind the sheets."
+
+street_cat_talk:
+  stare: "The street cat stares at Linux. Linux pretends to be very busy with nothing."

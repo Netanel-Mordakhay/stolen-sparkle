@@ -1,0 +1,145 @@
+{
+ "cell": [
+  52,
+  63
+ ],
+ "columns": 10,
+ "tile_size": 32,
+ "how": "square_topdown building kits (PixelLab create_building_kit). Every piece shares one 52x63 canvas: do not slice to 32x32, place the whole cell. Piece index i is at column i%10, row i//10. The cell is anchored so its 32x32 ground footprint sits at the cell bottom-centre area; walls rise 24 px (one storey). Measure the exact footprint offset once from piece 0 (floor) and reuse it for all pieces. Walls (sides/corners/outer_*) are wall-front (blocks, cast wall); roof pieces are above (drawn over the player); floor is ground.",
+ "parts": {
+  "floor": 0,
+  "sides": {
+   "N": 1,
+   "E": 2,
+   "S": 3,
+   "W": 4
+  },
+  "corners": {
+   "NE": 5,
+   "SE": 6,
+   "SW": 7,
+   "NW": 8
+  },
+  "outer_corners": {
+   "NE": 9,
+   "SE": 10,
+   "SW": 11,
+   "NW": 12
+  },
+  "partition": {
+   "hub": 13,
+   "N": 14,
+   "E": 15,
+   "S": 16,
+   "W": 17
+  },
+  "partition_wall": {
+   "N": 18,
+   "E": 19,
+   "S": 20,
+   "W": 21
+  },
+  "partition_multi": {
+   "NE": 22,
+   "NW": 23,
+   "ES": 24,
+   "SW": 25,
+   "NES": 26,
+   "NSW": 27,
+   "NEW": 28,
+   "ESW": 29,
+   "NESW": 30
+  },
+  "pillar": 31,
+  "doors": {
+   "Na": 32,
+   "Nb": 33,
+   "Ea": 34,
+   "Eb": 35,
+   "Sa": 36,
+   "Sb": 37,
+   "Wa": 38,
+   "Wb": 39
+  },
+  "stairs": [
+   40,
+   41
+  ],
+  "stairs_east": [
+   42,
+   43
+  ],
+  "floor_roof": 44,
+  "partition_doors": {
+   "Va": 45,
+   "Vb": 46,
+   "Ha": 47,
+   "Hb": 48
+  },
+  "outer_multi": {
+   "NES": 49,
+   "NEW": 50,
+   "NSW": 51,
+   "ESW": 52,
+   "NESW": 53,
+   "NS": 54,
+   "EW": 55
+  },
+  "slopes": [
+   56,
+   57
+  ],
+  "slopes_east": [
+   58,
+   59
+  ],
+  "roof": {
+   "eaves": {
+    "N": 60,
+    "E": 61,
+    "S": 62,
+    "W": 63
+   },
+   "hips": {
+    "NE": 64,
+    "SE": 65,
+    "SW": 66,
+    "NW": 67
+   },
+   "valleys": {
+    "NE": 68,
+    "SE": 69,
+    "SW": 70,
+    "NW": 71
+   },
+   "ridges": {
+    "EW": 72,
+    "NS": 73
+   },
+   "ends": {
+    "E": 74,
+    "W": 75,
+    "N": 76,
+    "S": 77
+   },
+   "pyramid": 78,
+   "interior": 79
+  }
+ },
+ "kits": {
+  "town": {
+   "file": "kit-town.png",
+   "look": "cream plaster + timber frame walls, honey plank floor, red clay tile gable roof (W R D _ in towns)"
+  },
+  "adobe": {
+   "file": "kit-adobe.png",
+   "look": "desert adobe brick walls, terracotta floor, packed clay round roof (W R D at the pizza oasis)"
+  }
+ },
+ "floor_bbox_in_cell": [
+  10,
+  31,
+  42,
+  55
+ ]
+}

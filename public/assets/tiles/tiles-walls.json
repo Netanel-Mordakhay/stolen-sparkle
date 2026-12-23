@@ -1,0 +1,1633 @@
+{
+ "tile_size": 32,
+ "columns": 30,
+ "rows": 3,
+ "how": "Tall corner-Wang sets (transition 1.0 = a one-tile front face). Each tile is listed with its corners (lower / upper / transition) and pattern_4x4 (inner 2x2 = the tile: 0 lower, 1 upper, 2 front face). Pick the tile whose corners match the map; tiles sharing corners differ by pattern_4x4 (face continues below or not). The upper surface is not walkable; front-face tiles are wall-front (y-sorted, cast wall).",
+ "rows_info": {
+  "0": "grass (lower) / stone wall top (upper): H stone walls (towers, boundary walls)",
+  "1": "sand (lower) / sandstone mesa top (upper): desert cliffs (dusty_dunes edges)",
+  "2": "flagstone (lower) / plain stone wall top (upper): indoor and quay walls, no moss (Crow Tower, harbour) - added 2026-12-18 for Code"
+ },
+ "tiles": {
+  "0": {
+   "set": "grass/stone wall top",
+   "corners": {
+    "NE": "lower",
+    "NW": "lower",
+    "SE": "lower",
+    "SW": "lower"
+   },
+   "inner": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "1": {
+   "set": "grass/stone wall top",
+   "corners": {
+    "NE": "lower",
+    "NW": "lower",
+    "SE": "upper",
+    "SW": "lower"
+   },
+   "inner": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "role": "wall-edge",
+   "blocks": true,
+   "cast": "none"
+  },
+  "2": {
+   "set": "grass/stone wall top",
+   "corners": {
+    "NE": "lower",
+    "NW": "lower",
+    "SE": "upper",
+    "SW": "upper"
+   },
+   "inner": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "role": "wall-edge",
+   "blocks": true,
+   "cast": "none"
+  },
+  "3": {
+   "set": "grass/stone wall top",
+   "corners": {
+    "NE": "lower",
+    "NW": "lower",
+    "SE": "lower",
+    "SW": "upper"
+   },
+   "inner": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "role": "wall-edge",
+   "blocks": true,
+   "cast": "none"
+  },
+  "4": {
+   "set": "grass/stone wall top",
+   "corners": {
+    "NE": "upper",
+    "NW": "lower",
+    "SE": "upper",
+    "SW": "lower"
+   },
+   "inner": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "role": "wall-edge",
+   "blocks": true,
+   "cast": "none"
+  },
+  "5": {
+   "set": "grass/stone wall top",
+   "corners": {
+    "NE": "upper",
+    "NW": "lower",
+    "SE": "upper",
+    "SW": "lower"
+   },
+   "inner": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "role": "wall-edge",
+   "blocks": true,
+   "cast": "none"
+  },
+  "6": {
+   "set": "grass/stone wall top",
+   "corners": {
+    "NE": "upper",
+    "NW": "upper",
+    "SE": "upper",
+    "SW": "upper"
+   },
+   "inner": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "role": "wall-top",
+   "blocks": true,
+   "cast": "none"
+  },
+  "7": {
+   "set": "grass/stone wall top",
+   "corners": {
+    "NE": "lower",
+    "NW": "upper",
+    "SE": "lower",
+    "SW": "upper"
+   },
+   "inner": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "role": "wall-edge",
+   "blocks": true,
+   "cast": "none"
+  },
+  "8": {
+   "set": "grass/stone wall top",
+   "corners": {
+    "NE": "lower",
+    "NW": "upper",
+    "SE": "upper",
+    "SW": "upper"
+   },
+   "inner": [
+    1,
+    0,
+    1,
+    1
+   ],
+   "role": "wall-edge",
+   "blocks": true,
+   "cast": "none"
+  },
+  "9": {
+   "set": "grass/stone wall top",
+   "corners": {
+    "NE": "upper",
+    "NW": "lower",
+    "SE": "upper",
+    "SW": "upper"
+   },
+   "inner": [
+    0,
+    1,
+    1,
+    1
+   ],
+   "role": "wall-edge",
+   "blocks": true,
+   "cast": "none"
+  },
+  "10": {
+   "set": "grass/stone wall top",
+   "corners": {
+    "NE": "upper",
+    "NW": "upper",
+    "SE": "transition",
+    "SW": "upper"
+   },
+   "inner": [
+    1,
+    1,
+    1,
+    2
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "11": {
+   "set": "grass/stone wall top",
+   "corners": {
+    "NE": "upper",
+    "NW": "upper",
+    "SE": "transition",
+    "SW": "transition"
+   },
+   "inner": [
+    1,
+    1,
+    2,
+    2
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "12": {
+   "set": "grass/stone wall top",
+   "corners": {
+    "NE": "lower",
+    "NW": "upper",
+    "SE": "lower",
+    "SW": "transition"
+   },
+   "inner": [
+    1,
+    0,
+    2,
+    0
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "13": {
+   "set": "grass/stone wall top",
+   "corners": {
+    "NE": "transition",
+    "NW": "upper",
+    "SE": "lower",
+    "SW": "upper"
+   },
+   "inner": [
+    1,
+    2,
+    1,
+    0
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "14": {
+   "set": "grass/stone wall top",
+   "corners": {
+    "NE": "transition",
+    "NW": "transition",
+    "SE": "lower",
+    "SW": "lower"
+   },
+   "inner": [
+    2,
+    2,
+    0,
+    0
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "15": {
+   "set": "grass/stone wall top",
+   "corners": {
+    "NE": "lower",
+    "NW": "transition",
+    "SE": "lower",
+    "SW": "lower"
+   },
+   "inner": [
+    2,
+    0,
+    0,
+    0
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "16": {
+   "set": "grass/stone wall top",
+   "corners": {
+    "NE": "upper",
+    "NW": "lower",
+    "SE": "transition",
+    "SW": "lower"
+   },
+   "inner": [
+    0,
+    1,
+    0,
+    2
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "17": {
+   "set": "grass/stone wall top",
+   "corners": {
+    "NE": "upper",
+    "NW": "upper",
+    "SE": "upper",
+    "SW": "transition"
+   },
+   "inner": [
+    1,
+    1,
+    2,
+    1
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "18": {
+   "set": "grass/stone wall top",
+   "corners": {
+    "NE": "lower",
+    "NW": "upper",
+    "SE": "upper",
+    "SW": "transition"
+   },
+   "inner": [
+    1,
+    0,
+    2,
+    1
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "19": {
+   "set": "grass/stone wall top",
+   "corners": {
+    "NE": "transition",
+    "NW": "lower",
+    "SE": "lower",
+    "SW": "lower"
+   },
+   "inner": [
+    0,
+    2,
+    0,
+    0
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "20": {
+   "set": "grass/stone wall top",
+   "corners": {
+    "NE": "upper",
+    "NW": "transition",
+    "SE": "upper",
+    "SW": "lower"
+   },
+   "inner": [
+    2,
+    1,
+    0,
+    1
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "21": {
+   "set": "grass/stone wall top",
+   "corners": {
+    "NE": "upper",
+    "NW": "transition",
+    "SE": "upper",
+    "SW": "lower"
+   },
+   "inner": [
+    2,
+    1,
+    0,
+    1
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "22": {
+   "set": "grass/stone wall top",
+   "corners": {
+    "NE": "upper",
+    "NW": "lower",
+    "SE": "transition",
+    "SW": "upper"
+   },
+   "inner": [
+    0,
+    1,
+    1,
+    2
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "23": {
+   "set": "grass/stone wall top",
+   "corners": {
+    "NE": "transition",
+    "NW": "upper",
+    "SE": "lower",
+    "SW": "upper"
+   },
+   "inner": [
+    1,
+    2,
+    1,
+    0
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "24": {
+   "set": "grass/stone wall top",
+   "corners": {
+    "NE": "upper",
+    "NW": "transition",
+    "SE": "transition",
+    "SW": "lower"
+   },
+   "inner": [
+    2,
+    1,
+    0,
+    2
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "25": {
+   "set": "grass/stone wall top",
+   "corners": {
+    "NE": "transition",
+    "NW": "upper",
+    "SE": "lower",
+    "SW": "transition"
+   },
+   "inner": [
+    1,
+    2,
+    2,
+    0
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "26": {
+   "set": "grass/stone wall top",
+   "corners": {
+    "NE": "upper",
+    "NW": "transition",
+    "SE": "transition",
+    "SW": "lower"
+   },
+   "inner": [
+    2,
+    1,
+    0,
+    2
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "27": {
+   "set": "grass/stone wall top",
+   "corners": {
+    "NE": "transition",
+    "NW": "upper",
+    "SE": "lower",
+    "SW": "transition"
+   },
+   "inner": [
+    1,
+    2,
+    2,
+    0
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "28": {
+   "set": "grass/stone wall top",
+   "corners": {
+    "NE": "lower",
+    "NW": "transition",
+    "SE": "upper",
+    "SW": "lower"
+   },
+   "inner": [
+    2,
+    0,
+    0,
+    1
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "29": {
+   "set": "grass/stone wall top",
+   "corners": {
+    "NE": "transition",
+    "NW": "lower",
+    "SE": "lower",
+    "SW": "upper"
+   },
+   "inner": [
+    0,
+    2,
+    1,
+    0
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "30": {
+   "set": "sand/sandstone mesa top",
+   "corners": {
+    "NE": "lower",
+    "NW": "lower",
+    "SE": "lower",
+    "SW": "lower"
+   },
+   "inner": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "31": {
+   "set": "sand/sandstone mesa top",
+   "corners": {
+    "NE": "lower",
+    "NW": "lower",
+    "SE": "upper",
+    "SW": "lower"
+   },
+   "inner": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "role": "wall-edge",
+   "blocks": true,
+   "cast": "none"
+  },
+  "32": {
+   "set": "sand/sandstone mesa top",
+   "corners": {
+    "NE": "lower",
+    "NW": "lower",
+    "SE": "upper",
+    "SW": "upper"
+   },
+   "inner": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "role": "wall-edge",
+   "blocks": true,
+   "cast": "none"
+  },
+  "33": {
+   "set": "sand/sandstone mesa top",
+   "corners": {
+    "NE": "lower",
+    "NW": "lower",
+    "SE": "lower",
+    "SW": "upper"
+   },
+   "inner": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "role": "wall-edge",
+   "blocks": true,
+   "cast": "none"
+  },
+  "34": {
+   "set": "sand/sandstone mesa top",
+   "corners": {
+    "NE": "upper",
+    "NW": "lower",
+    "SE": "upper",
+    "SW": "lower"
+   },
+   "inner": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "role": "wall-edge",
+   "blocks": true,
+   "cast": "none"
+  },
+  "35": {
+   "set": "sand/sandstone mesa top",
+   "corners": {
+    "NE": "upper",
+    "NW": "lower",
+    "SE": "upper",
+    "SW": "lower"
+   },
+   "inner": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "role": "wall-edge",
+   "blocks": true,
+   "cast": "none"
+  },
+  "36": {
+   "set": "sand/sandstone mesa top",
+   "corners": {
+    "NE": "upper",
+    "NW": "upper",
+    "SE": "upper",
+    "SW": "upper"
+   },
+   "inner": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "role": "wall-top",
+   "blocks": true,
+   "cast": "none"
+  },
+  "37": {
+   "set": "sand/sandstone mesa top",
+   "corners": {
+    "NE": "lower",
+    "NW": "upper",
+    "SE": "lower",
+    "SW": "upper"
+   },
+   "inner": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "role": "wall-edge",
+   "blocks": true,
+   "cast": "none"
+  },
+  "38": {
+   "set": "sand/sandstone mesa top",
+   "corners": {
+    "NE": "lower",
+    "NW": "upper",
+    "SE": "upper",
+    "SW": "upper"
+   },
+   "inner": [
+    1,
+    0,
+    1,
+    1
+   ],
+   "role": "wall-edge",
+   "blocks": true,
+   "cast": "none"
+  },
+  "39": {
+   "set": "sand/sandstone mesa top",
+   "corners": {
+    "NE": "upper",
+    "NW": "lower",
+    "SE": "upper",
+    "SW": "upper"
+   },
+   "inner": [
+    0,
+    1,
+    1,
+    1
+   ],
+   "role": "wall-edge",
+   "blocks": true,
+   "cast": "none"
+  },
+  "40": {
+   "set": "sand/sandstone mesa top",
+   "corners": {
+    "NE": "upper",
+    "NW": "upper",
+    "SE": "transition",
+    "SW": "upper"
+   },
+   "inner": [
+    1,
+    1,
+    1,
+    2
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "41": {
+   "set": "sand/sandstone mesa top",
+   "corners": {
+    "NE": "upper",
+    "NW": "upper",
+    "SE": "transition",
+    "SW": "transition"
+   },
+   "inner": [
+    1,
+    1,
+    2,
+    2
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "42": {
+   "set": "sand/sandstone mesa top",
+   "corners": {
+    "NE": "lower",
+    "NW": "upper",
+    "SE": "lower",
+    "SW": "transition"
+   },
+   "inner": [
+    1,
+    0,
+    2,
+    0
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "43": {
+   "set": "sand/sandstone mesa top",
+   "corners": {
+    "NE": "transition",
+    "NW": "upper",
+    "SE": "lower",
+    "SW": "upper"
+   },
+   "inner": [
+    1,
+    2,
+    1,
+    0
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "44": {
+   "set": "sand/sandstone mesa top",
+   "corners": {
+    "NE": "transition",
+    "NW": "transition",
+    "SE": "lower",
+    "SW": "lower"
+   },
+   "inner": [
+    2,
+    2,
+    0,
+    0
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "45": {
+   "set": "sand/sandstone mesa top",
+   "corners": {
+    "NE": "lower",
+    "NW": "transition",
+    "SE": "lower",
+    "SW": "lower"
+   },
+   "inner": [
+    2,
+    0,
+    0,
+    0
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "46": {
+   "set": "sand/sandstone mesa top",
+   "corners": {
+    "NE": "upper",
+    "NW": "lower",
+    "SE": "transition",
+    "SW": "lower"
+   },
+   "inner": [
+    0,
+    1,
+    0,
+    2
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "47": {
+   "set": "sand/sandstone mesa top",
+   "corners": {
+    "NE": "upper",
+    "NW": "upper",
+    "SE": "upper",
+    "SW": "transition"
+   },
+   "inner": [
+    1,
+    1,
+    2,
+    1
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "48": {
+   "set": "sand/sandstone mesa top",
+   "corners": {
+    "NE": "lower",
+    "NW": "upper",
+    "SE": "upper",
+    "SW": "transition"
+   },
+   "inner": [
+    1,
+    0,
+    2,
+    1
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "49": {
+   "set": "sand/sandstone mesa top",
+   "corners": {
+    "NE": "transition",
+    "NW": "lower",
+    "SE": "lower",
+    "SW": "lower"
+   },
+   "inner": [
+    0,
+    2,
+    0,
+    0
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "50": {
+   "set": "sand/sandstone mesa top",
+   "corners": {
+    "NE": "upper",
+    "NW": "transition",
+    "SE": "upper",
+    "SW": "lower"
+   },
+   "inner": [
+    2,
+    1,
+    0,
+    1
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "51": {
+   "set": "sand/sandstone mesa top",
+   "corners": {
+    "NE": "upper",
+    "NW": "transition",
+    "SE": "upper",
+    "SW": "lower"
+   },
+   "inner": [
+    2,
+    1,
+    0,
+    1
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "52": {
+   "set": "sand/sandstone mesa top",
+   "corners": {
+    "NE": "upper",
+    "NW": "lower",
+    "SE": "transition",
+    "SW": "upper"
+   },
+   "inner": [
+    0,
+    1,
+    1,
+    2
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "53": {
+   "set": "sand/sandstone mesa top",
+   "corners": {
+    "NE": "transition",
+    "NW": "upper",
+    "SE": "lower",
+    "SW": "upper"
+   },
+   "inner": [
+    1,
+    2,
+    1,
+    0
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "54": {
+   "set": "sand/sandstone mesa top",
+   "corners": {
+    "NE": "upper",
+    "NW": "transition",
+    "SE": "transition",
+    "SW": "lower"
+   },
+   "inner": [
+    2,
+    1,
+    0,
+    2
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "55": {
+   "set": "sand/sandstone mesa top",
+   "corners": {
+    "NE": "transition",
+    "NW": "upper",
+    "SE": "lower",
+    "SW": "transition"
+   },
+   "inner": [
+    1,
+    2,
+    2,
+    0
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "56": {
+   "set": "sand/sandstone mesa top",
+   "corners": {
+    "NE": "upper",
+    "NW": "transition",
+    "SE": "transition",
+    "SW": "lower"
+   },
+   "inner": [
+    2,
+    1,
+    0,
+    2
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "57": {
+   "set": "sand/sandstone mesa top",
+   "corners": {
+    "NE": "transition",
+    "NW": "upper",
+    "SE": "lower",
+    "SW": "transition"
+   },
+   "inner": [
+    1,
+    2,
+    2,
+    0
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "58": {
+   "set": "sand/sandstone mesa top",
+   "corners": {
+    "NE": "lower",
+    "NW": "transition",
+    "SE": "upper",
+    "SW": "lower"
+   },
+   "inner": [
+    2,
+    0,
+    0,
+    1
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "59": {
+   "set": "sand/sandstone mesa top",
+   "corners": {
+    "NE": "transition",
+    "NW": "lower",
+    "SE": "lower",
+    "SW": "upper"
+   },
+   "inner": [
+    0,
+    2,
+    1,
+    0
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "60": {
+   "set": "flagstone/plain stone wall top",
+   "corners": {
+    "NE": "lower",
+    "NW": "lower",
+    "SE": "lower",
+    "SW": "lower"
+   },
+   "inner": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "61": {
+   "set": "flagstone/plain stone wall top",
+   "corners": {
+    "NE": "lower",
+    "NW": "lower",
+    "SE": "upper",
+    "SW": "lower"
+   },
+   "inner": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "role": "wall-edge",
+   "blocks": true,
+   "cast": "none"
+  },
+  "62": {
+   "set": "flagstone/plain stone wall top",
+   "corners": {
+    "NE": "lower",
+    "NW": "lower",
+    "SE": "upper",
+    "SW": "upper"
+   },
+   "inner": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "role": "wall-edge",
+   "blocks": true,
+   "cast": "none"
+  },
+  "63": {
+   "set": "flagstone/plain stone wall top",
+   "corners": {
+    "NE": "lower",
+    "NW": "lower",
+    "SE": "lower",
+    "SW": "upper"
+   },
+   "inner": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "role": "wall-edge",
+   "blocks": true,
+   "cast": "none"
+  },
+  "64": {
+   "set": "flagstone/plain stone wall top",
+   "corners": {
+    "NE": "upper",
+    "NW": "lower",
+    "SE": "upper",
+    "SW": "lower"
+   },
+   "inner": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "role": "wall-edge",
+   "blocks": true,
+   "cast": "none"
+  },
+  "65": {
+   "set": "flagstone/plain stone wall top",
+   "corners": {
+    "NE": "upper",
+    "NW": "lower",
+    "SE": "upper",
+    "SW": "lower"
+   },
+   "inner": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "role": "wall-edge",
+   "blocks": true,
+   "cast": "none"
+  },
+  "66": {
+   "set": "flagstone/plain stone wall top",
+   "corners": {
+    "NE": "upper",
+    "NW": "upper",
+    "SE": "upper",
+    "SW": "upper"
+   },
+   "inner": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "role": "wall-top",
+   "blocks": true,
+   "cast": "none"
+  },
+  "67": {
+   "set": "flagstone/plain stone wall top",
+   "corners": {
+    "NE": "lower",
+    "NW": "upper",
+    "SE": "lower",
+    "SW": "upper"
+   },
+   "inner": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "role": "wall-edge",
+   "blocks": true,
+   "cast": "none"
+  },
+  "68": {
+   "set": "flagstone/plain stone wall top",
+   "corners": {
+    "NE": "lower",
+    "NW": "upper",
+    "SE": "upper",
+    "SW": "upper"
+   },
+   "inner": [
+    1,
+    0,
+    1,
+    1
+   ],
+   "role": "wall-edge",
+   "blocks": true,
+   "cast": "none"
+  },
+  "69": {
+   "set": "flagstone/plain stone wall top",
+   "corners": {
+    "NE": "upper",
+    "NW": "lower",
+    "SE": "upper",
+    "SW": "upper"
+   },
+   "inner": [
+    0,
+    1,
+    1,
+    1
+   ],
+   "role": "wall-edge",
+   "blocks": true,
+   "cast": "none"
+  },
+  "70": {
+   "set": "flagstone/plain stone wall top",
+   "corners": {
+    "NE": "upper",
+    "NW": "upper",
+    "SE": "transition",
+    "SW": "upper"
+   },
+   "inner": [
+    1,
+    1,
+    1,
+    2
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "71": {
+   "set": "flagstone/plain stone wall top",
+   "corners": {
+    "NE": "upper",
+    "NW": "upper",
+    "SE": "transition",
+    "SW": "transition"
+   },
+   "inner": [
+    1,
+    1,
+    2,
+    2
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "72": {
+   "set": "flagstone/plain stone wall top",
+   "corners": {
+    "NE": "lower",
+    "NW": "upper",
+    "SE": "lower",
+    "SW": "transition"
+   },
+   "inner": [
+    1,
+    0,
+    2,
+    0
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "73": {
+   "set": "flagstone/plain stone wall top",
+   "corners": {
+    "NE": "transition",
+    "NW": "upper",
+    "SE": "lower",
+    "SW": "upper"
+   },
+   "inner": [
+    1,
+    2,
+    1,
+    0
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "74": {
+   "set": "flagstone/plain stone wall top",
+   "corners": {
+    "NE": "transition",
+    "NW": "transition",
+    "SE": "lower",
+    "SW": "lower"
+   },
+   "inner": [
+    2,
+    2,
+    0,
+    0
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "75": {
+   "set": "flagstone/plain stone wall top",
+   "corners": {
+    "NE": "lower",
+    "NW": "transition",
+    "SE": "lower",
+    "SW": "lower"
+   },
+   "inner": [
+    2,
+    0,
+    0,
+    0
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "76": {
+   "set": "flagstone/plain stone wall top",
+   "corners": {
+    "NE": "upper",
+    "NW": "lower",
+    "SE": "transition",
+    "SW": "lower"
+   },
+   "inner": [
+    0,
+    1,
+    0,
+    2
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "77": {
+   "set": "flagstone/plain stone wall top",
+   "corners": {
+    "NE": "upper",
+    "NW": "upper",
+    "SE": "upper",
+    "SW": "transition"
+   },
+   "inner": [
+    1,
+    1,
+    2,
+    1
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "78": {
+   "set": "flagstone/plain stone wall top",
+   "corners": {
+    "NE": "lower",
+    "NW": "upper",
+    "SE": "upper",
+    "SW": "transition"
+   },
+   "inner": [
+    1,
+    0,
+    2,
+    1
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "79": {
+   "set": "flagstone/plain stone wall top",
+   "corners": {
+    "NE": "transition",
+    "NW": "lower",
+    "SE": "lower",
+    "SW": "lower"
+   },
+   "inner": [
+    0,
+    2,
+    0,
+    0
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "80": {
+   "set": "flagstone/plain stone wall top",
+   "corners": {
+    "NE": "upper",
+    "NW": "transition",
+    "SE": "upper",
+    "SW": "lower"
+   },
+   "inner": [
+    2,
+    1,
+    0,
+    1
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "81": {
+   "set": "flagstone/plain stone wall top",
+   "corners": {
+    "NE": "upper",
+    "NW": "transition",
+    "SE": "upper",
+    "SW": "lower"
+   },
+   "inner": [
+    2,
+    1,
+    0,
+    1
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "82": {
+   "set": "flagstone/plain stone wall top",
+   "corners": {
+    "NE": "upper",
+    "NW": "lower",
+    "SE": "transition",
+    "SW": "upper"
+   },
+   "inner": [
+    0,
+    1,
+    1,
+    2
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "83": {
+   "set": "flagstone/plain stone wall top",
+   "corners": {
+    "NE": "transition",
+    "NW": "upper",
+    "SE": "lower",
+    "SW": "upper"
+   },
+   "inner": [
+    1,
+    2,
+    1,
+    0
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "84": {
+   "set": "flagstone/plain stone wall top",
+   "corners": {
+    "NE": "upper",
+    "NW": "transition",
+    "SE": "transition",
+    "SW": "lower"
+   },
+   "inner": [
+    2,
+    1,
+    0,
+    2
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "85": {
+   "set": "flagstone/plain stone wall top",
+   "corners": {
+    "NE": "transition",
+    "NW": "upper",
+    "SE": "lower",
+    "SW": "transition"
+   },
+   "inner": [
+    1,
+    2,
+    2,
+    0
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "86": {
+   "set": "flagstone/plain stone wall top",
+   "corners": {
+    "NE": "upper",
+    "NW": "transition",
+    "SE": "transition",
+    "SW": "lower"
+   },
+   "inner": [
+    2,
+    1,
+    0,
+    2
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "87": {
+   "set": "flagstone/plain stone wall top",
+   "corners": {
+    "NE": "transition",
+    "NW": "upper",
+    "SE": "lower",
+    "SW": "transition"
+   },
+   "inner": [
+    1,
+    2,
+    2,
+    0
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "88": {
+   "set": "flagstone/plain stone wall top",
+   "corners": {
+    "NE": "lower",
+    "NW": "transition",
+    "SE": "upper",
+    "SW": "lower"
+   },
+   "inner": [
+    2,
+    0,
+    0,
+    1
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  },
+  "89": {
+   "set": "flagstone/plain stone wall top",
+   "corners": {
+    "NE": "transition",
+    "NW": "lower",
+    "SE": "lower",
+    "SW": "upper"
+   },
+   "inner": [
+    0,
+    2,
+    1,
+    0
+   ],
+   "role": "wall-front",
+   "blocks": true,
+   "cast": "wall"
+  }
+ }
+}

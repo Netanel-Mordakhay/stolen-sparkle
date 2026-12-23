@@ -1,0 +1,79 @@
+{
+ "_note": "Low sun over the sea. Fighters go after stall and before glow.",
+ "canvas": [
+  384,
+  192
+ ],
+ "view_offset": [
+  32,
+  6
+ ],
+ "horizon": 112,
+ "light": {
+  "x": 206,
+  "y": 52,
+  "tint": "#ffc98a",
+  "shadow_dir": [
+   0,
+   1
+  ]
+ },
+ "layers": [
+  {
+   "key": "harbour6-sky",
+   "x": 0,
+   "y": 0,
+   "parallax": 0.1
+  },
+  {
+   "key": "harbour6-sea",
+   "x": 0,
+   "y": 21,
+   "parallax": 0.25
+  },
+  {
+   "key": "harbour6-floor",
+   "x": 0,
+   "y": 112,
+   "parallax": 0.6
+  },
+  {
+   "key": "harbour6-posts",
+   "x": 111,
+   "y": 105,
+   "parallax": 0.5
+  },
+  {
+   "key": "harbour6-crates",
+   "x": 28,
+   "y": 49,
+   "parallax": 0.5
+  },
+  {
+   "key": "harbour6-stall",
+   "x": 269,
+   "y": 36,
+   "parallax": 0.5
+  },
+  {
+   "key": "harbour6-glow",
+   "x": 50,
+   "y": 0,
+   "parallax": 0.3,
+   "blend": "ADD",
+   "over": 1
+  },
+  {
+   "key": "harbour6-front-left",
+   "x": 0,
+   "y": 165,
+   "parallax": 1.15
+  },
+  {
+   "key": "harbour6-front-right",
+   "x": 321,
+   "y": 165,
+   "parallax": 1.15
+  }
+ ]
+}

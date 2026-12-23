@@ -1,0 +1,178 @@
+{
+ "meadow": {
+  "sky": {
+   "file": "battle-meadow-sky.png",
+   "size": [
+    256,
+    120
+   ],
+   "y": 0
+  },
+  "far": {
+   "file": "battle-meadow-far.png",
+   "size": [
+    256,
+    96
+   ],
+   "y": 8
+  },
+  "floor": {
+   "file": "battle-meadow-floor.png",
+   "size": [
+    256,
+    46
+   ],
+   "y": 74
+  },
+  "mid": {
+   "file": "battle-meadow-mid.png",
+   "size": [
+    256,
+    96
+   ],
+   "y": 24
+  }
+ },
+ "harbour": {
+  "sky": {
+   "file": "battle-harbour-sky.png",
+   "size": [
+    256,
+    120
+   ],
+   "y": 0
+  },
+  "far": {
+   "file": "battle-harbour-far.png",
+   "size": [
+    256,
+    96
+   ],
+   "y": 8
+  },
+  "floor": {
+   "file": "battle-harbour-floor.png",
+   "size": [
+    256,
+    46
+   ],
+   "y": 74
+  },
+  "mid": {
+   "file": "battle-harbour-mid.png",
+   "size": [
+    256,
+    96
+   ],
+   "y": 24
+  }
+ },
+ "dunes": {
+  "sky": {
+   "file": "battle-dunes-sky.png",
+   "size": [
+    256,
+    120
+   ],
+   "y": 0
+  },
+  "far": {
+   "file": "battle-dunes-far.png",
+   "size": [
+    256,
+    96
+   ],
+   "y": 8
+  },
+  "floor": {
+   "file": "battle-dunes-floor.png",
+   "size": [
+    256,
+    46
+   ],
+   "y": 74
+  },
+  "mid": {
+   "file": "battle-dunes-mid.png",
+   "size": [
+    256,
+    96
+   ],
+   "y": 24
+  }
+ },
+ "tower": {
+  "sky": {
+   "file": "battle-tower-sky.png",
+   "size": [
+    256,
+    120
+   ],
+   "y": 0
+  },
+  "far": {
+   "file": "battle-tower-far.png",
+   "size": [
+    256,
+    96
+   ],
+   "y": 8
+  },
+  "floor": {
+   "file": "battle-tower-floor.png",
+   "size": [
+    256,
+    46
+   ],
+   "y": 74
+  },
+  "mid": {
+   "file": "battle-tower-mid.png",
+   "size": [
+    256,
+    96
+   ],
+   "y": 24
+  }
+ },
+ "_notes": {
+  "scale": 3,
+  "canvas_native": [
+   256,
+   120
+  ],
+  "view_native": [
+   213,
+   120
+  ],
+  "center_offset_x": -22,
+  "order": [
+   "sky",
+   "far",
+   "floor",
+   "mid"
+  ],
+  "parallax_suggestion": {
+   "sky": 0.1,
+   "far": 0.25,
+   "floor": 0.6,
+   "mid": 1.0
+  },
+  "fighter_spots_native_in_view": {
+   "enemy": [
+    157,
+    66,
+    40,
+    9
+   ],
+   "party": [
+    57,
+    104,
+    50,
+    11
+   ]
+  },
+  "shadows": "no platforms painted; draw soft drop shadows in code",
+  "tower": "tower-far is a full wall: sky hidden behind it"
+ }
+}

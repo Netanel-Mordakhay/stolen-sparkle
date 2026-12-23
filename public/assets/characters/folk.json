@@ -1,0 +1,507 @@
+{
+ "_note": "Extra townsfolk and animals. Same format as fx/creatures.json; files in characters/. origin_px = feet. hitFrame = paddle meets ball.",
+ "camel": {
+  "chew": {
+   "file": "camel-chew.png",
+   "frame_w": 64,
+   "frame_h": 64,
+   "frames": 8,
+   "fps": 6,
+   "loop": true,
+   "origin_px": [
+    32,
+    55
+   ]
+  },
+  "look": {
+   "file": "camel-look.png",
+   "frame_w": 64,
+   "frame_h": 64,
+   "frames": 18,
+   "fps": 7,
+   "loop": false,
+   "origin_px": [
+    32,
+    55
+   ]
+  }
+ },
+ "courier": {
+  "idle-south": {
+   "file": "courier-idle-south.png",
+   "frame_w": 48,
+   "frame_h": 48,
+   "frames": 4,
+   "fps": 6,
+   "loop": true,
+   "origin_px": [
+    24,
+    41
+   ]
+  },
+  "idle-east": {
+   "file": "courier-idle-east.png",
+   "frame_w": 48,
+   "frame_h": 48,
+   "frames": 4,
+   "fps": 6,
+   "loop": true,
+   "origin_px": [
+    24,
+    41
+   ]
+  },
+  "idle-west": {
+   "file": "courier-idle-west.png",
+   "frame_w": 48,
+   "frame_h": 48,
+   "frames": 4,
+   "fps": 6,
+   "loop": true,
+   "origin_px": [
+    24,
+    41
+   ]
+  },
+  "walk-east": {
+   "file": "courier-walk-east.png",
+   "frame_w": 48,
+   "frame_h": 48,
+   "frames": 8,
+   "fps": 10,
+   "loop": true,
+   "origin_px": [
+    24,
+    41
+   ]
+  },
+  "walk-west": {
+   "file": "courier-walk-west.png",
+   "frame_w": 48,
+   "frame_h": 48,
+   "frames": 8,
+   "fps": 10,
+   "loop": true,
+   "origin_px": [
+    24,
+    41
+   ]
+  },
+  "lost-south": {
+   "file": "courier-lost-south.png",
+   "frame_w": 48,
+   "frame_h": 48,
+   "frames": 9,
+   "fps": 6,
+   "loop": false,
+   "origin_px": [
+    24,
+    41
+   ]
+  }
+ },
+ "neighbour": {
+  "hang-east": {
+   "file": "neighbour-hang-east.png",
+   "frame_w": 48,
+   "frame_h": 48,
+   "frames": 9,
+   "fps": 7,
+   "loop": true,
+   "origin_px": [
+    24,
+    41
+   ]
+  }
+ },
+ "matkot_a": {
+  "hit-east": {
+   "file": "matkot_a-hit-east.png",
+   "frame_w": 48,
+   "frame_h": 48,
+   "frames": 7,
+   "fps": 12,
+   "loop": false,
+   "origin_px": [
+    24,
+    41
+   ],
+   "hitFrame": 5
+  },
+  "idle-east": {
+   "file": "matkot_a-idle-east.png",
+   "frame_w": 48,
+   "frame_h": 48,
+   "frames": 4,
+   "fps": 6,
+   "loop": true,
+   "origin_px": [
+    24,
+    41
+   ]
+  }
+ },
+ "matkot_b": {
+  "hit-west": {
+   "file": "matkot_b-hit-west.png",
+   "frame_w": 48,
+   "frame_h": 48,
+   "frames": 7,
+   "fps": 12,
+   "loop": false,
+   "origin_px": [
+    24,
+    41
+   ],
+   "hitFrame": 5
+  },
+  "idle-west": {
+   "file": "matkot_b-idle-west.png",
+   "frame_w": 48,
+   "frame_h": 48,
+   "frames": 4,
+   "fps": 6,
+   "loop": true,
+   "origin_px": [
+    24,
+    41
+   ]
+  }
+ },
+ "backgammon": {
+  "throw": {
+   "file": "backgammon-throw.png",
+   "frame_w": 80,
+   "frame_h": 48,
+   "frames": 9,
+   "fps": 8,
+   "loop": false,
+   "origin_px": [
+    40,
+    41
+   ]
+  },
+  "protest": {
+   "file": "backgammon-protest.png",
+   "frame_w": 80,
+   "frame_h": 48,
+   "frames": 9,
+   "fps": 8,
+   "loop": false,
+   "origin_px": [
+    40,
+    41
+   ]
+  },
+  "idle": {
+   "file": "backgammon-idle.png",
+   "frame_w": 80,
+   "frame_h": 48,
+   "frames": 1,
+   "fps": 1,
+   "loop": true,
+   "origin_px": [
+    40,
+    41
+   ]
+  }
+ },
+ "trolley_grandma": {
+  "idle-east": {
+   "file": "trolley_grandma-idle-east.png",
+   "frame_w": 64,
+   "frame_h": 48,
+   "frames": 4,
+   "fps": 6,
+   "loop": true,
+   "origin_px": [
+    32,
+    41
+   ]
+  },
+  "idle-west": {
+   "file": "trolley_grandma-idle-west.png",
+   "frame_w": 64,
+   "frame_h": 48,
+   "frames": 4,
+   "fps": 6,
+   "loop": true,
+   "origin_px": [
+    32,
+    41
+   ]
+  },
+  "walk-east": {
+   "file": "trolley_grandma-walk-east.png",
+   "frame_w": 64,
+   "frame_h": 48,
+   "frames": 8,
+   "fps": 10,
+   "loop": true,
+   "origin_px": [
+    32,
+    41
+   ]
+  },
+  "walk-west": {
+   "file": "trolley_grandma-walk-west.png",
+   "frame_w": 64,
+   "frame_h": 48,
+   "frames": 8,
+   "fps": 10,
+   "loop": true,
+   "origin_px": [
+    32,
+    41
+   ]
+  }
+ },
+ "tourist": {
+  "idle-south": {
+   "file": "tourist-idle-south.png",
+   "frame_w": 48,
+   "frame_h": 48,
+   "frames": 4,
+   "fps": 6,
+   "loop": true,
+   "origin_px": [
+    24,
+    41
+   ]
+  },
+  "lost-south": {
+   "file": "tourist-lost-south.png",
+   "frame_w": 48,
+   "frame_h": 48,
+   "frames": 9,
+   "fps": 7,
+   "loop": false,
+   "origin_px": [
+    24,
+    41
+   ]
+  }
+ },
+ "student": {
+  "sleep": {
+   "file": "student-sleep.png",
+   "frame_w": 48,
+   "frame_h": 48,
+   "frames": 8,
+   "fps": 4,
+   "loop": true,
+   "origin_px": [
+    24,
+    39
+   ]
+  }
+ },
+ "matkot_ball": {
+  "still": {
+   "file": "matkot_ball-still.png",
+   "frame_w": 4,
+   "frame_h": 4,
+   "frames": 1,
+   "fps": 1,
+   "loop": true,
+   "origin_px": [
+    2,
+    2
+   ]
+  }
+ },
+ "street_cat": {
+  "idle-east": {
+   "file": "street_cat-idle-east.png",
+   "frame_w": 48,
+   "frame_h": 48,
+   "frames": 8,
+   "fps": 8,
+   "loop": true,
+   "origin_px": [
+    24,
+    41
+   ]
+  },
+  "idle-north": {
+   "file": "street_cat-idle-north.png",
+   "frame_w": 48,
+   "frame_h": 48,
+   "frames": 8,
+   "fps": 8,
+   "loop": true,
+   "origin_px": [
+    24,
+    41
+   ]
+  },
+  "idle-south": {
+   "file": "street_cat-idle-south.png",
+   "frame_w": 48,
+   "frame_h": 48,
+   "frames": 8,
+   "fps": 8,
+   "loop": true,
+   "origin_px": [
+    24,
+    41
+   ]
+  },
+  "idle-west": {
+   "file": "street_cat-idle-west.png",
+   "frame_w": 48,
+   "frame_h": 48,
+   "frames": 8,
+   "fps": 8,
+   "loop": true,
+   "origin_px": [
+    24,
+    41
+   ]
+  },
+  "sit-east": {
+   "file": "street_cat-sit-east.png",
+   "frame_w": 48,
+   "frame_h": 48,
+   "frames": 8,
+   "fps": 8,
+   "loop": false,
+   "origin_px": [
+    24,
+    41
+   ]
+  },
+  "sit-north": {
+   "file": "street_cat-sit-north.png",
+   "frame_w": 48,
+   "frame_h": 48,
+   "frames": 8,
+   "fps": 8,
+   "loop": false,
+   "origin_px": [
+    24,
+    41
+   ]
+  },
+  "sit-south": {
+   "file": "street_cat-sit-south.png",
+   "frame_w": 48,
+   "frame_h": 48,
+   "frames": 8,
+   "fps": 8,
+   "loop": false,
+   "origin_px": [
+    24,
+    41
+   ]
+  },
+  "sit-west": {
+   "file": "street_cat-sit-west.png",
+   "frame_w": 48,
+   "frame_h": 48,
+   "frames": 8,
+   "fps": 8,
+   "loop": false,
+   "origin_px": [
+    24,
+    41
+   ]
+  },
+  "walk-east": {
+   "file": "street_cat-walk-east.png",
+   "frame_w": 48,
+   "frame_h": 48,
+   "frames": 6,
+   "fps": 8,
+   "loop": true,
+   "origin_px": [
+    24,
+    41
+   ]
+  },
+  "walk-north": {
+   "file": "street_cat-walk-north.png",
+   "frame_w": 48,
+   "frame_h": 48,
+   "frames": 6,
+   "fps": 8,
+   "loop": true,
+   "origin_px": [
+    24,
+    41
+   ]
+  },
+  "walk-south": {
+   "file": "street_cat-walk-south.png",
+   "frame_w": 48,
+   "frame_h": 48,
+   "frames": 6,
+   "fps": 8,
+   "loop": true,
+   "origin_px": [
+    24,
+    41
+   ]
+  },
+  "walk-west": {
+   "file": "street_cat-walk-west.png",
+   "frame_w": 48,
+   "frame_h": 48,
+   "frames": 6,
+   "fps": 8,
+   "loop": true,
+   "origin_px": [
+    24,
+    41
+   ]
+  },
+  "yawn-east": {
+   "file": "street_cat-yawn-east.png",
+   "frame_w": 48,
+   "frame_h": 48,
+   "frames": 11,
+   "fps": 8,
+   "loop": false,
+   "origin_px": [
+    24,
+    41
+   ]
+  },
+  "yawn-north": {
+   "file": "street_cat-yawn-north.png",
+   "frame_w": 48,
+   "frame_h": 48,
+   "frames": 11,
+   "fps": 8,
+   "loop": false,
+   "origin_px": [
+    24,
+    41
+   ]
+  },
+  "yawn-south": {
+   "file": "street_cat-yawn-south.png",
+   "frame_w": 48,
+   "frame_h": 48,
+   "frames": 11,
+   "fps": 8,
+   "loop": false,
+   "origin_px": [
+    24,
+    41
+   ]
+  },
+  "yawn-west": {
+   "file": "street_cat-yawn-west.png",
+   "frame_w": 48,
+   "frame_h": 48,
+   "frames": 11,
+   "fps": 8,
+   "loop": false,
+   "origin_px": [
+    24,
+    41
+   ]
+  }
+ }
+}

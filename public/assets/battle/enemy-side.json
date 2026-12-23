@@ -1,0 +1,588 @@
+{
+ "_note": "Foe battle side views, facing LEFT (the foes stand on the right; made facing right and mirrored). 96x96 frames, drawn at 3x like the fronts; feet aligned with <id>-battle-front. idle loops (8 fps); attack and hurt play once (12 fps) then return to idle. hitFrame = where damage/fx land. <id>-side.png = the still.",
+ "loud_voice": {
+  "still": "loud_voice-side.png",
+  "hurt": {
+   "file": "loud_voice-side-hurt.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 7,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 1
+  },
+  "idle": {
+   "file": "loud_voice-side-idle.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 8,
+   "loop": true
+  },
+  "attack": {
+   "file": "loud_voice-side-attack.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 4
+  }
+ },
+ "cucumber_phantom": {
+  "still": "cucumber_phantom-side.png",
+  "attack": {
+   "file": "cucumber_phantom-side-attack.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 4
+  },
+  "idle": {
+   "file": "cucumber_phantom-side-idle.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 8,
+   "loop": true
+  },
+  "hurt": {
+   "file": "cucumber_phantom-side-hurt.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 7,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 1
+  }
+ },
+ "seagull_thief": {
+  "still": "seagull_thief-side.png",
+  "hurt": {
+   "file": "seagull_thief-side-hurt.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 7,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 1
+  },
+  "attack": {
+   "file": "seagull_thief-side-attack.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 4
+  },
+  "idle": {
+   "file": "seagull_thief-side-idle.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 8,
+   "loop": true
+  }
+ },
+ "bath_slime": {
+  "still": "bath_slime-side.png",
+  "idle": {
+   "file": "bath_slime-side-idle.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 8,
+   "loop": true
+  },
+  "attack": {
+   "file": "bath_slime-side-attack.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 4
+  },
+  "hurt": {
+   "file": "bath_slime-side-hurt.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 7,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 1
+  }
+ },
+ "puddle_beetle": {
+  "still": "puddle_beetle-side.png",
+  "idle": {
+   "file": "puddle_beetle-side-idle.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 8,
+   "loop": true
+  },
+  "attack": {
+   "file": "puddle_beetle-side-attack.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 4
+  },
+  "hurt": {
+   "file": "puddle_beetle-side-hurt.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 7,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 1
+  }
+ },
+ "grumpy_moth": {
+  "still": "grumpy_moth-side.png",
+  "hurt": {
+   "file": "grumpy_moth-side-hurt.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 7,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 1
+  },
+  "idle": {
+   "file": "grumpy_moth-side-idle.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 8,
+   "loop": true
+  },
+  "attack": {
+   "file": "grumpy_moth-side-attack.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 4
+  }
+ },
+ "crow_king": {
+  "still": "crow_king-side.png",
+  "idle": {
+   "file": "crow_king-side-idle.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 8,
+   "loop": true
+  },
+  "hurt": {
+   "file": "crow_king-side-hurt.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 7,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 1
+  },
+  "attack": {
+   "file": "crow_king-side-attack.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 4
+  }
+ },
+ "_note_v2": "Foes v2 (night_siren ... exam_week) were made facing LEFT directly. volt_boys frames are 128x96 and it also has a looping \"dance\" (win pose).",
+ "night_siren": {
+  "still": "night_siren-side.png",
+  "idle": {
+   "file": "night_siren-side-idle.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 8,
+   "loop": true
+  },
+  "attack": {
+   "file": "night_siren-side-attack.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 4
+  },
+  "hurt": {
+   "file": "night_siren-side-hurt.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 2
+  }
+ },
+ "manager_gastro": {
+  "still": "manager_gastro-side.png",
+  "idle": {
+   "file": "manager_gastro-side-idle.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 8,
+   "loop": true
+  },
+  "attack": {
+   "file": "manager_gastro-side-attack.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 4
+  },
+  "hurt": {
+   "file": "manager_gastro-side-hurt.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 2
+  },
+  "walk": {
+   "file": "manager_gastro-side-walk.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 8,
+   "fps": 10,
+   "loop": true
+  }
+ },
+ "water_lady": {
+  "still": "water_lady-side.png",
+  "idle": {
+   "file": "water_lady-side-idle.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 8,
+   "loop": true
+  },
+  "attack": {
+   "file": "water_lady-side-attack.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 4
+  },
+  "hurt": {
+   "file": "water_lady-side-hurt.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 2
+  }
+ },
+ "volt_boys": {
+  "still": "volt_boys-side.png",
+  "idle": {
+   "file": "volt_boys-side-idle.png",
+   "frame_w": 128,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 8,
+   "loop": true
+  },
+  "attack": {
+   "file": "volt_boys-side-attack.png",
+   "frame_w": 128,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 4
+  },
+  "hurt": {
+   "file": "volt_boys-side-hurt.png",
+   "frame_w": 128,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 2
+  },
+  "dance": {
+   "file": "volt_boys-side-dance.png",
+   "frame_w": 128,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 8,
+   "loop": true
+  }
+ },
+ "freezing_sea_wind": {
+  "still": "freezing_sea_wind-side.png",
+  "idle": {
+   "file": "freezing_sea_wind-side-idle.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 8,
+   "loop": true
+  },
+  "attack": {
+   "file": "freezing_sea_wind-side-attack.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 4
+  },
+  "hurt": {
+   "file": "freezing_sea_wind-side-hurt.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 2
+  }
+ },
+ "exam_week": {
+  "still": "exam_week-side.png",
+  "idle": {
+   "file": "exam_week-side-idle.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 8,
+   "loop": true
+  },
+  "attack": {
+   "file": "exam_week-side-attack.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 4
+  },
+  "hurt": {
+   "file": "exam_week-side-hurt.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 6,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 2
+  }
+ },
+ "red_dot": {
+  "still": "red_dot-side.png",
+  "idle": {
+   "file": "red_dot-side-idle.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 8,
+   "loop": true
+  },
+  "attack": {
+   "file": "red_dot-side-attack.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 4
+  },
+  "hurt": {
+   "file": "red_dot-side-hurt.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 2
+  }
+ },
+ "crow_king_2": {
+  "still": "crow_king_2-side.png",
+  "idle": {
+   "file": "crow_king_2-side-idle.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 8,
+   "loop": true
+  },
+  "hurt": {
+   "file": "crow_king_2-side-hurt.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 7,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 1
+  },
+  "attack": {
+   "file": "crow_king_2-side-attack.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 4
+  }
+ },
+ "_note_6px": "manager_gastro_6 and volt_boys_6: the same people redrawn at the party's pixel size (draw at 6x), for the new battle look. Feet on row 94 in every frame.",
+ "manager_gastro_6": {
+  "still": "manager_gastro_6-side.png",
+  "idle": {
+   "file": "manager_gastro_6-side-idle.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 8,
+   "loop": true
+  },
+  "attack": {
+   "file": "manager_gastro_6-side-attack.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 4
+  },
+  "hurt": {
+   "file": "manager_gastro_6-side-hurt.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 3
+  },
+  "walk": {
+   "file": "manager_gastro_6-side-walk.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 8,
+   "fps": 10,
+   "loop": true
+  }
+ },
+ "volt_boys_6": {
+  "still": "volt_boys_6-side.png",
+  "idle": {
+   "file": "volt_boys_6-side-idle.png",
+   "frame_w": 128,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 8,
+   "loop": true
+  },
+  "attack": {
+   "file": "volt_boys_6-side-attack.png",
+   "frame_w": 128,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 4
+  },
+  "hurt": {
+   "file": "volt_boys_6-side-hurt.png",
+   "frame_w": 128,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 3
+  },
+  "dance": {
+   "file": "volt_boys_6-side-dance.png",
+   "frame_w": 128,
+   "frame_h": 96,
+   "frames": 6,
+   "fps": 8,
+   "loop": true
+  }
+ },
+ "water_bowl": {
+  "still": "water_bowl-side.png",
+  "idle": {
+   "file": "water_bowl-side-idle.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 8,
+   "loop": true
+  },
+  "attack": {
+   "file": "water_bowl-side-attack.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 4
+  },
+  "hurt": {
+   "file": "water_bowl-side-hurt.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 2
+  }
+ },
+ "water_bowl_low": {
+  "still": "water_bowl_low-side.png",
+  "idle": {
+   "file": "water_bowl_low-side-idle.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 8,
+   "loop": true
+  },
+  "attack": {
+   "file": "water_bowl_low-side-attack.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 4
+  },
+  "hurt": {
+   "file": "water_bowl_low-side-hurt.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 2
+  }
+ }
+}

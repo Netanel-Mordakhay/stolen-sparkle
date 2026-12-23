@@ -1,0 +1,93 @@
+{
+ "_note": "2.5D houses, one storey taller than the flat ones. Stack h25-<house>-front then h25-<house>-roof at the same origin (same canvas). The roof is above the eave row: draw it over the player, and tilt or tint it separately if you like. Side walls are not visible at this front-on angle, so there are no side pieces. footprint = [x0, y0, x1, y1] in canvas px; origin_px = feet (wall base, bottom centre). Same footprint size as the flat object house (old_footprint_size), so map blocks still fit.",
+ "cottage": {
+  "whole": "h25-cottage.png",
+  "front": "h25-cottage-front.png",
+  "roof": "h25-cottage-roof.png",
+  "canvas": [
+   128,
+   144
+  ],
+  "eave_row": 61,
+  "footprint": [
+   23,
+   82,
+   102,
+   118
+  ],
+  "origin_px": [
+   62,
+   118
+  ],
+  "origin": [
+   0.4844,
+   0.8194
+  ],
+  "cast": "wall",
+  "old_footprint_size": [
+   88,
+   36
+  ],
+  "replaces_in_25d": "cottage"
+ },
+ "harbour-house": {
+  "whole": "h25-harbour-house.png",
+  "front": "h25-harbour-house-front.png",
+  "roof": "h25-harbour-house-roof.png",
+  "canvas": [
+   128,
+   144
+  ],
+  "eave_row": 58,
+  "footprint": [
+   19,
+   94,
+   107,
+   119
+  ],
+  "origin_px": [
+   63,
+   119
+  ],
+  "origin": [
+   0.4922,
+   0.8264
+  ],
+  "cast": "wall",
+  "old_footprint_size": [
+   79,
+   25
+  ],
+  "replaces_in_25d": "harbour-house"
+ },
+ "adobe-house": {
+  "whole": "h25-adobe-house.png",
+  "front": "h25-adobe-house-front.png",
+  "roof": "h25-adobe-house-roof.png",
+  "canvas": [
+   96,
+   144
+  ],
+  "eave_row": 34,
+  "footprint": [
+   17,
+   99,
+   79,
+   129
+  ],
+  "origin_px": [
+   48,
+   129
+  ],
+  "origin": [
+   0.5,
+   0.8958
+  ],
+  "cast": "wall",
+  "old_footprint_size": [
+   54,
+   30
+  ],
+  "replaces_in_25d": "adobe-house"
+ }
+}

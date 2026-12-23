@@ -1,0 +1,12 @@
+{
+ "_note": "Weak-spot type icons, hand-drawn. 12x12 frames left to right; draw at 2x/3x nearest under each foe. \"?\" until revealed.",
+ "frame_w": 12,
+ "frame_h": 12,
+ "frames": {
+  "sharp": 0,
+  "fluffy": 1,
+  "splashy": 2,
+  "silly": 3,
+  "?": 4
+ }
+}

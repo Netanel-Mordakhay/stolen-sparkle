@@ -1,0 +1,63 @@
+# Route 3: Negev Dunes, the long road south past the university campus (Ben-Gurion University of the Negev). Story-owned.
+# Round 3: Exam Week (his studies) and Home Fret Command (an alert that follows you) live here. The Closed Door gag, the Dune Hiker and Omer are gone from this map.
+
+dunes_sign:
+  - narrator: sign
+
+bgu_sign:
+  - narrator: sign
+
+cactus:
+  - narrator: look
+  - fx: linux hop
+  - narrator: poke
+  - fx: linux anger
+  - narrator: ouch
+
+dry_river:
+  - narrator: look
+
+# The campus gate (the old ruined gate).
+ruined_gate:
+  - narrator: look
+  - fx: grace question
+  - narrator: judge
+
+# Exam Week: an algorithms exam in paper form. Stands at the campus gate and walks up to you. On the main path.
+exam_week_encounter:
+  - fx: exam_week hop
+  - narrator: papers
+  - exam_week: question
+  - nati: ready
+  - fx: grace sigh
+  - cutin: grace_judge
+  - narrator: chapter
+  - battle: exam_week_fight
+  - set: exam_week_beaten
+  - narrator: scatter
+
+# Battle-scripted
+exam_week_quiz:
+  - exam_week: q1
+  - exam_week: q2
+  - exam_week: q3
+
+# Home Fret Command: off the main path, a very short fight. Only if you walk near it.
+midnight_sirens_encounter:
+  - fx: screen shake
+  - narrator: wail
+  - nati: callback
+  - nati: volume
+  - fx: nati anger
+  - narrator: mash
+  - battle: night_siren_fight
+  - set: midnight_sirens_beaten
+  - narrator: after
+
+# Battle-scripted
+night_siren_scene:
+  - narrator: volume
+
+camel_talk:
+  - narrator: look
+  - camel: hello

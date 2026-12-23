@@ -1,0 +1,554 @@
+{
+"roles": {
+"ground": "flat, under everything",
+"water": "flat, animated glints ok",
+"shore": "flat edge",
+"tallgrass": "flat, grass sway",
+"above": "drawn over the player (roof/crown)",
+"wall-front": "vertical front face, y-sorted",
+"wall-base": "vertical base with door/steps",
+"trunk": "y-sorted",
+"object": "y-sorted prop",
+"decor": "flat decor",
+"empty": "unused"
+},
+"tiles": {
+"0": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"1": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"2": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"3": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"4": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"5": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"6": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"7": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"8": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"9": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"10": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"11": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"12": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"13": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"14": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"15": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"16": {
+"role": "water",
+"blocks": true,
+"cast": "none"
+},
+"17": {
+"role": "shore",
+"blocks": true,
+"cast": "none"
+},
+"18": {
+"role": "shore",
+"blocks": true,
+"cast": "none"
+},
+"19": {
+"role": "shore",
+"blocks": true,
+"cast": "none"
+},
+"20": {
+"role": "shore",
+"blocks": true,
+"cast": "none"
+},
+"21": {
+"role": "shore",
+"blocks": true,
+"cast": "none"
+},
+"22": {
+"role": "shore",
+"blocks": true,
+"cast": "none"
+},
+"23": {
+"role": "shore",
+"blocks": false,
+"cast": "none"
+},
+"24": {
+"role": "shore",
+"blocks": true,
+"cast": "none"
+},
+"25": {
+"role": "shore",
+"blocks": true,
+"cast": "none"
+},
+"26": {
+"role": "shore",
+"blocks": true,
+"cast": "none"
+},
+"27": {
+"role": "shore",
+"blocks": false,
+"cast": "none"
+},
+"28": {
+"role": "shore",
+"blocks": true,
+"cast": "none"
+},
+"29": {
+"role": "shore",
+"blocks": false,
+"cast": "none"
+},
+"30": {
+"role": "shore",
+"blocks": false,
+"cast": "none"
+},
+"31": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"32": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"33": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"34": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"35": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"36": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"37": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"38": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"39": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"40": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"41": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"42": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"43": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"44": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"45": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"46": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"47": {
+"role": "tallgrass",
+"blocks": false,
+"cast": "none"
+},
+"48": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"49": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"50": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"51": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"52": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"53": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"54": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"55": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"56": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"57": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"58": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"59": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"60": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"61": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"62": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"63": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"64": {
+"role": "water",
+"blocks": true,
+"cast": "none"
+},
+"65": {
+"role": "shore",
+"blocks": true,
+"cast": "none"
+},
+"66": {
+"role": "shore",
+"blocks": true,
+"cast": "none"
+},
+"67": {
+"role": "shore",
+"blocks": true,
+"cast": "none"
+},
+"68": {
+"role": "shore",
+"blocks": true,
+"cast": "none"
+},
+"69": {
+"role": "shore",
+"blocks": true,
+"cast": "none"
+},
+"70": {
+"role": "shore",
+"blocks": true,
+"cast": "none"
+},
+"71": {
+"role": "shore",
+"blocks": false,
+"cast": "none"
+},
+"72": {
+"role": "shore",
+"blocks": true,
+"cast": "none"
+},
+"73": {
+"role": "shore",
+"blocks": true,
+"cast": "none"
+},
+"74": {
+"role": "shore",
+"blocks": true,
+"cast": "none"
+},
+"75": {
+"role": "shore",
+"blocks": false,
+"cast": "none"
+},
+"76": {
+"role": "shore",
+"blocks": true,
+"cast": "none"
+},
+"77": {
+"role": "shore",
+"blocks": false,
+"cast": "none"
+},
+"78": {
+"role": "shore",
+"blocks": false,
+"cast": "none"
+},
+"79": {
+"role": "ground",
+"blocks": false,
+"cast": "none"
+},
+"80": {
+"role": "above",
+"blocks": true,
+"cast": "wall"
+},
+"81": {
+"role": "above",
+"blocks": true,
+"cast": "wall"
+},
+"82": {
+"role": "above",
+"blocks": true,
+"cast": "wall"
+},
+"83": {
+"role": "above",
+"blocks": true,
+"cast": "wall"
+},
+"84": {
+"role": "above",
+"blocks": false,
+"cast": "tree"
+},
+"85": {
+"role": "above",
+"blocks": false,
+"cast": "tree"
+},
+"86": {
+"role": "object",
+"blocks": true,
+"cast": "prop"
+},
+"87": {
+"role": "object",
+"blocks": true,
+"cast": "prop"
+},
+"88": {
+"role": "object",
+"blocks": true,
+"cast": "prop"
+},
+"89": {
+"role": "decor",
+"blocks": false,
+"cast": "none"
+},
+"96": {
+"role": "above",
+"blocks": true,
+"cast": "wall"
+},
+"97": {
+"role": "above",
+"blocks": true,
+"cast": "wall"
+},
+"98": {
+"role": "above",
+"blocks": true,
+"cast": "wall"
+},
+"99": {
+"role": "above",
+"blocks": true,
+"cast": "wall"
+},
+"100": {
+"role": "above",
+"blocks": false,
+"cast": "tree"
+},
+"101": {
+"role": "above",
+"blocks": false,
+"cast": "tree"
+},
+"112": {
+"role": "wall-front",
+"blocks": true,
+"cast": "wall"
+},
+"113": {
+"role": "wall-front",
+"blocks": true,
+"cast": "wall"
+},
+"114": {
+"role": "wall-front",
+"blocks": true,
+"cast": "wall"
+},
+"115": {
+"role": "wall-front",
+"blocks": true,
+"cast": "wall"
+},
+"116": {
+"role": "trunk",
+"blocks": true,
+"cast": "tree"
+},
+"117": {
+"role": "trunk",
+"blocks": true,
+"cast": "tree"
+},
+"128": {
+"role": "wall-base",
+"blocks": true,
+"cast": "wall"
+},
+"129": {
+"role": "wall-base",
+"blocks": true,
+"cast": "wall"
+},
+"130": {
+"role": "wall-base",
+"blocks": true,
+"cast": "wall"
+},
+"131": {
+"role": "wall-base",
+"blocks": true,
+"cast": "wall"
+}
+},
+"cast": {
+"wall": "casts a long wall shadow",
+"tree": "casts a round canopy shadow",
+"prop": "small drop shadow",
+"none": "casts nothing"
+},
+"note": "above on cottage tiles (ids 80-83, 96-99) casts as wall, not tree"
+}

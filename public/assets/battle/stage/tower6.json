@@ -1,0 +1,84 @@
+{
+ "_note": "6 screen px per art pixel. Canvas 384x192, view 320x180 at (32,6). Order = draw order; fighters go between heap-right and shaft. shaft is additive. Only front-* may be blurred, and wall a touch.",
+ "canvas": [
+  384,
+  192
+ ],
+ "view_offset": [
+  32,
+  6
+ ],
+ "horizon": 108,
+ "light": {
+  "x": 262,
+  "y": 50,
+  "tint": "#b0a8ec",
+  "shadow_dir": [
+   -1,
+   0.45
+  ]
+ },
+ "layers": [
+  {
+   "key": "tower6-wall",
+   "x": 0,
+   "y": 0,
+   "parallax": 0.25
+  },
+  {
+   "key": "tower6-floor",
+   "x": 0,
+   "y": 108,
+   "parallax": 0.6
+  },
+  {
+   "key": "tower6-throne",
+   "x": 120,
+   "y": 50,
+   "parallax": 0.4
+  },
+  {
+   "key": "tower6-column-left",
+   "x": 30,
+   "y": 0,
+   "parallax": 0.5
+  },
+  {
+   "key": "tower6-column-right",
+   "x": 328,
+   "y": 0,
+   "parallax": 0.5
+  },
+  {
+   "key": "tower6-heap-left",
+   "x": 34,
+   "y": 86,
+   "parallax": 0.55
+  },
+  {
+   "key": "tower6-heap-right",
+   "x": 300,
+   "y": 92,
+   "parallax": 0.6
+  },
+  {
+   "key": "tower6-shaft",
+   "x": 0,
+   "y": 0,
+   "parallax": 0.6,
+   "blend": "ADD"
+  },
+  {
+   "key": "tower6-front-left",
+   "x": 0,
+   "y": 128,
+   "parallax": 1.15
+  },
+  {
+   "key": "tower6-front-right",
+   "x": 308,
+   "y": 128,
+   "parallax": 1.15
+  }
+ ]
+}

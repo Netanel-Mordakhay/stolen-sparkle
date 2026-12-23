@@ -1,0 +1,45 @@
+# English text for the Negev Dunes (and the campus gate).
+
+dunes_sign:
+  sign: "NEGEV DUNES. Warning: sand. Also more sand. Be'er Sheva: that way. The university: also that way."
+
+bgu_sign:
+  sign: "BEN-GURION UNIVERSITY OF THE NEGEV. Quiet, please. Exams in progress. (They are always in progress.)"
+
+cactus:
+  look: "A fat green cactus with a surprising number of opinions."
+  poke: "Linux pokes the cactus. Linux regrets it immediately."
+  ouch: "Linux is now a very small, very offended black cat."
+
+dry_river:
+  look: "Pebbles and dust where a river used to be. One very surprised lizard lives here now."
+
+ruined_gate:
+  look: "The old campus gate of Ben-Gurion University. Students with backpacks and very large coffees shuffle through, looking like they have not slept since Tuesday."
+  judge: "Grace stares at the gate. She has heard a lot about this place. Mostly at dinner."
+
+exam_week_encounter:
+  papers: "A tower of papers wobbles out of the campus gate, a pencil sticking out of the top like a moustache."
+  question: "Question one! What is the running time of 'Sir Nati, come to dinner'? Hint: it has been 'one more chapter' for years."
+  ready: "Just one more chapter… I mean, I'm ready. I have a sword. And a pencil."
+  chapter: "Grace sits down and looks at the horizon. She has heard 'one more chapter' before."
+  scatter: "The papers flutter down and settle. Every answer was C. Nobody knows why."
+
+exam_week_quiz:
+  q1: "Is O(n²) too many cats? Show your work."
+  q2: "Prove that this fight terminates. You have forty-five minutes."
+  q3: "Sort the party by snacks. No recursion allowed."
+
+midnight_sirens_encounter:
+  wail: "BZZZT-WAAAIL! A phone lying in the sand screams 'Home Front Command Alert' at full volume."
+  callback: "Oh damn. Another alarm... Forgot how many of those me and Nastia had to suffer in Be'er Sheva."
+  volume: "Where is the VOLUME? WHERE IS THE VOLUME?!"
+  mash: "Sir Nati mashes the volume button. It only goes up."
+  after: "The phone chirps 'All clear'. The alert goes quiet."
+
+night_siren_scene:
+  volume: "The volume only goes up. Sir Nati tries again."
+
+camel_talk:
+  look: "A camel stands half on the road, chewing slowly. Everyone goes around. It is somehow your fault."
+  hello: "I am not blocking the road. The road is going around me."

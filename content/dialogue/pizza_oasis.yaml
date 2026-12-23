@@ -1,0 +1,247 @@
+# Town 3: Be'er Sheva (map id pizza_oasis): their years together there. Story-owned.
+# Round 3: the Grand Canyon mall front (Gastro's clothing manager), the Water Lady's window, Caldo, the band (Johnny drums, Eli and Sir Nati guitar).
+# Memories here: Our first apartment, Caldo, First show (Guns N' Roses, next to the band jam).
+
+oasis_sign:
+  - narrator: sign
+
+grand_canyon_sign:
+  - narrator: sign
+
+palm_pond:
+  - narrator: look
+  - fx: linux splash
+  - cutin: linux_splash
+  - narrator: splash
+
+# The pizza stall: memory photo.
+caldo_stall:
+  - if: photo_caldo
+    then: caldo_again
+  - narrator: look
+  - fx: nati heart
+  - narrator: sniff
+  - fx: linux hop
+  - narrator: pizza
+  - photo: caldo
+
+caldo_again:
+  - narrator: again
+  - photo: caldo
+  - heal: party
+
+# Memory: Our first apartment.
+first_apartment:
+  - if: photo_our_first_apartment
+    then: first_apartment_again
+  - narrator: look
+  - narrator: smile
+  - photo: our_first_apartment
+
+first_apartment_again:
+  - narrator: again
+  - photo: our_first_apartment
+
+# Memory: First show (Guns N' Roses), by the band jam.
+first_show:
+  - if: photo_first_show
+    then: first_show_again
+  - narrator: look
+  - narrator: smile
+  - photo: first_show
+
+first_show_again:
+  - narrator: again
+  - photo: first_show
+
+# Johnny (Yonatan) plays drums, Eli and Sir Nati play guitar.
+yonatan_talk:
+  - if: band_jammed
+    then: yonatan_jammed
+  - if: yonatan_met
+    then: yonatan_again
+  - yonatan: hello
+  - yonatan: bird
+  - yonatan: band
+  - set: yonatan_met
+
+yonatan_again:
+  - yonatan: again
+
+# After the jam with Eli (flag band_jammed): the band is complete now.
+yonatan_jammed:
+  - yonatan: after
+
+eli_talk:
+  - if: eli_met
+    then: eli_again
+  - eli: hello
+  - eli: school
+  - eli: gig
+  - choice:
+      - say: join
+        then: band_join
+      - say: skip
+        then: band_skip
+
+band_join:
+  - fx: screen stage
+  - jam: band
+  - set: band_jammed
+  - goto: eli_clue
+
+band_skip:
+  - eli: ok
+  - goto: eli_clue
+
+# Eli gives the tower clue (the Oasis Elder is cut).
+eli_clue:
+  - eli: tower
+  - eli: dot
+  - set: clue_tower
+  - set: eli_met
+
+eli_again:
+  - eli: again
+
+# Blocker: the Tower Trail exit until the clue is known.
+tower_trail_not_yet:
+  - narrator: blocked
+
+# The Water Lady: stays at her window above. A "!" over the window, then the bucket. Off the main path, only if you pass near.
+water_lady_porch:
+  - fx: screen splash
+  - narrator: plop
+  - nati: really
+  - water_lady: oh
+  - narrator: no_plants
+  - battle: water_lady_fight
+  - set: water_lady_beaten
+  - water_lady: after
+
+# Gastro's clothing manager: outside the Grand Canyon shop front. Anastasia's old boss. On the main path.
+# He asks about HER first, so Sir Nati's line lands. Strict and silly, never cruel.
+gastro_shift:
+  - narrator: clipboard
+  - manager_gastro: where
+  - nati: not_here
+  - manager_gastro: notice
+  - manager_gastro: folder
+  - fx: nati anger
+  - nati: stand_up
+  - manager_gastro: clipboard_talk
+  - nati: quest
+  - battle: gastro_fight
+  - set: gastro_beaten
+  - fx: manager_gastro sweat
+  - manager_gastro: g_again
+  - anastasia: g_enter
+  - manager_gastro: g_wait
+  - anastasia: g_where
+  - manager_gastro: g_reply
+  - anastasia: g_close1
+  - anastasia: g_close2
+  - manager_gastro: after
+  - set: boss_shutdown
+  - fx: nati sweat
+  - anastasia: g_turn
+  - anastasia: g_prompt
+  - choice:
+      - say: e3_glass_pick
+        then: e3_glass
+      - say: e3_crow_pick
+        then: e3_crow
+      - say: e3_area_pick
+        then: e3_area
+
+# Choice E3 (why is he there). Every branch ends with her letting it go for now.
+e3_glass:
+  - set: e3_glass
+  - nati: reply
+  - anastasia: react
+  - goto: boss_end
+e3_crow:
+  - set: e3_crow
+  - nati: reply
+  - anastasia: react
+  - goto: boss_end
+e3_area:
+  - set: e3_area
+  - nati: reply
+  - anastasia: react
+  - goto: boss_end
+
+boss_end:
+  - anastasia: g_after
+  - narrator: g_look
+  - narrator: g_exit
+
+# Battle-scripted
+gastro_clipboard:
+  - manager_gastro: ask
+
+# Anastasia's second note (map trigger in Be'er Sheva, once).
+anastasia_note_2:
+  - narrator: pigeon
+  - card: note_card
+  - if: e1_sofa
+    then: note2_sofa
+  - if: e1_marathon
+    then: note2_marathon
+  - if: e1_keys
+    then: note2_keys
+  - goto: note2_soy
+
+# Her P.S. reacts to the excuse he chose at the port (E1). The card itself never changes.
+note2_sofa:
+  - card: ps
+  - goto: note2_soy
+note2_marathon:
+  - card: ps
+  - goto: note2_soy
+note2_keys:
+  - card: ps
+  - goto: note2_soy
+
+note2_soy:
+  - card: ps
+  - card: close
+  - fx: nati sweat
+  - nati: "[worried] e2_prompt"
+  - choice:
+      - say: e2_soy_pick
+        then: e2_soy
+      - say: e2_camel_pick
+        then: e2_camel
+      - say: e2_world_pick
+        then: e2_world
+
+# Choice E2. Soy milk is her errand in every branch, so "Even the soy milk" in the ending is always true.
+e2_soy:
+  - set: e2_soy
+  - nati: "[worried] dodge"
+  - linux: why
+  - narrator: judged
+  - set: note_oasis_read
+e2_camel:
+  - set: e2_camel
+  - nati: reply
+  - grace: cat
+  - narrator: judged
+  - set: note_oasis_read
+e2_world:
+  - set: e2_world
+  - nati: reply
+  - linux: cat
+  - narrator: judged
+  - set: note_oasis_read
+
+pizza_courier_oasis_talk:
+  - pizza_courier: hello
+
+sleeping_student_talk:
+  - narrator: look
+  - sleeping_student: zzz
+
+trolley_grandma_talk:
+  - trolley_grandma: hello

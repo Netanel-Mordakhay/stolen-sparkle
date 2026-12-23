@@ -1,0 +1,4 @@
+# Item names and descriptions. Never name the secret here: it stays "??? (Shiny Thing)".
+shiny_thing:
+  name: "??? (Shiny Thing)"
+  desc: "A small, glowing thing wrapped in cloth. Handle with care."

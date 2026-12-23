@@ -1,0 +1,63 @@
+# Monsters (numbers only; names and flavour in locales monsters.yaml). Placeholder test monsters.
+
+puddle_beetle:
+  type: splashy
+  stats: { hp: 30, attack: 8, defense: 8, speed: 6 }
+  moves: [splash, shell_bump, soak, skitter]
+
+grumpy_moth:
+  type: fluffy
+  stats: { hp: 34, attack: 9, defense: 7, speed: 10 }
+  moves: [dust_cloud, flutter_slap, lamp_stare, grumble]
+
+# Round 2 bosses (names and flavour by Story; numbers here).
+# The Red Dot: elusive = only Sir Nati's hits land; the cats get distracted and miss (docs/story/characters/red-dot.md).
+red_dot:
+  type: silly
+  elusive: true
+  hits: 3 # three of Sir Nati's hits end it
+  stats: { hp: 26, attack: 8, defense: 7, speed: 16 }
+  moves: [skitter, zoomies, lamp_stare]
+
+crow_king:
+  type: sharp
+  stats: { hp: 48, attack: 11, defense: 9, speed: 10 }
+  moves: [precise_swipe, dramatic_speech, flutter_slap, dust_cloud]
+
+# Linux's water bowl: the first fight, at home. Very easy, about a minute (docs/story/water-bowl.md).
+water_bowl:
+  type: splashy
+  stats: { hp: 40, attack: 5, defense: 8, speed: 5 }
+  moves: [bowl_slosh, bowl_flood, bowl_splash_back]
+
+# Foes v2 (Story: docs/story/foes-v2.md). Names and flavour in locales monsters.yaml.
+# The Midnight Sirens (shown name): a normal visible foe near home.
+night_siren:
+  type: sharp
+  stats: { hp: 30, attack: 8, defense: 7, speed: 9 }
+  moves: [wail, precise_swipe, phone_buzz]
+
+water_lady:
+  type: splashy
+  stats: { hp: 28, attack: 8, defense: 7, speed: 6 }
+  moves: [bucket_drop, splash, judging_stare]
+
+manager_gastro:
+  type: silly
+  stats: { hp: 32, attack: 9, defense: 8, speed: 9 }
+  moves: [reply_all, overtime, judging_stare]
+
+volt_boys:
+  type: sharp
+  stats: { hp: 34, attack: 10, defense: 7, speed: 13 }
+  moves: [wheelie, bass_drop, three_on_one]
+
+freezing_sea_wind:
+  type: splashy
+  stats: { hp: 36, attack: 10, defense: 8, speed: 10 }
+  moves: [icy_gust, soak, wail]
+
+exam_week:
+  type: silly
+  stats: { hp: 34, attack: 10, defense: 9, speed: 8 }
+  moves: [pop_quiz, dust_cloud, overtime, grumble]

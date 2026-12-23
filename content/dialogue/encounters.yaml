@@ -1,0 +1,41 @@
+# Round 2 encounters: comic setups (replace the walk-up), first strike / ambush, the cats' warnings.
+# Each setup runs BEFORE the battle starts, then the existing <npc>_spotted script continues (its first "hey" line can be dropped if the setup covers it).
+
+# --- Challenger setups (trainers)
+setup_bug_kid:
+  - narrator: net
+  - bug_kid: pose
+setup_crow_king:
+  - narrator: spin
+  - crow_king: entrance
+setup_red_dot:
+  - narrator: dot_appears
+  - grace: alert
+
+# --- Visible wild foes (they wander on the map; touching one starts a fight)
+first_strike_a:
+  - narrator: napping
+first_strike_b:
+  - narrator: napping
+first_strike_c:
+  - narrator: napping
+ambushed_a:
+  - narrator: ambush
+ambushed_b:
+  - narrator: ambush
+ambushed_c:
+  - narrator: ambush
+
+# --- The cats warn you (play when a foe comes close; Code picks the one that fits)
+grace_alert:
+  - grace: alert
+  - fx: grace alert
+  - narrator: grace_ears
+linux_hide:
+  - fx: linux hide
+  - narrator: linux_hide
+grace_alert_calm:
+  - narrator: alert_calm
+linux_hide_loud:
+  - fx: linux hide
+  - narrator: linux_hide_loud

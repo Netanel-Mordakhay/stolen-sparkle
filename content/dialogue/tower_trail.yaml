@@ -1,0 +1,112 @@
+# Route 4: Tower Trail. The Red Dot: a laser pointer's dot, silent, not a real enemy. Story-owned.
+
+trail_sign:
+  - narrator: sign
+
+red_dot_encounter:
+  - narrator: appear
+  - fx: grace alert
+  - fx: linux alert
+  - narrator: gasp
+  - nati: dot
+  - narrator: tell_cats
+  - fx: grace hop
+  - fx: linux hop
+  - cutin: cats_dot
+  - narrator: frenzy
+  - nati: stern
+  - battle: red_dot_fight
+  - set: red_dot_beaten
+  - goto: red_dot_defeat
+
+red_dot_defeat:
+  - fx: screen glow
+  - narrator: fades
+  - fx: grace sigh
+  - narrator: aftermath
+  - nati: onward
+
+# Battle-scripted lines (the dot says nothing: only what the cats do)
+red_dot_taunt_1:
+  - narrator: wiggle_left
+red_dot_taunt_2:
+  - narrator: zip_right
+red_dot_taunt_3:
+  - narrator: stops
+
+# Anastasia's third note (map trigger on the trail, once).
+anastasia_note_3:
+  - narrator: pigeon
+  - card: note_card
+  - if: e2_soy
+    then: note3_soy
+  - if: e2_camel
+    then: note3_camel
+  - if: e2_world
+    then: note3_world
+  - goto: note3_e3
+
+# P.S. lines: one reacts to the excuse at Be'er Sheva (E2), one to what he said to her face (E3). The card itself never changes.
+note3_soy:
+  - card: ps
+  - goto: note3_e3
+note3_camel:
+  - card: ps
+  - goto: note3_e3
+note3_world:
+  - card: ps
+  - goto: note3_e3
+
+note3_e3:
+  - if: e3_glass
+    then: note3_glass
+  - if: e3_crow
+    then: note3_crow
+  - if: e3_area
+    then: note3_area
+  - goto: note3_end
+note3_glass:
+  - card: ps
+  - goto: note3_end
+note3_crow:
+  - card: ps
+  - goto: note3_end
+note3_area:
+  - card: ps
+  - goto: note3_end
+
+note3_end:
+  - card: close
+  - fx: nati sweat
+  - nati: "[worried] e4_prompt"
+  - choice:
+      - say: e4_roof_pick
+        then: e4_roof
+      - say: e4_chapter_pick
+        then: e4_chapter
+      - say: e4_queue_pick
+        then: e4_queue
+
+# Choice E4. The old roof line is option A, unchanged.
+e4_roof:
+  - set: e4_roof
+  - nati: "[worried] almost"
+  - fx: grace sigh
+  - narrator: grace_roof
+  - set: note_trail_read
+e4_chapter:
+  - set: e4_chapter
+  - nati: reply
+  - narrator: cat
+  - set: note_trail_read
+e4_queue:
+  - set: e4_queue
+  - nati: reply
+  - linux: cat
+  - set: note_trail_read
+
+camel_trail_talk:
+  - camel: hello
+
+lost_tourist_talk:
+  - lost_tourist: hello

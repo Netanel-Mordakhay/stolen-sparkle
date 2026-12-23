@@ -1,0 +1,17 @@
+# Our three fighters (numbers only; names in locales names.yaml). Exactly 4 moves each.
+# Code owns the numbers and balances them.
+
+nati:
+  type: sharp
+  stats: { hp: 44, attack: 10, defense: 9, speed: 9 }
+  moves: [sword_slash, shield_bash, dramatic_speech, heroic_pose]
+
+grace:
+  type: fluffy
+  stats: { hp: 36, attack: 9, defense: 8, speed: 12 }
+  moves: [precise_swipe, fluff_up, judging_stare, cat_nap]
+
+linux:
+  type: silly
+  stats: { hp: 40, attack: 11, defense: 7, speed: 13 }
+  moves: [zoomies, knock_it_over, loud_meow, pounce]

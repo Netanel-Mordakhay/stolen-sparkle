@@ -1,0 +1,28 @@
+# The last scene. Loaded only at the very end (separate chunk, text encoded at build time).
+# Story-owned. Text: locales/<lang>/epilogue.yaml  (keys: epilogue.<script>.<line>)
+# Round 3 staging: no guests. He arrives home at dusk; she comes out. Lanterns light AFTER the reveal; a muffled cheer behind the wall after the yes.
+# Netanel's own words (speech_1, speech_2, question, yes_a, yes_b) stay exactly as he wrote them. "Now look up." was cut (2026-12-19): the wedding painting follows the cheer.
+# The game WAITS on the final picture until the player advances it: no timers, nothing times out.
+
+finale:
+  - fade: in
+  - narrator: home
+  - anastasia: arrive
+  - anastasia: ask
+  - nati: answer
+  - narrator: opens
+  - sfx: reveal
+  - anastasia: gasp
+  - nati: speech_1
+  - nati: speech_2
+  - nati: question
+  - choice:
+      - say: yes_a
+        then: finale_yes
+      - say: yes_b
+        then: finale_yes
+
+finale_yes:
+  - anastasia: said_yes
+  - narrator: cheer
+  - set: finale_done

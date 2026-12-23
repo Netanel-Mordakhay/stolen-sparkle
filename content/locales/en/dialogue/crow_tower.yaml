@@ -1,0 +1,99 @@
+tower_sign:
+  sign: "CROW TOWER. Every shiny thing you ever lost is inside. No refunds. Do not touch. (He will know.)"
+
+tower_wall_notes:
+  look: "On the tower wall, pinned up like trophies: three folded notes in familiar handwriting. The crow has been reading along."
+  robbed: "He took my notes?! That crow has robbed me TWICE."
+
+hoard_coin:
+  look: "In the hoard, a single coin, still wet. The kind people throw into a fountain."
+  kiryat_gat: "That's from the fountain in Kiryat Gat. He really has been following my route."
+
+hoard_candle:
+  look: "A little glass candle jar, still warm, sits among the spoons."
+  ashdod: "That's the candle from the table by the water. The crow took the candle?!"
+
+hoard_lanyard:
+  look: "A campus lanyard with a dog-eared student card, lying in a pile of buttons."
+  campus: "My old student card. The photo is terrible. The crow is not even sorry."
+
+hoard_pizza_sign:
+  look: "A tiny pizza-slice sign, no bigger than a hand, hangs from a hook."
+  be_er_sheva: "It's from the pizza stall in Be'er Sheva. He stole their SIGN."
+
+hoard_pick:
+  look: "A guitar pick, set on a velvet cushion like a crown jewel."
+  band: "That's mine. The crow was at the jam?!"
+
+hoard_clipboard:
+  look: "A clipboard hangs on a nail, covered in feathers. It has a tab labelled 'WORK'."
+  shudder: "Grace backs away from the clipboard. Some things should stay stolen."
+
+hoard_laser:
+  look: "By the throne lies a small laser pointer, still warm. A claw-sized button on the side. So that was the dot."
+  turn_on: "Linux stares at the pointer. Linux whispers: turn it on."
+  no: "No."
+
+hoard_buttons:
+  look: "A mountain of buttons, thousands of them, glittering like a very flat dragon's hoard."
+  eat: "Linux sniffs a button. Concludes it's not a snack. Concludes it again. Eats a smaller button anyway."
+
+hoard_spoons:
+  look: "A giant barrel of spoons. All of them mismatched. All of them very, very shiny."
+  spoon: "Grace sees a spoon, thinks of her reflection, and approves."
+
+hoard_foil:
+  look: "A wall of crumpled foil, carefully smoothed and hung like fine art. The label says \"Masterpiece No. 7\"."
+  reflect: "Sir Nati checks his reflection in the foil. Still handsome. Still heroic. Good."
+
+hoard_tv:
+  look: "A tiny TV, plugged into nothing, playing the same crow-shaped screensaver on loop."
+  show: "Grace watches for a moment, unimpressed. The show needs better writing."
+
+crown_mirror:
+  look: "A huge mirror in a golden frame. Below it, a sign: 'Behold the King.'"
+  pose: "Sir Nati strikes a heroic pose. The mirror strikes a better one. Annoying."
+
+crow_king_throne:
+  heart_note: "On the throne-room door, a tiny folded note is taped at eye level."
+  heart_card: "—N"
+  heart_react: "The shortest note yet. Somehow the loudest."
+  throne: "The top of the tower. A throne of shiny junk. A very large mirror. And on the throne, a small black crow in an enormous golden crown."
+  greet: "Welcome, brave knight, to my glittering hall! Caw! Behold, the greatest hoard of all!"
+  vain: "I have buttons! Spoons! A broken clock! And now... this. The shiniest thing I have ever seen. Look at it. Look at ME looking at it."
+  demand: "Enough poems. Give back what you took. It is not yours."
+  poem: "Oh knight so bold, so pure of heart, you spoil my day, you spoil my art!"
+  challenge: "To take it back, you'll have to fight! Caw-caw! I'll peck you with all my might!"
+
+crow_king_defeated:
+  sulk: "The Crow King flops onto the throne, his crown tilted. Feathers everywhere. Even his sulking is dramatic."
+  confess: "Fine. You win. I've never had anything like it. I just... wanted it near me. It glowed the way I wish I could."
+  hands_back: "Take it. It's the shiniest thing I've ever seen... It was never mine."
+  button: "May I at least keep this one button? Please?"
+  thanks: "Keep it. Thank you for the poetry. It was terrible. I'll remember it."
+  sigh: "Grace exhales, long and slow. Finally, finally, going home."
+  snack: "Linux has found a loose button and is already eating it."
+  leave: "The Shiny Thing is back in Sir Nati's hands, glowing softly. Time to go home."
+
+crow_king_taunt_start:
+  start: "A battle! How thrilling! Prepare for rhymes!"
+crow_king_taunt_half:
+  half: "Not bad! But I'm still the king of all things shiny!"
+crow_king_taunt_low:
+  low: "My feathers! My exquisite pride!"
+
+crow_king_stage2:
+  fall: "Clunk. The golden crown tumbles off his head and rolls across the floor."
+  fury: "My CROWN! My beautiful, shiny CROWN! Now it is PERSONAL!"
+  shake: "The tower shakes. Somewhere, a spoon rattles loose."
+crow_king_taunt_rage_1:
+  rage: "No crown? No problem! I have SPOONS!"
+crow_king_taunt_rage_2:
+  rage: "Buttons! Thousands of buttons! Caw-caw-CAW!"
+crow_king_taunt_rage_3:
+  rage: "This is my angriest poem. It does not even rhyme!"
+crow_king_finish:
+  finish: "Sir Nati's sword, Grace's claws and Linux's belly-flop land all at once. BONK-FWUMP-SPLAT!"
+
+crow_king_after_chat:
+  chat: "Please don't tell the other birds I lost to a knight with two cats. I have a reputation. I have a crown."

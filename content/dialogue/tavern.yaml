@@ -1,0 +1,127 @@
+# Town 2: Port Ashdod Tavern (the bar at Ashdod port, first date). Story-owned.
+# Round 3: Roei's "Hey, were you done with the..." / "Shh... it's a secret!" is one of the three winks. Genia and Katia are plain and friendly.
+
+tavern_sign:
+  - narrator: sign
+
+jukebox:
+  - narrator: look
+  - fx: linux notes
+  - narrator: dance
+
+# The corner table: memory photo 2.
+corner_table:
+  - if: photo_first_date
+    then: corner_table_again
+  - narrator: look
+  - narrator: sigh
+  - photo: first_date
+
+# Played once on arrival (map trigger, flag port_arrived): the cold, and a warm nod to the first date.
+port_arrival:
+  - fx: screen frost
+  - narrator: wind
+  - narrator: stops
+  - nati: remember
+  - grace: really
+  - nati: correction
+  - linux: outside
+  - fx: grace sigh
+  - cutin: grace_judge
+  - narrator: grace_sigh
+  - grace: route
+  - photo: first_date
+  - narrator: flutter
+  - narrator: pigeon
+  - card: note_card
+  - card: close
+  - nati: "[worried] e1_prompt"
+  - choice:
+      - say: e1_sofa_pick
+        then: e1_sofa
+      - say: e1_marathon_pick
+        then: e1_marathon
+      - say: e1_keys_pick
+        then: e1_keys
+
+# Choice E1 (what to tell her). Each option sets its flag, then the cats, then the shared ending.
+e1_sofa:
+  - set: e1_sofa
+  - nati: reply
+  - linux: cat
+  - goto: port_arrival_end
+e1_marathon:
+  - set: e1_marathon
+  - nati: reply
+  - narrator: cat
+  - goto: port_arrival_end
+e1_keys:
+  - set: e1_keys
+  - nati: reply
+  - grace: cat
+  - goto: port_arrival_end
+
+port_arrival_end:
+  - nati: hurry
+  - fx: grace question
+  - fx: linux question
+  - narrator: cats_react
+  - set: port_arrived
+
+port_wind:
+  - fx: screen frost
+  - narrator: wind_look
+
+port_lantern:
+  - fx: grace glow
+  - narrator: lantern_grace
+
+corner_table_again:
+  - narrator: again
+  - photo: first_date
+
+genia_talk:
+  - if: genia_met
+    then: genia_again
+  - genia: hello
+  - nati: ask
+  - genia: knows
+  - genia: crow
+  - genia: jab
+  - set: genia_met
+
+genia_again:
+  - genia: again
+
+katia_talk:
+  - if: katia_met
+    then: katia_again
+  - katia: hello
+  - nati: ask
+  - katia: crow
+  - cutin: cats_snack
+  - narrator: snack
+  - katia: cheer
+  - set: katia_met
+
+katia_again:
+  - katia: again
+
+roei_talk:
+  - if: roei_met
+    then: roei_again
+  - roei: hello
+  - nati: shh
+  - roei: gotcha
+  - nati: bird
+  - roei: clue
+  - set: roei_met
+  - set: clue_tavern
+
+roei_again:
+  - roei: again
+  - roei: hint
+
+# Blocker: the road south to Dusty Dunes until Roei has given directions.
+dunes_road_not_yet:
+  - narrator: blocked

@@ -1,0 +1,80 @@
+# Character and place names. Keys: names.<id>, names.map.<id>.
+
+nati: Sir Nati
+narrator: ""
+grace: Grace
+linux: Linux
+anastasia: Anastasia
+baker: Baker
+grandma: Grandma Pim
+bug_kid: Bug Catcher Tom
+
+map:
+  test_town: Testville
+  test_route: Route 1
+  hadera_hearth: Hadera, home
+  meadow_road: Hadera
+  gatt_gate: Kiryat Gat
+  harbor_road: Harbor Road
+  port_ashdod_tavern: Ashdod Port
+  dusty_dunes: Negev Dunes
+  pizza_oasis: Be'er Sheva
+  crow_tower: Crow Tower
+  tower_trail: Tower Trail
+
+# Story additions (home and Route 1)
+crow_king: The Crow King
+natasha: Natasha
+albert: Albert
+anatoli_bro: Toli
+fisher: Pond Fisher
+fish_seller: Fish Seller
+lena: Lena
+anatoli: Anatoli
+
+# Story additions (Harbor Road and the tavern)
+genia: Genia
+katia: Katia
+roei: Roei
+night_siren: Home Front Command Alert
+manager_gastro: Castro's Manager
+water_lady: Ms. Ra Hell
+volt_boys: The Neo Rays
+freezing_sea_wind: Freezing Sea Wind
+exam_week: Exam Week
+
+# Story additions (Dusty Dunes, Pizza Oasis, Tower Trail)
+yonatan: Johnny
+eli: Eli
+omer: Omer
+red_dot: The Red Dot
+water_bowl: The Water Bowl
+laundry_neighbour: Neighbour
+street_cat: Street Cat
+pizza_courier: Pizza Courier
+pizza_courier_oasis: Pizza Courier
+backgammon_a: Old Man
+backgammon_b: Other Old Man
+matkot_a: Matkot Player
+matkot_b: Matkot Player
+gull: Gull
+camel: Camel
+camel_trail: Camel
+sleeping_student: Student
+trolley_grandma: Grandma with Trolley
+lost_tourist: Tourist
+
+# Story additions (Crow Tower)
+# Name plates (the box above the dialogue text). Running text uses the short names above.
+plate:
+  natasha: "Mum, Natasha"
+  albert: "Dad, Albert"
+  anatoli_bro: "Brother, Toli"
+  lena: "Nastia's mum, Lena"
+  anatoli: "Nastia's dad, Anatoli"
+  genia: "Nastia's sister, Genia"
+  katia: "Nastia's sister, Katia"
+  roei: "Friend, Roei"
+  omer: "Friend, Omer"
+  yonatan: "Drummer, Johnny"
+  eli: "Guitarist, Eli"

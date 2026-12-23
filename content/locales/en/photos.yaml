@@ -1,0 +1,10 @@
+# Memory photo captions (8 memories). Image keys: photos.yaml (Code/Assets). Real photos to be added by Netanel; the text below is for the placeholders.
+# Hadera home: moving_in, show_night. Kiryat Gat: how_we_met. Ashdod: first_date. Be'er Sheva: our_first_apartment, caldo, first_show. Credits: us_now.
+how_we_met: "Where it all started: the first time we met, in Kiryat Gat."
+first_date: "Our first date: outside a bar by the water. It was freezing."
+caldo: "Pizza at Caldo in Be'er Sheva. Every week. No regrets."
+show_night: "Show night. A blanket, a snack, two cats on top of us."
+our_first_apartment: "Our first apartment, in Be'er Sheva. Small, ours, and just right."
+first_show: "Our first show together: Guns N' Roses."
+moving_in: "Moving in. Our home, in Hadera."
+us_now: "Us, now, in Hadera. Home."

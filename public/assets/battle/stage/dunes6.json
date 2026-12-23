@@ -1,0 +1,79 @@
+{
+ "_note": "The sun has just set behind the big mesa on the right; warm afterglow. Fighters go after rocks-right and before glow.",
+ "canvas": [
+  384,
+  192
+ ],
+ "view_offset": [
+  32,
+  6
+ ],
+ "horizon": 106,
+ "light": {
+  "x": 296,
+  "y": 52,
+  "tint": "#ffb070",
+  "shadow_dir": [
+   -1,
+   0.45
+  ]
+ },
+ "layers": [
+  {
+   "key": "dunes6-sky",
+   "x": 0,
+   "y": 0,
+   "parallax": 0.1
+  },
+  {
+   "key": "dunes6-mesas",
+   "x": 0,
+   "y": 29,
+   "parallax": 0.25
+  },
+  {
+   "key": "dunes6-floor",
+   "x": 0,
+   "y": 104,
+   "parallax": 0.6
+  },
+  {
+   "key": "dunes6-skull",
+   "x": 184,
+   "y": 98,
+   "parallax": 0.55
+  },
+  {
+   "key": "dunes6-rocks-left",
+   "x": 20,
+   "y": 32,
+   "parallax": 0.5
+  },
+  {
+   "key": "dunes6-rocks-right",
+   "x": 296,
+   "y": 32,
+   "parallax": 0.5
+  },
+  {
+   "key": "dunes6-glow",
+   "x": 106,
+   "y": 0,
+   "parallax": 0.3,
+   "blend": "ADD",
+   "over": 1
+  },
+  {
+   "key": "dunes6-front-left",
+   "x": 0,
+   "y": 156,
+   "parallax": 1.15
+  },
+  {
+   "key": "dunes6-front-right",
+   "x": 3,
+   "y": 151,
+   "parallax": 1.15
+  }
+ ]
+}

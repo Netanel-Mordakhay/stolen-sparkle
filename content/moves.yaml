@@ -1,0 +1,51 @@
+# Moves (numbers only; names and texts in locales moves.yaml).
+# power: damage strength (0 = no damage). accuracy: % (default 100).
+# effect: scare (target may lose its next turn), heal (user heals 40%), buff (user's attack up), debuff (target's attack down)
+
+# Sir Nati
+sword_slash:     { type: sharp,   power: 9 }
+shield_bash:     { type: silly,   power: 7 }
+dramatic_speech: { type: silly,   power: 0, effect: debuff }
+heroic_pose:     { type: silly,   power: 0, effect: buff }
+# Grace
+precise_swipe:   { type: sharp,   power: 8 }
+fluff_up:        { type: fluffy,  power: 9, accuracy: 95 }
+judging_stare:   { type: silly,   power: 0, effect: scare, accuracy: 80 }
+cat_nap:         { type: silly,   power: 0, effect: heal }
+# Linux
+zoomies:         { type: silly,   power: 8 }
+knock_it_over:   { type: silly,   power: 11, accuracy: 85 }
+loud_meow:       { type: silly,   power: 0, effect: scare, accuracy: 85 }
+pounce:          { type: fluffy,  power: 8 }
+# Round 2 party skills (names in skills.yaml)
+heroic_lunge:    { type: sharp,   power: 11, accuracy: 90 }
+canteen_splash:  { type: splashy, power: 9 }
+water_bowl_tip:  { type: splashy, power: 9, accuracy: 95 }
+# Test monsters
+splash:          { type: splashy, power: 7 }
+shell_bump:      { type: silly,   power: 6 }
+soak:            { type: splashy, power: 9, accuracy: 85 }
+skitter:         { type: silly,   power: 0, effect: buff }
+dust_cloud:      { type: fluffy,  power: 7 }
+flutter_slap:    { type: silly,   power: 6 }
+lamp_stare:      { type: silly,   power: 0, effect: scare, accuracy: 75 }
+grumble:         { type: silly,   power: 0, effect: debuff }
+
+# Foes v2 (Story's real-life foes, docs/story/foes-v2.md). Names in locales moves.yaml.
+wail:           { type: silly,   power: 0, effect: scare, accuracy: 90 }
+phone_buzz:     { type: silly,   power: 6 }
+bucket_drop:    { type: splashy, power: 8, accuracy: 90 }
+reply_all:      { type: silly,   power: 7 }
+overtime:       { type: silly,   power: 0, effect: debuff }
+wheelie:        { type: sharp,   power: 8 }
+three_on_one:   { type: sharp,   power: 8 }
+bass_drop:      { type: silly,   power: 0, effect: scare, accuracy: 85 }
+icy_gust:       { type: splashy, power: 8 }
+# The Water Bowl (the first fight)
+bowl_slosh:       { type: splashy, power: 6, accuracy: 90 }
+bowl_flood:       { type: silly,   power: 6, accuracy: 90 }
+bowl_splash_back: { type: splashy, power: 5 }
+# The Crow King's second stage (src/battle/crowKing.ts)
+spoon_storm:    { type: sharp,   power: 8 }
+button_barrage: { type: silly,   power: 7, accuracy: 95 }
+pop_quiz:       { type: silly,   power: 7, accuracy: 95 }

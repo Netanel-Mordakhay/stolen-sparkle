@@ -1,0 +1,247 @@
+{
+ "_note": "Enemy battle animations. Frames 96x96, drawn at 3x like the stills, same origin as <id>-battle-front. idle loops; attack and hurt play once then return to idle. hitFrame = frame where damage/flash should land.",
+ "bath_slime": {
+  "attack": {
+   "file": "bath_slime-battle-attack.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 4
+  },
+  "hurt": {
+   "file": "bath_slime-battle-hurt.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 7,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 1
+  },
+  "idle": {
+   "file": "bath_slime-battle-idle.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 8,
+   "loop": true
+  }
+ },
+ "crow_king": {
+  "front": "crow_king-battle-front.png",
+  "attack": {
+   "file": "crow_king-battle-attack.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 7,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 4
+  },
+  "hurt": {
+   "file": "crow_king-battle-hurt.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 7,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 1
+  },
+  "idle": {
+   "file": "crow_king-battle-idle.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 8,
+   "loop": true
+  },
+  "taunt": {
+   "file": "crow_king-battle-taunt.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 10,
+   "loop": false
+  }
+ },
+ "cucumber_phantom": {
+  "attack": {
+   "file": "cucumber_phantom-battle-attack.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 4
+  },
+  "hurt": {
+   "file": "cucumber_phantom-battle-hurt.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 7,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 1
+  },
+  "idle": {
+   "file": "cucumber_phantom-battle-idle.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 8,
+   "loop": true
+  }
+ },
+ "grumpy_moth": {
+  "front": "grumpy_moth-battle-front.png",
+  "attack": {
+   "file": "grumpy_moth-battle-attack.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 4
+  },
+  "hurt": {
+   "file": "grumpy_moth-battle-hurt.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 7,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 1
+  },
+  "idle": {
+   "file": "grumpy_moth-battle-idle.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 8,
+   "loop": true
+  }
+ },
+ "loud_voice": {
+  "attack": {
+   "file": "loud_voice-battle-attack.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 4
+  },
+  "hurt": {
+   "file": "loud_voice-battle-hurt.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 7,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 1
+  },
+  "idle": {
+   "file": "loud_voice-battle-idle.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 8,
+   "loop": true
+  }
+ },
+ "puddle_beetle": {
+  "front": "puddle_beetle-battle-front.png",
+  "attack": {
+   "file": "puddle_beetle-battle-attack.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 4
+  },
+  "hurt": {
+   "file": "puddle_beetle-battle-hurt.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 7,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 1
+  },
+  "idle": {
+   "file": "puddle_beetle-battle-idle.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 8,
+   "loop": true
+  }
+ },
+ "seagull_thief": {
+  "attack": {
+   "file": "seagull_thief-battle-attack.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 4
+  },
+  "hurt": {
+   "file": "seagull_thief-battle-hurt.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 7,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 1
+  },
+  "idle": {
+   "file": "seagull_thief-battle-idle.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 8,
+   "loop": true
+  }
+ },
+ "crow_king_2": {
+  "front": "crow_king_2-battle-front.png",
+  "attack": {
+   "file": "crow_king_2-battle-attack.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 7,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 4
+  },
+  "hurt": {
+   "file": "crow_king_2-battle-hurt.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 7,
+   "fps": 12,
+   "loop": false,
+   "hitFrame": 1
+  },
+  "idle": {
+   "file": "crow_king_2-battle-idle.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 8,
+   "loop": true
+  },
+  "taunt": {
+   "file": "crow_king_2-battle-taunt.png",
+   "frame_w": 96,
+   "frame_h": 96,
+   "frames": 9,
+   "fps": 10,
+   "loop": false
+  }
+ }
+}

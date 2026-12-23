@@ -1,0 +1,81 @@
+{
+ "_note": "Their kitchen in Hadera, early morning. Light from the window on the left. Fighters go after things and before glow. wet-1..3 are optional puddles on the floor, under the fighters.",
+ "canvas": [
+  384,
+  192
+ ],
+ "view_offset": [
+  32,
+  6
+ ],
+ "horizon": 106,
+ "light": {
+  "x": 98,
+  "y": 40,
+  "tint": "#ffdca0",
+  "shadow_dir": [
+   1,
+   0.5
+  ]
+ },
+ "layers": [
+  {
+   "key": "kitchen6-garden",
+   "x": 0,
+   "y": 23,
+   "parallax": 0.12
+  },
+  {
+   "key": "kitchen6-wall",
+   "x": 0,
+   "y": 0,
+   "parallax": 0.22
+  },
+  {
+   "key": "kitchen6-things",
+   "x": 18,
+   "y": 17,
+   "parallax": 0.4
+  },
+  {
+   "key": "kitchen6-floor",
+   "x": 0,
+   "y": 106,
+   "parallax": 0.6
+  },
+  {
+   "key": "kitchen6-floor-things",
+   "x": 94,
+   "y": 110,
+   "parallax": 0.6
+  },
+  {
+   "key": "kitchen6-glow",
+   "x": 0,
+   "y": 0,
+   "parallax": 0.3,
+   "blend": "ADD",
+   "over": 1
+  }
+ ],
+ "wet": [
+  {
+   "key": "kitchen6-wet-1",
+   "x": 238,
+   "y": 145,
+   "parallax": 0.6
+  },
+  {
+   "key": "kitchen6-wet-2",
+   "x": 188,
+   "y": 143,
+   "parallax": 0.6
+  },
+  {
+   "key": "kitchen6-wet-3",
+   "x": 119,
+   "y": 141,
+   "parallax": 0.6
+  }
+ ]
+}

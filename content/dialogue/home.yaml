@@ -1,0 +1,172 @@
+# Area 0: Hadera (their cottage: just Sir Nati, Anastasia and the cats). Mum visits in the morning. Story-owned. Text: locales/<lang>/dialogue/home.yaml
+# SECRECY: nobody names the item or hints at why it matters beyond "shiny thing". Round 3: at most three winks before the finale (the brother's "About time", Roei's "Shh", the Crow King's "meant for someone").
+
+# Runs on a new game, before the player can walk.
+intro:
+  - narrator: morning
+  - nati: ready
+  - grace: polished
+  - narrator: crunch
+  - nati: perfect
+  - grace: window
+  - nati: no_time
+  - sfx: crash
+  - shake: big
+  - narrator: crash
+  - crow_king: entrance
+  - crow_king: poem_1
+  - crow_king: poem_2
+  - nati: not_yours
+  - crow_king: poem_3
+  - narrator: gone
+  - grace: told_you
+  - narrator: zoom
+  - nati: speech
+  - narrator: sigh
+  - set: quest_started
+  - set: crow_came
+
+# Handoff variant (agreed with Cinematics): the opening cinematic shows the theft; the game starts here, in the wrecked room.
+after_theft:
+  - narrator: wrecked
+  - grace: told_you
+  - fx: linux hop
+  - narrator: zoom
+  - nati: speech
+  - fx: grace sigh
+  - narrator: sigh
+  - set: quest_started
+  - set: crow_came
+
+# Things to inspect in the cottage and garden. (Round 3: the cottage note is cut, she is home. The id stays: it is now the kitchen table.)
+anastasia_note:
+  - narrator: mugs
+
+broken_window:
+  - narrator: window_look
+
+bed:
+  - grace: bed_comment
+  - fx: grace zzz
+  - narrator: bed_zzz
+
+cat_bowl:
+  - fx: linux question
+  - narrator: bowl_empty
+  - narrator: bowl_note
+
+# Memory spots in the cottage (visible markers; Code places them).
+# First fight (Linux's water bowl). Triggered by Code as the party crosses the cottage. Approved by Netanel.
+water_bowl:
+  - narrator: start
+  - nati: hurry
+  - narrator: bowl
+  - battle: water_bowl_fight
+  - narrator: after_1
+  - grace: after_2
+  - nati: after_3
+
+# Battle-scripted: the light lesson, one line each on the foe's first turns (Code-2 hooks them).
+water_bowl_lesson_1:
+  - nati: type
+water_bowl_lesson_2:
+  - nati: hit
+water_bowl_lesson_3:
+  - narrator: grace
+
+home_tv:
+  - if: photo_show_night
+    then: home_tv_again
+  - narrator: look
+  - narrator: show
+  - photo: show_night
+
+home_tv_again:
+  - narrator: again
+  - photo: show_night
+
+moving_in_boxes:
+  - if: photo_moving_in
+    then: moving_in_again
+  - narrator: look
+  - narrator: smile
+  - photo: moving_in
+
+moving_in_again:
+  - narrator: again
+  - photo: moving_in
+
+garden_sign:
+  - narrator: sign
+
+garden_gate:
+  - if: quest_started
+    then: gate_open
+  - narrator: gate_not_yet
+
+gate_open:
+  - narrator: gate_go
+
+# NPCs. Mum is at the cottage in the morning; Dad and brother Anatoli are on the Hadera streets (scripts stay here, ids are global).
+natasha_talk:
+  - if: natasha_met
+    then: natasha_again
+  - natasha: hello
+  - natasha: proud
+  - nati: thanks
+  - natasha: pastry
+  - set: natasha_met
+
+natasha_again:
+  - natasha: again
+
+albert_talk:
+  - if: albert_met
+    then: albert_again
+  - albert: hello
+  - albert: tip
+  - albert: road
+  - fx: grace hop
+  - narrator: albert_right
+  - set: albert_met
+
+albert_again:
+  - albert: again
+
+anatoli_bro_talk:
+  - if: bro_met
+    then: bro_again
+  - anatoli_bro: hello
+  - nati: stolen
+  - anatoli_bro: lost
+  - set: bro_met
+
+bro_again:
+  - anatoli_bro: again
+
+# Anastasia is home: she steps out of the cottage as he first leaves (map trigger at the garden exit, once, after quest_started).
+anastasia_meets:
+  - narrator: appears
+  - anastasia: window
+  - nati: bird
+  - fx: linux hide
+  - anastasia: linux
+  - fx: linux alert
+  - fx: grace bonk
+  - cutin: grace_bonk
+  - narrator: linux_blurt
+  - anastasia: where
+  - nati: excuse
+  - anastasia: cape
+  - nati: new_look
+  - fx: grace question
+  - narrator: grace_look
+  - anastasia: okay
+  - nati: bye
+  - set: anastasia_met_1
+
+laundry_neighbour_talk:
+  - laundry_neighbour: hello
+
+street_cat_talk:
+  - narrator: stare

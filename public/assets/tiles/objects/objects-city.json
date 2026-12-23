@@ -1,0 +1,83 @@
+{
+ "_note": "Be'er Sheva / campus buildings. Fields as objects.json: canvas, footprint [x0,y0,x1,y1] = blocking box in canvas px, origin_px / origin = feet point for y-sorting (door at the bottom centre), cast.",
+ "mall": {
+  "file": "mall.png",
+  "canvas": [
+   154,
+   95
+  ],
+  "footprint": [
+   8,
+   52,
+   145,
+   84
+  ],
+  "origin_px": [
+   77,
+   84
+  ],
+  "origin": [
+   0.5,
+   0.8842
+  ],
+  "cast": "wall",
+  "note": "GRAND CANYON is painted on the band, so do not hang sign-grand-canyon on it"
+ },
+ "apartments": {
+  "file": "apartments.png",
+  "canvas": [
+   104,
+   170
+  ],
+  "footprint": [
+   6,
+   124,
+   97,
+   157
+  ],
+  "origin_px": [
+   52,
+   157
+  ],
+  "origin": [
+   0.5,
+   0.9235
+  ],
+  "cast": "wall",
+  "window": [
+   45,
+   65,
+   58,
+   77
+  ],
+  "window_center": [
+   51,
+   71
+  ],
+  "note": "window = the dark opening between the open shutters, for the Water Lady",
+  "lady": "apartments-lady.png: same canvas and origin, only the Water Lady in the window; show it over the building, hide it once she is gone"
+ },
+ "campus-library": {
+  "file": "campus-library.png",
+  "canvas": [
+   160,
+   117
+  ],
+  "footprint": [
+   12,
+   62,
+   147,
+   101
+  ],
+  "origin_px": [
+   80,
+   112
+  ],
+  "origin": [
+   0.5,
+   0.9573
+  ],
+  "cast": "wall",
+  "note": "the steps below the blocking box can be walked on"
+ }
+}

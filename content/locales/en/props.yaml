@@ -1,0 +1,100 @@
+# Funny descriptions of things you can inspect. Keys: props.<id>.look (one narrator-style line). Code places them by id.
+# Generic props (any map):
+barrel:
+  look: "A barrel. Possibly full. Possibly empty. Linux is staring at it."
+crate:
+  look: "A wooden crate. It says THIS WAY UP. Nobody has ever listened."
+flowerpot:
+  look: "A flowerpot with a brave little flower inside."
+lamp:
+  look: "A lamp post. It would like you to know it is very useful."
+well:
+  look: "A well. Don't drop anything shiny down it. Seriously. Crows have friends."
+bush:
+  look: "A bush. It rustles. It is just a bush. Probably."
+tree:
+  look: "A palm tree, minding its own business."
+rock:
+  look: "A rock. It has been a rock for a very long time. Impressive."
+mailbox:
+  look: "A mailbox. Nothing inside except a very polite spider."
+signboard:
+  look: "A signboard with too much writing and not enough directions."
+bookshelf:
+  look: "Books on top of books. One is titled 'How to Win Arguments with Cats'. It is blank."
+window:
+  look: "A window. Please close it."
+table:
+  look: "A table. Perfect for naps, according to Grace."
+chair:
+  look: "A chair. A cat has already claimed it."
+
+# Hadera
+hearth_fruit_tree:
+  look: "A little fruit tree. Lots of leaves, one very suspicious fruit."
+hearth_bench:
+  look: "A garden bench. Two cats and one knight fit if nobody breathes."
+hearth_laundry:
+  look: "A laundry line with a lonely red cape-sized rectangle of nothing. Sir Nati wears the real one."
+hearth_cat_tree:
+  look: "A tall cat tree. Linux has done unmentionable things to it."
+
+# Route 1
+meadow_scarecrow:
+  look: "A scarecrow wearing a very small crown. A crow has been here already."
+meadow_stump:
+  look: "A tree stump. Grace sits on it for exactly one second, then pretends she didn't."
+
+# Kiryat Gat
+gate_fountain_coin:
+  look: "A coin glints at the bottom of the fountain. Linux is considering swimming for it."
+gate_pigeon:
+  look: "A pigeon. It stares back. It knows something."
+
+# Harbor Road
+harbor_rope:
+  look: "A pile of rope. Linux sees a snake. Grace sees a toy. Sir Nati sees rope."
+harbor_buoy:
+  look: "A bobbing buoy, painted red. Grace looks at it for a suspiciously long time."
+
+# Tavern
+tavern_menu:
+  look: "The menu: Fish, More Fish, and Fish Surprise (the surprise is fish)."
+tavern_lantern:
+  look: "A lantern shaped like a tiny moon, softly glowing over the water."
+
+# Negev Dunes
+dunes_skull:
+  look: "A bleached animal skull. Probably a very old cow. Probably."
+dunes_footprints:
+  look: "Footprints in the sand. Very small. Very crow-shaped."
+
+# Be'er Sheva
+oasis_bike:
+  look: "A bicycle leaning on a palm tree. It has a basket for pizza. Naturally."
+oasis_oven:
+  look: "A brick oven, warm and glowing. Linux is hypnotised."
+
+# Tower Trail / Tower
+trail_pebble:
+  look: "A smooth red pebble. Grace looks at it. It is not the dot. She sighs."
+tower_feather:
+  look: "A single black feather, glossy as ink. It smells faintly of bad poetry."
+tower_stairs:
+  look: "A spiral staircase of crooked steps. Each one has a spoon glued to it."
+
+# Crow Tower props
+tower_perch:
+  look: "A tall wooden perch, worn smooth by a very vain pair of claws."
+tower_banner:
+  look: "A banner showing a crow in a crown. Underneath: 'LONG LIVE ME.'"
+tower_candles:
+  look: "A cluster of candles, all melted into one big wax lump. A very dramatic one."
+tower_shelf:
+  look: "A shelf of tiny trophies. Every one says 'World's Best Poet' in the same handwriting."
+tower_birdcage:
+  look: "An empty golden birdcage. The door is open. The King uses it as a dressing room."
+tower_chair:
+  look: "A crow-sized chair with a cushion made of one million feathers. It is very small. It is also very smug."
+tower_socks:
+  look: "A drawer of odd socks, polished to a shine. The crow collects only the shiny ones. The rest are just socks."

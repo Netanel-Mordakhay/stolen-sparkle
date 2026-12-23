@@ -1,0 +1,782 @@
+{
+ "tile_size": 32,
+ "columns": 16,
+ "rows": 4,
+ "wang_rule": "one Wang set per row; column = NW*8 + NE*4 + SW*2 + SE*1 where a corner is 1 if it is the upper terrain. Column 0 = all lower, 15 = all upper. Same rule as tiles-overworld.",
+ "rows_info": {
+  "0": "cobble (lower) / grass (upper)",
+  "1": "flagstone (lower) / carpet (upper)",
+  "2": "wadi (lower) / sand (upper)",
+  "3": "flagstone (lower) / planks (upper)"
+ },
+ "tiles": {
+  "13": {
+   "set": "cobble/grass",
+   "corners": {
+    "NE": "grass",
+    "NW": "grass",
+    "SE": "grass",
+    "SW": "cobble"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "10": {
+   "set": "cobble/grass",
+   "corners": {
+    "NE": "cobble",
+    "NW": "grass",
+    "SE": "cobble",
+    "SW": "grass"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "4": {
+   "set": "cobble/grass",
+   "corners": {
+    "NE": "grass",
+    "NW": "cobble",
+    "SE": "cobble",
+    "SW": "cobble"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "12": {
+   "set": "cobble/grass",
+   "corners": {
+    "NE": "grass",
+    "NW": "grass",
+    "SE": "cobble",
+    "SW": "cobble"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "6": {
+   "set": "cobble/grass",
+   "corners": {
+    "NE": "grass",
+    "NW": "cobble",
+    "SE": "cobble",
+    "SW": "grass"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "8": {
+   "set": "cobble/grass",
+   "corners": {
+    "NE": "cobble",
+    "NW": "grass",
+    "SE": "cobble",
+    "SW": "cobble"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "0": {
+   "set": "cobble/grass",
+   "corners": {
+    "NE": "cobble",
+    "NW": "cobble",
+    "SE": "cobble",
+    "SW": "cobble"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "1": {
+   "set": "cobble/grass",
+   "corners": {
+    "NE": "cobble",
+    "NW": "cobble",
+    "SE": "grass",
+    "SW": "cobble"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "11": {
+   "set": "cobble/grass",
+   "corners": {
+    "NE": "cobble",
+    "NW": "grass",
+    "SE": "grass",
+    "SW": "grass"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "3": {
+   "set": "cobble/grass",
+   "corners": {
+    "NE": "cobble",
+    "NW": "cobble",
+    "SE": "grass",
+    "SW": "grass"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "2": {
+   "set": "cobble/grass",
+   "corners": {
+    "NE": "cobble",
+    "NW": "cobble",
+    "SE": "cobble",
+    "SW": "grass"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "5": {
+   "set": "cobble/grass",
+   "corners": {
+    "NE": "grass",
+    "NW": "cobble",
+    "SE": "grass",
+    "SW": "cobble"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "15": {
+   "set": "cobble/grass",
+   "corners": {
+    "NE": "grass",
+    "NW": "grass",
+    "SE": "grass",
+    "SW": "grass"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "14": {
+   "set": "cobble/grass",
+   "corners": {
+    "NE": "grass",
+    "NW": "grass",
+    "SE": "cobble",
+    "SW": "grass"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "9": {
+   "set": "cobble/grass",
+   "corners": {
+    "NE": "cobble",
+    "NW": "grass",
+    "SE": "grass",
+    "SW": "cobble"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "7": {
+   "set": "cobble/grass",
+   "corners": {
+    "NE": "grass",
+    "NW": "cobble",
+    "SE": "grass",
+    "SW": "grass"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "29": {
+   "set": "flagstone/carpet",
+   "corners": {
+    "NE": "carpet",
+    "NW": "carpet",
+    "SE": "carpet",
+    "SW": "flagstone"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "26": {
+   "set": "flagstone/carpet",
+   "corners": {
+    "NE": "flagstone",
+    "NW": "carpet",
+    "SE": "flagstone",
+    "SW": "carpet"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "20": {
+   "set": "flagstone/carpet",
+   "corners": {
+    "NE": "carpet",
+    "NW": "flagstone",
+    "SE": "flagstone",
+    "SW": "flagstone"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "28": {
+   "set": "flagstone/carpet",
+   "corners": {
+    "NE": "carpet",
+    "NW": "carpet",
+    "SE": "flagstone",
+    "SW": "flagstone"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "22": {
+   "set": "flagstone/carpet",
+   "corners": {
+    "NE": "carpet",
+    "NW": "flagstone",
+    "SE": "flagstone",
+    "SW": "carpet"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "24": {
+   "set": "flagstone/carpet",
+   "corners": {
+    "NE": "flagstone",
+    "NW": "carpet",
+    "SE": "flagstone",
+    "SW": "flagstone"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "16": {
+   "set": "flagstone/carpet",
+   "corners": {
+    "NE": "flagstone",
+    "NW": "flagstone",
+    "SE": "flagstone",
+    "SW": "flagstone"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "17": {
+   "set": "flagstone/carpet",
+   "corners": {
+    "NE": "flagstone",
+    "NW": "flagstone",
+    "SE": "carpet",
+    "SW": "flagstone"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "27": {
+   "set": "flagstone/carpet",
+   "corners": {
+    "NE": "flagstone",
+    "NW": "carpet",
+    "SE": "carpet",
+    "SW": "carpet"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "19": {
+   "set": "flagstone/carpet",
+   "corners": {
+    "NE": "flagstone",
+    "NW": "flagstone",
+    "SE": "carpet",
+    "SW": "carpet"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "18": {
+   "set": "flagstone/carpet",
+   "corners": {
+    "NE": "flagstone",
+    "NW": "flagstone",
+    "SE": "flagstone",
+    "SW": "carpet"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "21": {
+   "set": "flagstone/carpet",
+   "corners": {
+    "NE": "carpet",
+    "NW": "flagstone",
+    "SE": "carpet",
+    "SW": "flagstone"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "31": {
+   "set": "flagstone/carpet",
+   "corners": {
+    "NE": "carpet",
+    "NW": "carpet",
+    "SE": "carpet",
+    "SW": "carpet"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "30": {
+   "set": "flagstone/carpet",
+   "corners": {
+    "NE": "carpet",
+    "NW": "carpet",
+    "SE": "flagstone",
+    "SW": "carpet"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "25": {
+   "set": "flagstone/carpet",
+   "corners": {
+    "NE": "flagstone",
+    "NW": "carpet",
+    "SE": "carpet",
+    "SW": "flagstone"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "23": {
+   "set": "flagstone/carpet",
+   "corners": {
+    "NE": "carpet",
+    "NW": "flagstone",
+    "SE": "carpet",
+    "SW": "carpet"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "45": {
+   "set": "wadi/sand",
+   "corners": {
+    "NE": "sand",
+    "NW": "sand",
+    "SE": "sand",
+    "SW": "wadi"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "42": {
+   "set": "wadi/sand",
+   "corners": {
+    "NE": "wadi",
+    "NW": "sand",
+    "SE": "wadi",
+    "SW": "sand"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "36": {
+   "set": "wadi/sand",
+   "corners": {
+    "NE": "sand",
+    "NW": "wadi",
+    "SE": "wadi",
+    "SW": "wadi"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "44": {
+   "set": "wadi/sand",
+   "corners": {
+    "NE": "sand",
+    "NW": "sand",
+    "SE": "wadi",
+    "SW": "wadi"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "38": {
+   "set": "wadi/sand",
+   "corners": {
+    "NE": "sand",
+    "NW": "wadi",
+    "SE": "wadi",
+    "SW": "sand"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "40": {
+   "set": "wadi/sand",
+   "corners": {
+    "NE": "wadi",
+    "NW": "sand",
+    "SE": "wadi",
+    "SW": "wadi"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "32": {
+   "set": "wadi/sand",
+   "corners": {
+    "NE": "wadi",
+    "NW": "wadi",
+    "SE": "wadi",
+    "SW": "wadi"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "33": {
+   "set": "wadi/sand",
+   "corners": {
+    "NE": "wadi",
+    "NW": "wadi",
+    "SE": "sand",
+    "SW": "wadi"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "43": {
+   "set": "wadi/sand",
+   "corners": {
+    "NE": "wadi",
+    "NW": "sand",
+    "SE": "sand",
+    "SW": "sand"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "35": {
+   "set": "wadi/sand",
+   "corners": {
+    "NE": "wadi",
+    "NW": "wadi",
+    "SE": "sand",
+    "SW": "sand"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "34": {
+   "set": "wadi/sand",
+   "corners": {
+    "NE": "wadi",
+    "NW": "wadi",
+    "SE": "wadi",
+    "SW": "sand"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "37": {
+   "set": "wadi/sand",
+   "corners": {
+    "NE": "sand",
+    "NW": "wadi",
+    "SE": "sand",
+    "SW": "wadi"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "47": {
+   "set": "wadi/sand",
+   "corners": {
+    "NE": "sand",
+    "NW": "sand",
+    "SE": "sand",
+    "SW": "sand"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "46": {
+   "set": "wadi/sand",
+   "corners": {
+    "NE": "sand",
+    "NW": "sand",
+    "SE": "wadi",
+    "SW": "sand"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "41": {
+   "set": "wadi/sand",
+   "corners": {
+    "NE": "wadi",
+    "NW": "sand",
+    "SE": "sand",
+    "SW": "wadi"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "39": {
+   "set": "wadi/sand",
+   "corners": {
+    "NE": "sand",
+    "NW": "wadi",
+    "SE": "sand",
+    "SW": "sand"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "61": {
+   "set": "flagstone/planks",
+   "corners": {
+    "NE": "planks",
+    "NW": "planks",
+    "SE": "planks",
+    "SW": "flagstone"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "58": {
+   "set": "flagstone/planks",
+   "corners": {
+    "NE": "flagstone",
+    "NW": "planks",
+    "SE": "flagstone",
+    "SW": "planks"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "52": {
+   "set": "flagstone/planks",
+   "corners": {
+    "NE": "planks",
+    "NW": "flagstone",
+    "SE": "flagstone",
+    "SW": "flagstone"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "60": {
+   "set": "flagstone/planks",
+   "corners": {
+    "NE": "planks",
+    "NW": "planks",
+    "SE": "flagstone",
+    "SW": "flagstone"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "54": {
+   "set": "flagstone/planks",
+   "corners": {
+    "NE": "planks",
+    "NW": "flagstone",
+    "SE": "flagstone",
+    "SW": "planks"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "56": {
+   "set": "flagstone/planks",
+   "corners": {
+    "NE": "flagstone",
+    "NW": "planks",
+    "SE": "flagstone",
+    "SW": "flagstone"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "48": {
+   "set": "flagstone/planks",
+   "corners": {
+    "NE": "flagstone",
+    "NW": "flagstone",
+    "SE": "flagstone",
+    "SW": "flagstone"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "49": {
+   "set": "flagstone/planks",
+   "corners": {
+    "NE": "flagstone",
+    "NW": "flagstone",
+    "SE": "planks",
+    "SW": "flagstone"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "59": {
+   "set": "flagstone/planks",
+   "corners": {
+    "NE": "flagstone",
+    "NW": "planks",
+    "SE": "planks",
+    "SW": "planks"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "51": {
+   "set": "flagstone/planks",
+   "corners": {
+    "NE": "flagstone",
+    "NW": "flagstone",
+    "SE": "planks",
+    "SW": "planks"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "50": {
+   "set": "flagstone/planks",
+   "corners": {
+    "NE": "flagstone",
+    "NW": "flagstone",
+    "SE": "flagstone",
+    "SW": "planks"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "53": {
+   "set": "flagstone/planks",
+   "corners": {
+    "NE": "planks",
+    "NW": "flagstone",
+    "SE": "planks",
+    "SW": "flagstone"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "63": {
+   "set": "flagstone/planks",
+   "corners": {
+    "NE": "planks",
+    "NW": "planks",
+    "SE": "planks",
+    "SW": "planks"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "62": {
+   "set": "flagstone/planks",
+   "corners": {
+    "NE": "planks",
+    "NW": "planks",
+    "SE": "flagstone",
+    "SW": "planks"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "57": {
+   "set": "flagstone/planks",
+   "corners": {
+    "NE": "flagstone",
+    "NW": "planks",
+    "SE": "planks",
+    "SW": "flagstone"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  },
+  "55": {
+   "set": "flagstone/planks",
+   "corners": {
+    "NE": "planks",
+    "NW": "flagstone",
+    "SE": "planks",
+    "SW": "planks"
+   },
+   "role": "ground",
+   "blocks": false,
+   "cast": "none"
+  }
+ }
+}

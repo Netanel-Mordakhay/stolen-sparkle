@@ -1,0 +1,47 @@
+# Route 2: Harbor Road (boardwalk). Story-owned. Text: locales/<lang>/dialogue/harbor_road.yaml
+
+harbor_sign:
+  - narrator: sign
+
+crane_look:
+  - narrator: look
+  - fx: linux question
+  - narrator: up
+
+net_rack:
+  - narrator: look
+  - fx: grace sweat
+  - narrator: wet
+
+sea_wind_encounter:
+  - fx: screen frost
+  - narrator: gust
+  - fx: nati frost
+  - fx: nati shake
+  - narrator: armour
+  - fx: grace glow
+  - cutin: grace_stone
+  - narrator: grace_stone
+  - fx: linux ball
+  - cutin: linux_ball
+  - narrator: linux_ball
+  - nati: push
+  - battle: sea_wind_fight
+  - set: sea_wind_beaten
+  - fx: screen glow
+  - narrator: lantern_ahead
+
+# Battle-scripted
+sea_wind_howl:
+  - fx: screen frost
+  - narrator: howl
+
+matkot_a_talk:
+  - matkot_a: hello
+  - narrator: tok
+
+matkot_b_talk:
+  - matkot_b: hello
+
+gull_talk:
+  - gull: hello

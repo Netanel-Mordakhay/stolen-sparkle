@@ -1,0 +1,11 @@
+# The pictures of the memories: id (see locales/<lang>/photos.yaml) → file in public/assets/photos/.
+# To put a real photo in: save it as a .jpg under the same file name, over the painting. Nothing else changes.
+# Any size and shape works (it is fitted into the frame whole); about 1760 × 1120 looks best.
+how_we_met: { image: photo-how-we-met, file: how_we_met.jpg }
+first_date: { image: photo-first-date, file: first_date.jpg }
+caldo: { image: photo-caldo, file: caldo.jpg }
+show_night: { image: photo-show-night, file: show_night.jpg }
+our_first_apartment: { image: photo-our-first-apartment, file: our_first_apartment.jpg }
+first_show: { image: photo-first-show, file: first_show.jpg }
+moving_in: { image: photo-moving-in, file: moving_in.jpg }
+us_now: { image: photo-us-now, file: us_now.jpg }

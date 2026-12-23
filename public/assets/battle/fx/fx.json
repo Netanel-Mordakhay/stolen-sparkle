@@ -1,0 +1,308 @@
+{
+ "_notes": {
+  "hitFrame": "0-based frame where the hit lands (or the buff/heal/scare takes effect): sync hit-stop and the damage pop to it.",
+  "format": "Each <move>.png is a horizontal strip of equal frames (frame_w x frame_h). anchor_px is the effect origin inside a frame: put it on the battler (target or user) centre; for \"behind\" draw under the battler sprite. Play once at fps, then remove.",
+  "mirroring": "Drawn for an attack going left-to-right (player side on the left). Flip X when an enemy uses a move on the player, if Code reuses them.",
+  "source": "PixelLab VFX workbench (free); editable in My effects on pixellab.ai under the fx-<move> names."
+ },
+ "sword_slash": {
+  "file": "sword_slash.png",
+  "frame_w": 73,
+  "frame_h": 67,
+  "frames": 9,
+  "fps": 16,
+  "anchor_px": [
+   32,
+   40
+  ],
+  "on": "target",
+  "layer": "front",
+  "what": "gold sword arc + hit star",
+  "hitFrame": 3
+ },
+ "shield_bash": {
+  "file": "shield_bash.png",
+  "frame_w": 104,
+  "frame_h": 64,
+  "frames": 12,
+  "fps": 16,
+  "anchor_px": [
+   27,
+   25
+  ],
+  "on": "target",
+  "layer": "front",
+  "what": "steel shield surges right into a blue impact + stars; anchor is the shield, impact ~36 px right of it",
+  "hitFrame": 4
+ },
+ "dramatic_speech": {
+  "file": "dramatic_speech.png",
+  "frame_w": 61,
+  "frame_h": 75,
+  "frames": 12,
+  "fps": 12,
+  "anchor_px": [
+   30,
+   77
+  ],
+  "on": "target",
+  "layer": "front",
+  "what": "red ! over the head, blue down-arrows (attack down)",
+  "hitFrame": 2
+ },
+ "heroic_pose": {
+  "file": "heroic_pose.png",
+  "frame_w": 60,
+  "frame_h": 99,
+  "frames": 13,
+  "fps": 14,
+  "anchor_px": [
+   30,
+   86
+  ],
+  "on": "user",
+  "layer": "behind",
+  "what": "gold light column + up-arrows (attack up); draw BEHIND the user",
+  "hitFrame": 3
+ },
+ "precise_swipe": {
+  "file": "precise_swipe.png",
+  "frame_w": 48,
+  "frame_h": 49,
+  "frames": 8,
+  "fps": 16,
+  "anchor_px": [
+   27,
+   20
+  ],
+  "on": "target",
+  "layer": "front",
+  "what": "three pale-blue claw streaks + spark",
+  "hitFrame": 3
+ },
+ "fluff_up": {
+  "file": "fluff_up.png",
+  "frame_w": 140,
+  "frame_h": 198,
+  "frames": 20,
+  "fps": 10,
+  "anchor_px": [
+   68,
+   71
+  ],
+  "on": "target",
+  "layer": "front",
+  "what": "pink-white fluff poof and drifting feathers (fluffy hit)",
+  "hitFrame": 1
+ },
+ "judging_stare": {
+  "file": "judging_stare.png",
+  "frame_w": 61,
+  "frame_h": 75,
+  "frames": 12,
+  "fps": 12,
+  "anchor_px": [
+   30,
+   77
+  ],
+  "on": "target",
+  "layer": "front",
+  "what": "purple ! over the head, purple down-arrows (scare)",
+  "hitFrame": 2
+ },
+ "cat_nap": {
+  "file": "cat_nap.png",
+  "frame_w": 49,
+  "frame_h": 78,
+  "frames": 24,
+  "fps": 14,
+  "anchor_px": [
+   18,
+   60
+  ],
+  "on": "user",
+  "layer": "front",
+  "what": "green heal glow, plus signs rising, Zzz",
+  "hitFrame": 2
+ },
+ "zoomies": {
+  "file": "zoomies.png",
+  "frame_w": 123,
+  "frame_h": 51,
+  "frames": 9,
+  "fps": 16,
+  "anchor_px": [
+   54,
+   21
+  ],
+  "on": "target",
+  "layer": "front",
+  "what": "long gold dash streak left-to-right + dust puffs; reads as Linux zooming past",
+  "hitFrame": 2
+ },
+ "knock_it_over": {
+  "file": "knock_it_over.png",
+  "frame_w": 57,
+  "frame_h": 61,
+  "frames": 12,
+  "fps": 16,
+  "anchor_px": [
+   25,
+   25
+  ],
+  "on": "target",
+  "layer": "front",
+  "what": "hit star, flying debris, cartoon stars",
+  "hitFrame": 0
+ },
+ "loud_meow": {
+  "file": "loud_meow.png",
+  "frame_w": 108,
+  "frame_h": 102,
+  "frames": 12,
+  "fps": 12,
+  "anchor_px": [
+   56,
+   71
+  ],
+  "on": "target",
+  "layer": "front",
+  "what": "yellow ! + gusts of sound wind blowing across (scare)",
+  "hitFrame": 2
+ },
+ "pounce": {
+  "file": "pounce.png",
+  "frame_w": 53,
+  "frame_h": 60,
+  "frames": 10,
+  "fps": 16,
+  "anchor_px": [
+   25,
+   23
+  ],
+  "on": "target",
+  "layer": "front",
+  "what": "orange claw marks, landing dust, hit star",
+  "hitFrame": 3
+ },
+ "splash": {
+  "file": "splash.png",
+  "frame_w": 54,
+  "frame_h": 60,
+  "frames": 9,
+  "fps": 15,
+  "anchor_px": [
+   12,
+   23
+  ],
+  "on": "target",
+  "layer": "front",
+  "what": "blue water splat with droplets spraying forward (splashy hit)",
+  "hitFrame": 1
+ },
+ "shell_bump": {
+  "file": "shell_bump.png",
+  "frame_w": 45,
+  "frame_h": 43,
+  "frames": 6,
+  "fps": 16,
+  "anchor_px": [
+   21,
+   22
+  ],
+  "on": "target",
+  "layer": "front",
+  "what": "hit star + teal shell chips and grit",
+  "hitFrame": 1
+ },
+ "soak": {
+  "file": "soak.png",
+  "frame_w": 74,
+  "frame_h": 62,
+  "frames": 9,
+  "fps": 15,
+  "anchor_px": [
+   37,
+   35
+  ],
+  "on": "target",
+  "layer": "front",
+  "what": "big blue splash arching over the target, then drips running off",
+  "hitFrame": 2
+ },
+ "skitter": {
+  "file": "skitter.png",
+  "frame_w": 87,
+  "frame_h": 58,
+  "frames": 8,
+  "fps": 14,
+  "anchor_px": [
+   59,
+   39
+  ],
+  "on": "user",
+  "layer": "front",
+  "what": "dust kick at the feet, speed lines, green up-arrows (speed buff)",
+  "hitFrame": 2
+ },
+ "dust_cloud": {
+  "file": "dust_cloud.png",
+  "frame_w": 58,
+  "frame_h": 58,
+  "frames": 10,
+  "fps": 12,
+  "anchor_px": [
+   29,
+   28
+  ],
+  "on": "target",
+  "layer": "front",
+  "what": "big tan dust poof (fluffy hit)",
+  "hitFrame": 2
+ },
+ "flutter_slap": {
+  "file": "flutter_slap.png",
+  "frame_w": 110,
+  "frame_h": 57,
+  "frames": 6,
+  "fps": 16,
+  "anchor_px": [
+   55,
+   26
+  ],
+  "on": "target",
+  "layer": "front",
+  "what": "hit star + cream wind gusts (wing slap)",
+  "hitFrame": 1
+ },
+ "lamp_stare": {
+  "file": "lamp_stare.png",
+  "frame_w": 64,
+  "frame_h": 78,
+  "frames": 8,
+  "fps": 16,
+  "anchor_px": [
+   30,
+   40
+  ],
+  "on": "target",
+  "layer": "front",
+  "what": "dazzle of gold-white sparkles in the eyes (scare)",
+  "hitFrame": 2
+ },
+ "grumble": {
+  "file": "grumble.png",
+  "frame_w": 56,
+  "frame_h": 66,
+  "frames": 10,
+  "fps": 12,
+  "anchor_px": [
+   28,
+   52
+  ],
+  "on": "target",
+  "layer": "front",
+  "what": "small grey grump puff + grey down-arrows (debuff)",
+  "hitFrame": 3
+ }
+}

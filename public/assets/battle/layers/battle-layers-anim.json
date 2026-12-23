@@ -1,0 +1,111 @@
+{
+ "_note": "Animated drop-in versions of battle layers: draw frame k of battle-<area>-<layer>-anim.png instead of the static layer (same size, same y, same parallax). Frame 0 = the original. Loop 0..N-1 at fps.",
+ "meadow": {
+  "mid": {
+   "file": "battle-meadow-mid-anim.png",
+   "frame": [
+    256,
+    96
+   ],
+   "frames": 7,
+   "fps": 6,
+   "loop": true,
+   "replaces": "battle-meadow-mid.png",
+   "animated_regions": {
+    "meadow-mid-L": [
+     0,
+     0,
+     96,
+     96
+    ],
+    "meadow-mid-R": [
+     160,
+     0,
+     256,
+     96
+    ]
+   }
+  }
+ },
+ "harbour": {
+  "mid": {
+   "file": "battle-harbour-mid-anim.png",
+   "frame": [
+    256,
+    96
+   ],
+   "frames": 7,
+   "fps": 6,
+   "loop": true,
+   "replaces": "battle-harbour-mid.png",
+   "animated_regions": {
+    "harbour-mid-L": [
+     0,
+     0,
+     64,
+     64
+    ],
+    "harbour-mid-R": [
+     160,
+     0,
+     256,
+     96
+    ]
+   }
+  }
+ },
+ "dunes": {
+  "mid": {
+   "file": "battle-dunes-mid-anim.png",
+   "frame": [
+    256,
+    96
+   ],
+   "frames": 7,
+   "fps": 6,
+   "loop": true,
+   "replaces": "battle-dunes-mid.png",
+   "animated_regions": {
+    "dunes-mid-L": [
+     0,
+     0,
+     72,
+     72
+    ],
+    "dunes-mid-R": [
+     184,
+     0,
+     256,
+     80
+    ]
+   }
+  }
+ },
+ "tower": {
+  "far": {
+   "file": "battle-tower-far-anim.png",
+   "frame": [
+    256,
+    96
+   ],
+   "frames": 7,
+   "fps": 6,
+   "loop": true,
+   "replaces": "battle-tower-far.png",
+   "animated_regions": {
+    "tower-far-A": [
+     48,
+     0,
+     112,
+     80
+    ],
+    "tower-far-B": [
+     136,
+     0,
+     208,
+     80
+    ]
+   }
+  }
+ }
+}

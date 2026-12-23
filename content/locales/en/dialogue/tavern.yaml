@@ -1,0 +1,83 @@
+tavern_sign:
+  sign: "ASHDOD PORT. Fish, lanterns, wind. Great fish, great lanterns, one very good table outside by the water."
+
+jukebox:
+  look: "A wooden jukebox glows by the wall. It plays something slow and warm."
+  dance: "Linux dances. He has no rhythm. He has all the confidence."
+
+corner_table:
+  look: "A small table and two chairs outside the bar, right by the water. A candle fights the wind. This is where the first date was."
+  sigh: "Sir Nati sits down. The sea wind bites straight through his armour. He stays anyway, and smiles."
+
+port_arrival:
+  wind: "Ashdod Port. Lanterns, fish, and the sea wind from the road, still biting."
+  stops: "Sir Nati stops beside a little table and two chairs at the water's edge. A candle flickers in the wind."
+  remember: "Oh... this was the spot where we had our first date..."
+  really: "Really?! This is where you met?"
+  correction: "No, no. We met in Kiryat Gat. This is where we had our first date. It was freezing."
+  outside: "You sat OUTSIDE? In THIS?"
+  grace_sigh: "Grace gives the cold a look of deep personal offence. Of course humans sit outside."
+  route: "Funny. The crow keeps flying to places you have been. Kiryat Gat. Here. It is like he has your itinerary."
+  flutter: "The candle shivers. Something small and feathered is coming in to land."
+  pigeon: "A plump, friendly pigeon lands on the table, drops a folded note, and waddles off. (It is NOT the Crow King.)"
+  note_card: "Hey… uh… are you coming home soon? Been out for long… —N"
+  e1_prompt: "What do I say? Quick. Think of something."
+  e1_sofa_pick: "A sofa"
+  e1_marathon_pick: "A marathon"
+  e1_keys_pick: "Lost keys"
+
+e1_sofa:
+  reply: "Tell her I'm helping a friend move a sofa."
+  cat: "Whose sofa? Is it nice?"
+e1_marathon:
+  reply: "Tell her I'm training for a marathon."
+  cat: "Grace looks at the cape. Grace looks at the armour. Grace looks away."
+e1_keys:
+  reply: "Tell her I lost my keys, and I'm retracing my steps."
+  cat: "Technically true."
+
+port_arrival_end:
+  hurry: "Oh, we should hurry up soon."
+  cats_react: "Grace gives him a look. Linux wants to know if the pigeon is edible."
+
+port_wind:
+  wind_look: "The wind off the sea has teeth. Everything on the pier is leaning away from it."
+
+port_lantern:
+  lantern_grace: "Grace sits next to the lantern like it owes her something. She is warm. Nobody else is."
+
+corner_table_again:
+  again: "The table by the water. Still cold. It still holds a little of the first night."
+
+genia_talk:
+  hello: "Sir Nati! Cats! You look like you've run a long way. Sit, drink some water."
+  knows: "Shh. I know. We'll find it."
+  ask: "Genia, have you seen a crow? He stole my Shiny Thing."
+  crow: "A crow with a crown? No, but a very rude bird was cawing in verse over the pier this morning."
+  jab: "I told him the rhymes were bad. He took it personally."
+
+genia_again:
+  again: "Go catch that bird. And don't lose anything else. Understood?"
+
+katia_talk:
+  hello: "Sir Nati! Why are you walking all over the place with the cats?"
+  ask: "A crow stole my Shiny Thing. Have you seen him?"
+  crow: "A crow with a crown? Rude. But a very easy target. You'll find him."
+  snack: "Katia slips each cat a snack. Linux inhales his. Grace accepts hers like a tax."
+  cheer: "Go on, knight! I just love seeing you two. I'll shout your name from the tavern."
+katia_again:
+  again: "Still here! Still cheering! Go catch that bird."
+
+roei_talk:
+  hello: "Hey, Sir Nati! Were you done with the…"
+  shh: "Shh… it's a secret!"
+  gotcha: "Right, right! My lips are sealed. GG. Player One has entered the tavern!"
+  bird: "A crow with a crown stole my Shiny Thing! Have you seen him?"
+  clue: "He flew south, over the dunes. Be'er Sheva way. Honestly, main quest vibes. Do not skip dialogue."
+
+roei_again:
+  again: "Dunes. South. Don't forget to eat."
+  hint: "If you see a laser dot, hold on to your cats. Just trust me."
+
+dunes_road_not_yet:
+  blocked: "The road south leads into the Negev. Better ask around the tavern first. Someone must know the way."

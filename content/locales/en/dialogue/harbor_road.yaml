@@ -1,0 +1,30 @@
+harbor_sign:
+  sign: "HARBOR ROAD. Ashdod Port: straight ahead. Seagulls: may steal your chips. Cats: may steal the seagulls' dignity."
+
+crane_look:
+  look: "A tall harbor crane swings a crate across the sky. It looks like a giant metal bird with a very boring job."
+  up: "Linux watches the crate swing back and forth. Back and forth. Back and forth. He is not blinking."
+
+net_rack:
+  look: "A rack of damp fishing nets, smelling of salt and adventure."
+  wet: "Grace keeps her distance from anything that might become a bath."
+
+sea_wind_encounter:
+  gust: "A freezing sea wind swoops in and slams into the party."
+  armour: "It goes straight through Sir Nati's armour. His teeth are clacking."
+  grace_stone: "Grace finds the one warm stone on the boardwalk and sits on it. Nothing will move her."
+  linux_ball: "Linux puffs up into a furry black ball and rolls into the wall."
+  push: "Come on, you two. It's just a bit of weather. We can push through."
+  lantern_ahead: "The wind dies down. Ahead, lanterns glow over the water. The port."
+sea_wind_howl:
+  howl: "Whooosh! The wind picks up. Everything leans away from it."
+
+matkot_a_talk:
+  hello: "Tok."
+  tok: "Tok, tok, tok. Nobody has missed yet. The gull watches like a referee."
+
+matkot_b_talk:
+  hello: "Tok."
+
+gull_talk:
+  hello: "Squawk. (Seven to six. The gull has decided.)"

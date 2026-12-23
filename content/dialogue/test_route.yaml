@@ -1,0 +1,12 @@
+# Test scripts for the placeholder route (milestones M2–M3).
+
+route_sign:
+  - narrator: text
+
+bug_kid_spotted:
+  - bug_kid: hey
+  - bug_kid: battle
+  - battle: route_trainer
+
+bug_kid_after:
+  - bug_kid: after

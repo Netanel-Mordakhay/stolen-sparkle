@@ -1,0 +1,159 @@
+# English text for Be'er Sheva (map id pizza_oasis).
+
+oasis_sign:
+  sign: "BE'ER SHEVA. Palm trees. Pond. Pizza. Not necessarily in that order."
+
+grand_canyon_sign:
+  sign: "GRAND CANYON. Shops, food court, arcade, and one very oval floor plan. Enter at your own risk of getting lost."
+
+palm_pond:
+  look: "A pond surrounded by palm trees, shining in the sun. A bicycle leans against a trunk."
+  splash: "Linux dips one paw in. Gets a face full of pond. Is thrilled."
+
+caldo_stall:
+  look: "A pizza stall under a bright canopy, a big pizza-slice sign swinging above it. The smell is unreal."
+  sniff: "Sir Nati inhales. His eyes go glassy. Every week, he thinks. Every single week."
+  pizza: "Linux has already found the oven. He is pressing his whole face against the warm glass."
+
+caldo_again:
+  again: "The stall hums quietly. Everyone in the party gets a slice."
+
+first_apartment:
+  look: "A plain apartment building on a quiet street. Our first place together in Be'er Sheva. Ms. Ra Hell lives upstairs."
+  smile: "Sir Nati looks up at the windows. Small place. Big memories."
+
+first_apartment_again:
+  again: "The first apartment. Still there, still ours in a way."
+
+first_show:
+  look: "A stage under the palms, a drum kit in the middle and an amp the size of a wardrobe. You can almost hear the first chord."
+  smile: "Sir Nati grins. Our first show together."
+
+first_show_again:
+  again: "The stage. You can still hear the first chord if you try."
+
+yonatan_talk:
+  hello: "Sir Nati!! Man! Cats! Sit! You look like you've fought a sandstorm."
+  bird: "A crow in a tiny crown went past an hour ago, reciting the worst poem I've ever heard. He called me 'Yonatan'. Rude. It's Johnny."
+  band: "Eli's on guitar, I'm on drums. The band is one legend short."
+
+yonatan_again:
+  again: "Go get him. We'll keep the stage warm."
+
+yonatan_jammed:
+  after: "Okay, that was a real band. Now go get that crow. The stage stays warm."
+
+eli_talk:
+  hello: "Hey! The legend! Johnny and I are rehearsing. You know, the band."
+  school: "Johnny and I have been in this with you since school. Never going to forget it."
+  gig: "We have a gig on the lake tonight. Short a rhythm guitar. Want to jam for a minute?"
+  join: "Sure, one song"
+  skip: "Not now, a crow is waiting"
+
+band_join:
+  great: "Yes! Pick up the guitar!"
+  jam: "Sir Nati plays a power chord. A flock of pigeons applauds. Linux headbangs. It is surprisingly good."
+  solo: "That's my drum solo! That's MY drum solo!!"
+  sigh: "A band reunion. Of course."
+  cheer: "Best rehearsal ever. Go win your quest. Come back for the encore!"
+
+band_skip:
+  ok: "Fair! Next time."
+
+eli_clue:
+  tower: "By the way, the crow's tower is northeast, up the Tower Trail. Be careful."
+  dot: "And if you see a red dot on the trail, don't let the cats look at it. Trust me."
+
+eli_again:
+  again: "Break a leg, Sir Nati. Or at least a wing."
+
+tower_trail_not_yet:
+  blocked: "The trail beyond Be'er Sheva is steep and strange. Maybe Johnny or Eli know what's up there."
+
+water_lady_porch:
+  plop: "Plop! A bucket of water lands on the pavement, right where Sir Nati was about to step."
+  really: "Really?! Again?! Stop dropping water on our yard!! I've always hated you."
+  oh: "Oh! Didn't see you down there, dears! Just watering the plants!"
+  no_plants: "There are no plants."
+  after: "Sorry, sorry! I'll aim better next time. (She won't.)"
+
+gastro_shift:
+  clipboard: "A man with a clipboard steps out from under the 'Grand Canyon' sign. His tie is very straight. His eyebrows are very stern."
+  where: "Where is Anastasia? Her shift started four minutes ago. It says so right here, on the clipboard."
+  not_here: "She doesn't work here anymore."
+  notice: "Then she left without notice. Or with the wrong notice. Or on the wrong form."
+  folder: "I have a folder about her. It has tabs. The tabs have tabs."
+  stand_up: "Nobody talks to her like that."
+  clipboard_talk: "I'm not talking to her. I'm talking about her. To the clipboard. It's different. It's in the policy."
+  quest: "I'm on a quest. And you are in the way."
+  g_again: "As I was saying, the schedule shows—"
+  g_enter: "Is that my name I hear?"
+  g_wait: "Anastasia! Oh, good. There you are. Your shift—"
+  g_where: "I don't work here anymore. I filled in the form. All of the forms."
+  g_reply: "The folder has tabs."
+  g_close1: "The tabs have tabs. I know. I wrote the tabs."
+  g_close2: "I don't owe you a notice, a form or a smile. Take your clipboard and go."
+  after: "...I'm going on break. Don't tell anyone."
+  g_turn: "...Nati."
+  g_prompt: "What are you doing here? In a cape? With the cats?"
+  e3_glass_pick: "I came for glass"
+  e3_crow_pick: "I'm chasing a crow"
+  e3_area_pick: "I was in the area"
+
+e3_glass:
+  reply: "I came to buy glass. For the window."
+  react: "Glass? For the window? So did I. Oh, Nati."
+e3_crow:
+  reply: "I'm... chasing a crow."
+  react: "A crow. And I came for window glass. Sure."
+e3_area:
+  reply: "I was... in the area."
+  react: "In the area. In armour. With two cats. I'm here for window glass."
+
+boss_end:
+  g_after: "Okay. We'll talk about it at home. All of it."
+  g_look: "She gives him one long look, the kind that says she knows there is a story and will wait for the good part. Then she picks up a very large sheet of glass and walks off toward the road."
+  g_exit: "Behind her, Linux salutes the glass. Grace salutes her."
+
+gastro_clipboard:
+  ask: "Is this your best effort? Because the schedule says otherwise."
+
+anastasia_note_2:
+  pigeon: "The same plump pigeon lands. A second folded note. The same handwriting, with more punctuation."
+  note_card: "Hey. Still out? That is a very long coffee with a friend. Who IS this friend?? —N"
+
+note2_sofa:
+  ps: "P.S. Whose sofa?"
+note2_marathon:
+  ps: "P.S. A marathon. In armour. Sure."
+note2_keys:
+  ps: "P.S. Your keys are on the hook."
+note2_soy:
+  ps: "P.S. We're out of soy milk."
+  e2_prompt: "What do I say now?"
+  e2_soy_pick: "Soy milk"
+  e2_camel_pick: "A camel"
+  e2_world_pick: "Saving the world"
+
+e2_soy:
+  dodge: "Tell her I'm… getting her soy milk!"
+  why: "Why does that take three days?"
+  judged: "The pigeon tilts its head. It has heard better excuses."
+e2_camel:
+  reply: "Tell her a camel is blocking the road."
+  cat: "There is a camel. There is always a camel."
+  judged: "The pigeon looks at the camel-shaped gap in the story. It sighs through its beak."
+e2_world:
+  reply: "Tell her I'm busy saving the world."
+  cat: "That one is true."
+  judged: "The pigeon looks at Sir Nati's face. For once, it believes him, and it is worried."
+
+pizza_courier_oasis_talk:
+  hello: "I made it! The pizza is cold. The customer moved out."
+
+sleeping_student_talk:
+  look: "Asleep on a very large book. The book is winning."
+  zzz: "...zzz... the answer is... camels... zzz..."
+
+trolley_grandma_talk:
+  hello: "Trolley coming through. The trolley always has right of way."

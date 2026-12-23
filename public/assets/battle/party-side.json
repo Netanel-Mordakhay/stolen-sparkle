@@ -1,0 +1,257 @@
+{
+ "_note": "Party battle side poses, facing EAST (the party stands on the left; made facing west and mirrored, so the sword is in his right hand). 64x64 frames, feet on row 49, same scale as the overworld (draw 3x, nearest). Frame 0 = the rest pose. idle loops; the others play once (guard/victory/snack: hold the last frame). hitFrame = where damage/fx should land.",
+ "nati": {
+  "idle": {
+   "file": "nati-side-idle.png",
+   "frame_w": 64,
+   "frame_h": 64,
+   "frames": 6,
+   "fps": 8,
+   "loop": true,
+   "feet_row": 49
+  },
+  "attack": {
+   "file": "nati-side-attack.png",
+   "frame_w": 64,
+   "frame_h": 64,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "feet_row": 49,
+   "hitFrame": 4
+  },
+  "hurt": {
+   "file": "nati-side-hurt.png",
+   "frame_w": 64,
+   "frame_h": 64,
+   "frames": 7,
+   "fps": 12,
+   "loop": false,
+   "feet_row": 49,
+   "hitFrame": 1
+  },
+  "victory": {
+   "file": "nati-side-victory.png",
+   "frame_w": 64,
+   "frame_h": 64,
+   "frames": 9,
+   "fps": 10,
+   "loop": false,
+   "feet_row": 49
+  },
+  "guard": {
+   "file": "nati-side-guard.png",
+   "frame_w": 64,
+   "frame_h": 64,
+   "frames": 7,
+   "fps": 10,
+   "loop": false,
+   "feet_row": 49
+  },
+  "snack": {
+   "file": "nati-side-snack.png",
+   "frame_w": 64,
+   "frame_h": 64,
+   "frames": 7,
+   "fps": 8,
+   "loop": false,
+   "feet_row": 49
+  }
+ },
+ "grace": {
+  "idle": {
+   "file": "grace-side-idle.png",
+   "frame_w": 64,
+   "frame_h": 64,
+   "frames": 9,
+   "fps": 8,
+   "loop": true,
+   "feet_row": 49
+  },
+  "attack": {
+   "file": "grace-side-attack.png",
+   "frame_w": 64,
+   "frame_h": 64,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "feet_row": 49,
+   "hitFrame": 4
+  },
+  "hurt": {
+   "file": "grace-side-hurt.png",
+   "frame_w": 64,
+   "frame_h": 64,
+   "frames": 7,
+   "fps": 12,
+   "loop": false,
+   "feet_row": 49,
+   "hitFrame": 1
+  },
+  "victory": {
+   "file": "grace-side-victory.png",
+   "frame_w": 64,
+   "frame_h": 64,
+   "frames": 9,
+   "fps": 10,
+   "loop": false,
+   "feet_row": 49
+  },
+  "guard": {
+   "file": "grace-side-guard.png",
+   "frame_w": 64,
+   "frame_h": 64,
+   "frames": 7,
+   "fps": 10,
+   "loop": false,
+   "feet_row": 49
+  },
+  "snack": {
+   "file": "grace-side-snack.png",
+   "frame_w": 64,
+   "frame_h": 64,
+   "frames": 7,
+   "fps": 8,
+   "loop": false,
+   "feet_row": 49
+  },
+  "sleep": {
+   "file": "grace-side-sleep.png",
+   "frame_w": 64,
+   "frame_h": 64,
+   "frames": 9,
+   "fps": 6,
+   "loop": false,
+   "feet_row": 49,
+   "loopFrom": 4,
+   "_note": "lies down (frames 0-3) then sleeps: play once, then loop frames 4-8"
+  }
+ },
+ "linux": {
+  "idle": {
+   "file": "linux-side-idle.png",
+   "frame_w": 64,
+   "frame_h": 64,
+   "frames": 9,
+   "fps": 8,
+   "loop": true,
+   "feet_row": 49
+  },
+  "attack": {
+   "file": "linux-side-attack.png",
+   "frame_w": 64,
+   "frame_h": 64,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "feet_row": 49,
+   "hitFrame": 4
+  },
+  "hurt": {
+   "file": "linux-side-hurt.png",
+   "frame_w": 64,
+   "frame_h": 64,
+   "frames": 7,
+   "fps": 12,
+   "loop": false,
+   "feet_row": 49,
+   "hitFrame": 1
+  },
+  "victory": {
+   "file": "linux-side-victory.png",
+   "frame_w": 64,
+   "frame_h": 64,
+   "frames": 9,
+   "fps": 10,
+   "loop": false,
+   "feet_row": 49
+  },
+  "guard": {
+   "file": "linux-side-guard.png",
+   "frame_w": 64,
+   "frame_h": 64,
+   "frames": 7,
+   "fps": 10,
+   "loop": false,
+   "feet_row": 49
+  },
+  "snack": {
+   "file": "linux-side-snack.png",
+   "frame_w": 64,
+   "frame_h": 64,
+   "frames": 7,
+   "fps": 8,
+   "loop": false,
+   "feet_row": 49
+  },
+  "box": {
+   "file": "linux-side-box.png",
+   "frame_w": 64,
+   "frame_h": 64,
+   "frames": 9,
+   "fps": 8,
+   "loop": true,
+   "feet_row": 49,
+   "_note": "Linux hiding in his safe-room box with snacks (Midnight Alert fight): use in place of his idle there"
+  }
+ },
+ "nati_pj": {
+  "idle": {
+   "file": "nati_pj-side-idle.png",
+   "frame_w": 64,
+   "frame_h": 64,
+   "frames": 9,
+   "fps": 8,
+   "loop": true,
+   "feet_row": 49
+  },
+  "attack": {
+   "file": "nati_pj-side-attack.png",
+   "frame_w": 64,
+   "frame_h": 64,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "feet_row": 49,
+   "hitFrame": 4
+  },
+  "hurt": {
+   "file": "nati_pj-side-hurt.png",
+   "frame_w": 64,
+   "frame_h": 64,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "feet_row": 49,
+   "hitFrame": 1
+  },
+  "victory": {
+   "file": "nati_pj-side-victory.png",
+   "frame_w": 64,
+   "frame_h": 64,
+   "frames": 9,
+   "fps": 10,
+   "loop": false,
+   "feet_row": 49
+  },
+  "guard": {
+   "file": "nati_pj-side-guard.png",
+   "frame_w": 64,
+   "frame_h": 64,
+   "frames": 9,
+   "fps": 10,
+   "loop": false,
+   "feet_row": 49
+  },
+  "snack": {
+   "file": "nati_pj-side-snack.png",
+   "frame_w": 64,
+   "frame_h": 64,
+   "frames": 9,
+   "fps": 8,
+   "loop": false,
+   "feet_row": 49
+  }
+ },
+ "_note_pyjama": "nati_pj = Sir Nati in pyjamas for the Midnight Alert (night_siren) fight; same clips and timing as nati. grace.sleep = Grace asleep in that fight."
+}

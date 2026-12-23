@@ -1,0 +1,129 @@
+{
+ "_note": "Ambient overworld loops (free PixelLab VFX). Horizontal strips; anchor_px = origin inside a frame. Draw at map scale (1x tiles).",
+ "amb-chimney-smoke": {
+  "file": "amb-chimney-smoke.png",
+  "frame_w": 20,
+  "frame_h": 50,
+  "frames": 16,
+  "fps": 10,
+  "loop": true,
+  "anchor_px": [
+   10,
+   48
+  ],
+  "place": "anchor on the chimney top",
+  "what": "grey smoke column rising and swaying"
+ },
+ "amb-torch": {
+  "file": "amb-torch.png",
+  "frame_w": 16,
+  "frame_h": 30,
+  "frames": 8,
+  "fps": 12,
+  "loop": true,
+  "anchor_px": [
+   8,
+   26
+  ],
+  "place": "anchor on the torch head (flame base)",
+  "what": "flickering torch flame with sparks"
+ },
+ "amb-lantern-flame": {
+  "file": "amb-lantern-flame.png",
+  "frame_w": 16,
+  "frame_h": 23,
+  "frames": 8,
+  "fps": 10,
+  "loop": true,
+  "anchor_px": [
+   7,
+   18
+  ],
+  "place": "anchor inside the lantern prop / on lamp posts",
+  "what": "small calm flame; for the lantern glow put it in the lantern window"
+ },
+ "amb-butterflies": {
+  "file": "amb-butterflies.png",
+  "frame_w": 90,
+  "frame_h": 54,
+  "frames": 24,
+  "fps": 12,
+  "loop": true,
+  "anchor_px": [
+   50,
+   29
+  ],
+  "place": "anchor over meadow flowers / grass",
+  "what": "three small cream-yellow butterflies fluttering around a point"
+ },
+ "amb-crows-takeoff": {
+  "file": "amb-crows-takeoff.png",
+  "frame_w": 85,
+  "frame_h": 96,
+  "frames": 18,
+  "fps": 14,
+  "loop": false,
+  "anchor_px": [
+   31,
+   93
+  ],
+  "place": "anchor on the ground near the Crow Tower; play when the player walks close",
+  "what": "flock of crows startled up and flying away (plays once)"
+ },
+ "amb-leaves": {
+  "file": "amb-leaves.png",
+  "frame_w": 95,
+  "frame_h": 102,
+  "frames": 16,
+  "fps": 10,
+  "loop": true,
+  "anchor_px": [
+   51,
+   47
+  ],
+  "place": "anchor under a tree canopy (fruit-tree)",
+  "what": "a few green leaves drifting down"
+ },
+ "fx-dust": {
+  "file": "fx-dust.png",
+  "frame_w": 8,
+  "frame_h": 8,
+  "frames": 4,
+  "fps": 12,
+  "loop": false,
+  "anchor_px": [
+   4,
+   7
+  ],
+  "place": "at the walker's feet every other step",
+  "what": "footstep dust puff (hand-drawn)"
+ },
+ "fx-splash": {
+  "file": "fx-splash.png",
+  "frame_w": 16,
+  "frame_h": 16,
+  "frames": 5,
+  "fps": 12,
+  "loop": false,
+  "anchor_px": [
+   8,
+   15
+  ],
+  "place": "on water: a fish jump, something dropping in, walking on the boardwalk edge",
+  "what": "water splash droplets (hand-drawn, droplets only)"
+ },
+ "fx-sparkle": {
+  "file": "fx-sparkle.png",
+  "frame_w": 8,
+  "frame_h": 8,
+  "frames": 4,
+  "fps": 10,
+  "loop": true,
+  "anchor_px": [
+   3,
+   3
+  ],
+  "place": "items on the ground, the title cursor, a twinkle on water",
+  "what": "tiny twinkle; loop 0,1,2,1 or play once"
+ }
+}

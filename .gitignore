@@ -1,0 +1,22 @@
+# Dependencies & build
+node_modules/
+dist/
+dist-ssr/
+dist.zip
+*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor / IDE / tools
+.vscode/
+.idea/
+.claude/
+
+# macOS
+.DS_Store
+
+# Private context & AI memory (not part of the game)
+/docs/
+/CLAUDE.md

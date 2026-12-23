@@ -1,0 +1,807 @@
+{
+ "_notes": {
+  "what": "Props for Story's look lines (content/locales/en/props.yaml). `key` = the props.yaml key whose look line belongs to this prop. Fields as objects-maps.json. Not drawn (already exist): lamp = lantern, window = broken-window, table, tree, rock, crate, signboard = sign, hearth_* = fruit-tree/bench/laundry-line/cat-tree, tower_feather = tower-feather-pile, tower_stairs = kit-tower stairs, gate_fountain_coin = a look spot on the fountain."
+ },
+ "barrel": {
+  "file": "barrel.png",
+  "key": "barrel",
+  "canvas": [
+   20,
+   25
+  ],
+  "origin_px": [
+   10,
+   24
+  ],
+  "origin": [
+   0.5,
+   0.96
+  ],
+  "cast": "prop",
+  "footprint": [
+   1,
+   14,
+   18,
+   24
+  ]
+ },
+ "flowerpot": {
+  "file": "flowerpot.png",
+  "key": "flowerpot",
+  "canvas": [
+   18,
+   24
+  ],
+  "origin_px": [
+   9,
+   23
+  ],
+  "origin": [
+   0.5,
+   0.9583
+  ],
+  "cast": "prop",
+  "footprint": [
+   4,
+   17,
+   13,
+   23
+  ]
+ },
+ "well": {
+  "file": "well.png",
+  "key": "well",
+  "canvas": [
+   26,
+   37
+  ],
+  "origin_px": [
+   13,
+   36
+  ],
+  "origin": [
+   0.5,
+   0.973
+  ],
+  "cast": "prop",
+  "footprint": [
+   2,
+   16,
+   23,
+   36
+  ]
+ },
+ "bush": {
+  "file": "bush.png",
+  "key": "bush",
+  "canvas": [
+   21,
+   20
+  ],
+  "origin_px": [
+   10,
+   19
+  ],
+  "origin": [
+   0.5,
+   0.95
+  ],
+  "cast": "prop",
+  "footprint": [
+   1,
+   9,
+   19,
+   19
+  ]
+ },
+ "mailbox": {
+  "file": "mailbox.png",
+  "key": "mailbox",
+  "canvas": [
+   16,
+   32
+  ],
+  "origin_px": [
+   8,
+   31
+  ],
+  "origin": [
+   0.5,
+   0.9688
+  ],
+  "cast": "prop",
+  "footprint": [
+   2,
+   27,
+   12,
+   31
+  ]
+ },
+ "bookshelf": {
+  "file": "bookshelf.png",
+  "key": "bookshelf",
+  "canvas": [
+   20,
+   48
+  ],
+  "origin_px": [
+   10,
+   47
+  ],
+  "origin": [
+   0.5,
+   0.9792
+  ],
+  "cast": "prop",
+  "footprint": [
+   1,
+   37,
+   18,
+   47
+  ]
+ },
+ "chair": {
+  "file": "chair.png",
+  "key": "chair",
+  "canvas": [
+   18,
+   25
+  ],
+  "origin_px": [
+   9,
+   24
+  ],
+  "origin": [
+   0.5,
+   0.96
+  ],
+  "cast": "prop",
+  "footprint": [
+   1,
+   16,
+   16,
+   24
+  ]
+ },
+ "scarecrow": {
+  "file": "scarecrow.png",
+  "key": "meadow_scarecrow",
+  "canvas": [
+   30,
+   48
+  ],
+  "origin_px": [
+   15,
+   47
+  ],
+  "origin": [
+   0.5,
+   0.9792
+  ],
+  "cast": "prop",
+  "footprint": [
+   11,
+   43,
+   19,
+   47
+  ]
+ },
+ "stump": {
+  "file": "stump.png",
+  "key": "meadow_stump",
+  "canvas": [
+   25,
+   22
+  ],
+  "origin_px": [
+   12,
+   21
+  ],
+  "origin": [
+   0.5,
+   0.9545
+  ],
+  "cast": "prop",
+  "footprint": [
+   1,
+   11,
+   23,
+   21
+  ]
+ },
+ "rope-post": {
+  "file": "rope-post.png",
+  "key": "harbor_rope",
+  "canvas": [
+   20,
+   24
+  ],
+  "origin_px": [
+   10,
+   23
+  ],
+  "origin": [
+   0.5,
+   0.9583
+  ],
+  "cast": "prop",
+  "footprint": [
+   2,
+   15,
+   18,
+   23
+  ]
+ },
+ "buoy": {
+  "file": "buoy.png",
+  "key": "harbor_buoy",
+  "canvas": [
+   12,
+   33
+  ],
+  "origin_px": [
+   6,
+   32
+  ],
+  "origin": [
+   0.5,
+   0.9697
+  ],
+  "cast": "none",
+  "blocks": false,
+  "note": "Place on water; bob it 1 px up/down (tween, ~1.2 s)."
+ },
+ "menu-board": {
+  "file": "menu-board.png",
+  "key": "tavern_menu",
+  "canvas": [
+   29,
+   44
+  ],
+  "origin_px": [
+   14,
+   43
+  ],
+  "origin": [
+   0.5,
+   0.9773
+  ],
+  "cast": "prop",
+  "footprint": [
+   1,
+   37,
+   27,
+   43
+  ]
+ },
+ "desert-skull": {
+  "file": "desert-skull.png",
+  "key": "dunes_skull",
+  "canvas": [
+   26,
+   23
+  ],
+  "origin_px": [
+   13,
+   22
+  ],
+  "origin": [
+   0.5,
+   0.9565
+  ],
+  "cast": "none",
+  "blocks": false
+ },
+ "delivery-bike": {
+  "file": "delivery-bike.png",
+  "key": "oasis_bike",
+  "canvas": [
+   28,
+   44
+  ],
+  "origin_px": [
+   14,
+   43
+  ],
+  "origin": [
+   0.5,
+   0.9773
+  ],
+  "cast": "prop",
+  "footprint": [
+   13,
+   37,
+   21,
+   43
+  ]
+ },
+ "pizza-oven": {
+  "file": "pizza-oven.png",
+  "key": "oasis_oven",
+  "canvas": [
+   26,
+   29
+  ],
+  "origin_px": [
+   13,
+   28
+  ],
+  "origin": [
+   0.5,
+   0.9655
+  ],
+  "cast": "prop",
+  "footprint": [
+   1,
+   10,
+   24,
+   28
+  ]
+ },
+ "pigeon": {
+  "file": "pigeon.png",
+  "key": "gate_pigeon",
+  "canvas": [
+   14,
+   19
+  ],
+  "origin_px": [
+   7,
+   18
+  ],
+  "origin": [
+   0.5,
+   0.9474
+  ],
+  "cast": "none",
+  "blocks": false,
+  "note": "Static; give it a small hop/bob tween, or reuse crt-songbird-peck timing. Flies off with crt-gull-fly if you want an exit."
+ },
+ "footprints": {
+  "file": "footprints.png",
+  "key": "dunes_footprints",
+  "canvas": [
+   15,
+   31
+  ],
+  "origin_px": [
+   7,
+   30
+  ],
+  "origin": [
+   0.5,
+   0.9677
+  ],
+  "cast": "none",
+  "blocks": false
+ },
+ "pebble": {
+  "file": "pebble.png",
+  "key": "trail_pebble",
+  "canvas": [
+   9,
+   6
+  ],
+  "origin_px": [
+   4,
+   5
+  ],
+  "origin": [
+   0.5,
+   0.8333
+  ],
+  "cast": "none",
+  "blocks": false
+ },
+ "puddle": {
+  "file": "puddle.png",
+  "canvas": [
+   44,
+   18
+  ],
+  "origin_px": [
+   22,
+   9
+  ],
+  "origin": [
+   0.5,
+   0.5
+  ]
+ },
+ "cat-bowl": {
+  "file": "cat-bowl.png",
+  "canvas": [
+   16,
+   9
+  ],
+  "origin_px": [
+   8,
+   8
+  ],
+  "origin": [
+   0.5,
+   0.889
+  ],
+  "cast": "prop",
+  "footprint": [
+   1,
+   4,
+   14,
+   8
+  ]
+ },
+ "cat-bowl-low": {
+  "file": "cat-bowl-low.png",
+  "canvas": [
+   16,
+   9
+  ],
+  "origin_px": [
+   8,
+   8
+  ],
+  "origin": [
+   0.5,
+   0.889
+  ],
+  "cast": "prop",
+  "footprint": [
+   1,
+   4,
+   14,
+   8
+  ]
+ },
+ "car-a-white-side": {
+  "file": "car-a-white-side.png",
+  "canvas": [
+   68,
+   27
+  ],
+  "origin_px": [
+   34,
+   26
+  ],
+  "origin": [
+   0.5,
+   0.963
+  ],
+  "cast": "prop",
+  "footprint": [
+   2,
+   13,
+   65,
+   26
+  ]
+ },
+ "car-a-white-front": {
+  "file": "car-a-white-front.png",
+  "canvas": [
+   34,
+   42
+  ],
+  "origin_px": [
+   17,
+   41
+  ],
+  "origin": [
+   0.5,
+   0.9762
+  ],
+  "cast": "prop",
+  "footprint": [
+   2,
+   14,
+   31,
+   41
+  ]
+ },
+ "car-a-silver-side": {
+  "file": "car-a-silver-side.png",
+  "canvas": [
+   68,
+   27
+  ],
+  "origin_px": [
+   34,
+   26
+  ],
+  "origin": [
+   0.5,
+   0.963
+  ],
+  "cast": "prop",
+  "footprint": [
+   2,
+   13,
+   65,
+   26
+  ]
+ },
+ "car-a-silver-front": {
+  "file": "car-a-silver-front.png",
+  "canvas": [
+   34,
+   42
+  ],
+  "origin_px": [
+   17,
+   41
+  ],
+  "origin": [
+   0.5,
+   0.9762
+  ],
+  "cast": "prop",
+  "footprint": [
+   2,
+   14,
+   31,
+   41
+  ]
+ },
+ "car-a-grey-side": {
+  "file": "car-a-grey-side.png",
+  "canvas": [
+   68,
+   27
+  ],
+  "origin_px": [
+   34,
+   26
+  ],
+  "origin": [
+   0.5,
+   0.963
+  ],
+  "cast": "prop",
+  "footprint": [
+   2,
+   13,
+   65,
+   26
+  ]
+ },
+ "car-a-grey-front": {
+  "file": "car-a-grey-front.png",
+  "canvas": [
+   34,
+   42
+  ],
+  "origin_px": [
+   17,
+   41
+  ],
+  "origin": [
+   0.5,
+   0.9762
+  ],
+  "cast": "prop",
+  "footprint": [
+   2,
+   14,
+   31,
+   41
+  ]
+ },
+ "car-a-blue-side": {
+  "file": "car-a-blue-side.png",
+  "canvas": [
+   68,
+   27
+  ],
+  "origin_px": [
+   34,
+   26
+  ],
+  "origin": [
+   0.5,
+   0.963
+  ],
+  "cast": "prop",
+  "footprint": [
+   2,
+   13,
+   65,
+   26
+  ]
+ },
+ "car-a-blue-front": {
+  "file": "car-a-blue-front.png",
+  "canvas": [
+   34,
+   42
+  ],
+  "origin_px": [
+   17,
+   41
+  ],
+  "origin": [
+   0.5,
+   0.9762
+  ],
+  "cast": "prop",
+  "footprint": [
+   2,
+   14,
+   31,
+   41
+  ]
+ },
+ "car-b-white-side": {
+  "file": "car-b-white-side.png",
+  "canvas": [
+   66,
+   31
+  ],
+  "origin_px": [
+   33,
+   30
+  ],
+  "origin": [
+   0.5,
+   0.9677
+  ],
+  "cast": "prop",
+  "footprint": [
+   2,
+   17,
+   63,
+   30
+  ]
+ },
+ "car-b-white-front": {
+  "file": "car-b-white-front.png",
+  "canvas": [
+   34,
+   42
+  ],
+  "origin_px": [
+   17,
+   41
+  ],
+  "origin": [
+   0.5,
+   0.9762
+  ],
+  "cast": "prop",
+  "footprint": [
+   2,
+   14,
+   31,
+   41
+  ]
+ },
+ "car-b-silver-side": {
+  "file": "car-b-silver-side.png",
+  "canvas": [
+   66,
+   31
+  ],
+  "origin_px": [
+   33,
+   30
+  ],
+  "origin": [
+   0.5,
+   0.9677
+  ],
+  "cast": "prop",
+  "footprint": [
+   2,
+   17,
+   63,
+   30
+  ]
+ },
+ "car-b-silver-front": {
+  "file": "car-b-silver-front.png",
+  "canvas": [
+   34,
+   42
+  ],
+  "origin_px": [
+   17,
+   41
+  ],
+  "origin": [
+   0.5,
+   0.9762
+  ],
+  "cast": "prop",
+  "footprint": [
+   2,
+   14,
+   31,
+   41
+  ]
+ },
+ "car-b-grey-side": {
+  "file": "car-b-grey-side.png",
+  "canvas": [
+   66,
+   31
+  ],
+  "origin_px": [
+   33,
+   30
+  ],
+  "origin": [
+   0.5,
+   0.9677
+  ],
+  "cast": "prop",
+  "footprint": [
+   2,
+   17,
+   63,
+   30
+  ]
+ },
+ "car-b-grey-front": {
+  "file": "car-b-grey-front.png",
+  "canvas": [
+   34,
+   42
+  ],
+  "origin_px": [
+   17,
+   41
+  ],
+  "origin": [
+   0.5,
+   0.9762
+  ],
+  "cast": "prop",
+  "footprint": [
+   2,
+   14,
+   31,
+   41
+  ]
+ },
+ "car-b-red-side": {
+  "file": "car-b-red-side.png",
+  "canvas": [
+   66,
+   31
+  ],
+  "origin_px": [
+   33,
+   30
+  ],
+  "origin": [
+   0.5,
+   0.9677
+  ],
+  "cast": "prop",
+  "footprint": [
+   2,
+   17,
+   63,
+   30
+  ]
+ },
+ "car-b-red-front": {
+  "file": "car-b-red-front.png",
+  "canvas": [
+   34,
+   42
+  ],
+  "origin_px": [
+   17,
+   41
+  ],
+  "origin": [
+   0.5,
+   0.9762
+  ],
+  "cast": "prop",
+  "footprint": [
+   2,
+   14,
+   31,
+   41
+  ]
+ }
+}

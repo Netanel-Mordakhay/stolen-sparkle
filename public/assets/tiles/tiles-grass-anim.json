@@ -1,0 +1,99 @@
+{
+ "_note": "Tall-grass sway for tiles-overworld row 2 (ids 32-47). Base tile id b -> frames [(k*16) + (b-32) for k in 0..3] in tiles-grass-anim.png (16 columns, 32 px). Loop at 200 ms. Tile 32 (no tall grass) need not animate. Also nice: play fx-dust/leaves or a quick extra sway when the player walks through.",
+ "tile_size": 32,
+ "columns": 16,
+ "frames": 4,
+ "frame_ms": 200,
+ "map": {
+  "33": [
+   1,
+   17,
+   33,
+   49
+  ],
+  "34": [
+   2,
+   18,
+   34,
+   50
+  ],
+  "35": [
+   3,
+   19,
+   35,
+   51
+  ],
+  "36": [
+   4,
+   20,
+   36,
+   52
+  ],
+  "37": [
+   5,
+   21,
+   37,
+   53
+  ],
+  "38": [
+   6,
+   22,
+   38,
+   54
+  ],
+  "39": [
+   7,
+   23,
+   39,
+   55
+  ],
+  "40": [
+   8,
+   24,
+   40,
+   56
+  ],
+  "41": [
+   9,
+   25,
+   41,
+   57
+  ],
+  "42": [
+   10,
+   26,
+   42,
+   58
+  ],
+  "43": [
+   11,
+   27,
+   43,
+   59
+  ],
+  "44": [
+   12,
+   28,
+   44,
+   60
+  ],
+  "45": [
+   13,
+   29,
+   45,
+   61
+  ],
+  "46": [
+   14,
+   30,
+   46,
+   62
+  ],
+  "47": [
+   15,
+   31,
+   47,
+   63
+  ]
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "_note": "Looping animated versions of static props; origin_px = same feet point as the static prop.",
+ "fountain-anim": {
+  "file": "fountain-anim.png",
+  "frame_w": 34,
+  "frame_h": 39,
+  "frames": 9,
+  "fps": 8,
+  "loop": true,
+  "origin_px": [
+   17,
+   38
+  ],
+  "replaces": "fountain.png"
+ },
+ "lantern-anim": {
+  "file": "lantern-anim.png",
+  "frame_w": 12,
+  "frame_h": 49,
+  "frames": 8,
+  "fps": 8,
+  "loop": true,
+  "origin_px": [
+   6,
+   48
+  ],
+  "replaces": "lantern.png"
+ },
+ "laundry-line-anim": {
+  "file": "laundry-line-anim.png",
+  "frame_w": 91,
+  "frame_h": 48,
+  "frames": 9,
+  "fps": 8,
+  "loop": true,
+  "origin_px": [
+   45,
+   47
+  ],
+  "replaces": "laundry-line.png"
+ },
+ "palm-anim": {
+  "file": "palm-anim.png",
+  "frame_w": 40,
+  "frame_h": 53,
+  "frames": 9,
+  "fps": 8,
+  "loop": true,
+  "origin_px": [
+   22,
+   52
+  ],
+  "replaces": "palm.png"
+ },
+ "fruit-tree-anim": {
+  "file": "fruit-tree-anim.png",
+  "frame_w": 36,
+  "frame_h": 39,
+  "frames": 9,
+  "fps": 8,
+  "loop": true,
+  "origin_px": [
+   19,
+   38
+  ],
+  "replaces": "fruit-tree.png"
+ }
+}

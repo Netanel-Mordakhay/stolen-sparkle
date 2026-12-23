@@ -1,0 +1,98 @@
+# Battle flavour lines. Keys:
+#   battle_flavour.intro.<monster_id>      line shown when the monster appears (after "X appears!")
+#   battle_flavour.win.<monster_id>        quip when the monster is beaten
+#   battle_flavour.react.<monster_id>.<grace|linux|nati>   a character's reaction when that monster comes out (one is picked at random)
+#   battle_flavour.cat_idle.<grace|linux>.<a|b|c>   random remark between turns (rare)
+#   battle_flavour.victory.<a|b|c|d|e>   a generic closing line after any victory
+#   battle_flavour.party_intro.<a|b|c>   shown once when the whole party lines up (round 2: all three fight together)
+#   battle_flavour.react_after.<grace|linux|nati>   when a foe is beaten, one fighter's reaction (pick one at random)
+intro:
+  water_bowl: "The Water Bowl sloshes up, face and all. Linux is delighted."
+  night_siren: "The phone wails on, louder. Sir Nati winces."
+  manager_gastro: "Castro's Manager raises his clipboard. 'This is a disciplinary meeting.'"
+  water_lady: "The window above creaks open. 'Oh! Didn't see you there!'"
+  volt_boys: "The riders rev their e-bikes. They are electric. Nothing happens."
+  freezing_sea_wind: "The Freezing Sea Wind circles, hunting for gaps in the armour."
+  exam_week: "Exam Week shuffles its papers. Pencils at the ready."
+  red_dot: "The cats have found an enemy. It is a dot."
+  crow_king: "The Crow King flaps onto his throne. 'Behold!' he shrieks. 'The finest battle of my life!'"
+win:
+  water_bowl: "The bowl rocks, sloshes once, and goes still."
+  night_siren: "The phone goes quiet."
+  manager_gastro: "Castro's Manager deflates into a heap of unread emails."
+  water_lady: "The window closes. One last drip lands on Sir Nati's head. It's peaceful, somehow."
+  volt_boys: "The Neo Rays wobble to a stop, speaker still booming."
+  freezing_sea_wind: "The wind sighs and gives up."
+  exam_week: "The papers go limp."
+  red_dot: "The pointer clicks off. Nobody won."
+  crow_king: "The Crow King slumps. His crown tilts. Even defeat is theatrical."
+react:
+  water_bowl:
+    grace: "Grace keeps all four paws dry. Out of principle."
+    linux: "Linux is thrilled. This was his plan all along."
+    nati: "'Okay. Nobody panic. It is just a bowl,' says Sir Nati. The bowl sloshes at him."
+  night_siren:
+    grace: "Grace flattens her ears. That ringtone is a personal enemy."
+    linux: "Linux jumps at the sound and runs a lap. Then forgets why."
+    nati: "'Where is the volume? WHERE IS THE VOLUME?' says Sir Nati."
+  manager_gastro:
+    grace: "Grace looks at the clipboard. Grace has seen better schedules on a napkin."
+    linux: "Linux eats a page off the clipboard. Nobody noticed."
+    nati: "'She deserved better,' says Sir Nati. 'Quest or no quest, this one is personal.'"
+  water_lady:
+    grace: "Grace has been splashed. Grace is not pleased. Grace will remember this."
+    linux: "Linux shakes himself dry. All over Sir Nati."
+    nati: "Sir Nati squelches in his armour. 'Good morning to you too.'"
+  volt_boys:
+    grace: "Grace watches the sunglasses. She is deeply unimpressed."
+    linux: "Linux dives behind Sir Nati's cape. The speaker is very loud."
+    nati: "Sir Nati steps forward. 'Gentlemen. The pavement is for walking.'"
+  freezing_sea_wind:
+    grace: "Grace finds the one warm stone and refuses to move."
+    linux: "Linux puffs up into a ball and rolls."
+    nati: "Sir Nati's teeth clack inside his armour. 'It's... fine. I'm... fine.'"
+  exam_week:
+    grace: "Grace has not studied. Grace does not intend to."
+    linux: "Linux eats the corner of an exam. It tastes like deadlines."
+    nati: "'Just one more chapter,' mutters Sir Nati. Grace sighs on someone's behalf."
+  red_dot:
+    grace: "Grace's pupils are enormous. She cannot think about anything else."
+    linux: "Linux crouches. His tail twitches. He is lost."
+    nati: "'It's a dot, cats. There is no enemy,' says Sir Nati."
+  crow_king:
+    grace: "Grace glances at the throne. She has seen better."
+    linux: "Linux stares at the shiny crown. It is very shiny."
+    nati: "Sir Nati raises his sword. 'Give it back, Crow King!'"
+cat_idle:
+  grace:
+    a: "Grace grooms one paw, mid-battle."
+    b: "Grace sighs. Quietly. Pointedly."
+    c: "Grace looks bored. She is very good at it."
+    d: "Grace bonks Linux on the head. Without looking."
+  linux:
+    a: "Linux is chasing his own tail. Briefly."
+    b: "Linux meows for attention. Nobody asked."
+    c: "Linux yawns, then immediately runs in a circle."
+    d: "Linux sits on Sir Nati's foot. For comfort."
+party_intro:
+  a: "Sir Nati, Grace and Linux line up. One of them is already eating."
+  b: "The party spreads out. Sir Nati in front. Grace behind him. Linux somewhere behind her, eating."
+  c: "Sir Nati draws his sword. Grace stretches. Linux does a lap."
+react_after:
+  grace: "Grace gives a tiny nod. Fine work, everyone."
+  grace_2: "Grace inspects a paw. The fight was acceptable."
+  grace_3: "Grace blinks slowly at the foe. Closed. Finished. Moving on."
+  grace_4: "Grace stretches, one leg at a time. That went as planned."
+  linux: "Linux celebrates by eating something. Nobody knows what."
+  nati: "Sir Nati wipes his sword on his cape. Which doesn't help the cape."
+victory:
+  a: "The party takes a moment to catch its breath. Linux takes a snack break."
+  b: "Grace licks a paw. Victory is elegant."
+  c: "Sir Nati raises his sword. Nobody applauds. He does it anyway."
+  d: "Sir Nati bows. Grace blinks slowly. Linux eats a snack. A perfect team."
+  e: "The fight is over. Linux is already asking where the next snack is."
+
+# Special line when a skill is used on a particular foe (Code-2 reads it).
+skill_vs:
+  water_bowl:
+    water_bowl_tip: "Linux tips the bowl over. The bowl is the bowl. The floor is the floor. Nobody knows who is winning."

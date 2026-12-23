@@ -1,0 +1,23 @@
+{
+  "name": "stolen-sparkle",
+  "private": true,
+  "version": "0.1.0",
+  "description": "A small pixel-art adventure about a knight, two cats and a very rude magpie.",
+  "type": "module",
+  "scripts": {
+    "start": "vite --config vite/config.dev.mjs",
+    "start:lan": "vite --config vite/config.dev.mjs --host",
+    "check": "node scripts/check-content.mjs && tsc --noEmit",
+    "build": "npm run check && vite build --config vite/config.prod.mjs && node scripts/check-secret.mjs",
+    "preview": "vite preview --config vite/config.prod.mjs"
+  },
+  "devDependencies": {
+    "terser": "^5.28.1",
+    "typescript": "^5.3.3",
+    "vite": "^5.1.4",
+    "yaml": "^2.4.0"
+  },
+  "dependencies": {
+    "phaser": "3.80.1"
+  }
+}

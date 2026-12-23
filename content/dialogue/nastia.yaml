@@ -1,0 +1,111 @@
+# APPROVED by Netanel (2026-12-19): the playtest-1 rewrite of Anastasia's chapter (text in locales/en/dialogue/nastia.yaml). Final; keep script, line and flag names.
+# Anastasia's chapter (wave 2). Draft: docs/story/nastia-chapter.md. Lines are easy to change: only the locale file needs editing.
+# Cue lines are named in docs/story/nastia-chapter.md and agreed with Code (kg_see, kg_leave, ap_see, ap_pigeon_pass, ap_leave, n_pigeon_back, g_again, g_look).
+
+# ---- Near miss 1: Kiryat Gat square (she is buying bread)
+near_miss_1:
+  - narrator: kg_see
+  - nati: "[worried] kg_whisper"
+  - narrator: kg_hide
+  - anastasia: kg_hm
+  - narrator: kg_bush
+  - anastasia: kg_baker
+  - narrator: kg_leave
+  - set: near_miss_1
+
+# ---- Near miss 2: Ashdod pier (she is buying fish)
+near_miss_2:
+  - narrator: ap_see
+  - fx: linux hide
+  - narrator: ap_hide
+  - anastasia: ap_fish
+  - narrator: ap_pigeon_pass
+  - narrator: ap_leave
+  - set: near_miss_2
+
+fish_seller_talk:
+  - fish_seller: hello
+  - fish_seller: eyes
+
+# ---- Playable chapter: Hadera, evening
+nastia_open:
+  - title: nastia_title
+  - narrator: n_open
+  - narrator: n_pigeon_back
+  - if: e1_sofa
+    then: nastia_open_sofa
+  - if: e1_marathon
+    then: nastia_open_marathon
+  - if: e1_keys
+    then: nastia_open_keys
+  - anastasia: n_read_none
+  - goto: nastia_open_end
+nastia_open_sofa:
+  - anastasia: n_read
+  - goto: nastia_open_end
+nastia_open_marathon:
+  - anastasia: n_read
+  - goto: nastia_open_end
+nastia_open_keys:
+  - anastasia: n_read
+  - goto: nastia_open_end
+nastia_open_end:
+  - if: beat_water_bowl_fight
+    then: nastia_open_wet
+  - anastasia: n_look_around
+  - set: nastia_opened
+nastia_open_wet:
+  - anastasia: n_wet_floor
+  - anastasia: n_look_around
+  - set: nastia_opened
+
+nastia_window:
+  - anastasia: n_window_look
+  - anastasia: n_window_think
+  - set: nastia_clue_window
+nastia_feather:
+  - anastasia: n_feather_look
+  - anastasia: n_feather_think
+  - set: nastia_clue_feather
+nastia_hook:
+  - anastasia: n_hook_look
+  - anastasia: n_hook_think
+  - set: nastia_clue_hook
+
+nastia_gate:
+  - anastasia: gate_not_yet
+
+nastia_bowls:
+  - if: beat_water_bowl_fight
+    then: nastia_bowls_wet
+  - anastasia: n_bowls
+nastia_bowls_wet:
+  - anastasia: n_bowls
+nastia_mugs:
+  - anastasia: n_mugs
+nastia_pigeon:
+  - anastasia: n_pigeon
+
+nastia_conclusion:
+  - anastasia: n_c1
+  - anastasia: n_c2
+  - anastasia: "[happy] n_c3"
+  - anastasia: n_c_glass
+  - set: nastia_done
+
+# ---- The Crow King's shadow (Code flies the shadow, the feather and the caw first, then runs the script)
+crow_shadow_1:
+  - narrator: shadow
+  - nati: "[worried] nati"
+  - grace: grace
+crow_shadow_2:
+  - narrator: shadow
+  - linux: linux
+  - nati: nati
+crow_shadow_3:
+  - narrator: shadow
+  - nati: nati
+  - grace: grace
+crow_shadow_4:
+  - narrator: shadow
+  - nati: nati

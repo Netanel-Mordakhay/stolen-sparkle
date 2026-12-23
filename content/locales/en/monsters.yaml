@@ -1,0 +1,40 @@
+# Monster names and flavour text. Placeholder test monsters.
+
+puddle_beetle:
+  name: Puddle Beetle
+  flavour: Lives in puddles. Thinks puddles are oceans.
+grumpy_moth:
+  name: Grumpy Moth
+  flavour: Has stared at one lamp for three years. Will not explain why.
+
+# Story additions (Route 1). Numbers for these still to be added by Code in monsters.yaml.
+red_dot:
+  name: The Red Dot
+  flavour: A laser pointer's red dot. Not a real enemy. The cats made it up, and they care a lot. Nobody has ever caught one.
+crow_king:
+  name: The Crow King
+  flavour: Vain, dramatic, and a terrible poet. Collects shiny things and compliments about himself.
+
+# Foes v2 (their real story). Old foes above are retired and get deleted once Code removes them.
+night_siren:
+  name: Home Front Command Alert
+  flavour: A phone alert that goes off at any hour. The volume only goes up. Everybody has heard it too many times.
+manager_gastro:
+  name: Castro's Manager
+  flavour: Clipboard in one hand, folder in the other. Believes every minute can be accounted for, and that every folder needs tabs. Has never once said thank you.
+water_lady:
+  name: Ms. Ra Hell
+  flavour: Lives upstairs. Always watering something. Never the plants.
+volt_boys:
+  name: The Neo Rays
+  flavour: Three e-bikes, six aviators, one speaker. They are in a hurry and have no idea where to.
+freezing_sea_wind:
+  name: Freezing Sea Wind
+  flavour: Comes off the water and goes straight through armour. Has no opinion about it.
+exam_week:
+  name: Exam Week
+  flavour: A tower of papers with a pencil. Asks questions at the worst possible moment.
+
+water_bowl:
+  name: The Water Bowl
+  flavour: A plain cat bowl, full to the brim. Linux has opinions about it. The floor has more.

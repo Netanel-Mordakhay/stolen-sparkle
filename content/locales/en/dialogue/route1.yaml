@@ -1,0 +1,53 @@
+# English text for the streets of Hadera (map id meadow_road).
+
+route1_sign:
+  sign: "HADERA. Kiryat Gat: that way. The cottage: the other way. Cucumbers: please stay calm."
+
+pond_sign:
+  sign: "Pond. Not a bath. Please tell the cats."
+
+cucumber_patch:
+  look: "A neat patch of cucumbers, growing quietly in the sun."
+  nope: "Grace has seen a cucumber. Grace is now four feet in the air."
+  sniff: "Linux sniffs one. Eats a leaf. Regrets it."
+  leave: "Best to move along. Quietly."
+
+pond_fisher_talk:
+  hello: "Shh! You'll scare the fish. Oh, a knight. And two cats. Hello."
+  bird: "Sir, has a black bird with a tiny crown flown through here?"
+  saw: "Flew over this morning, cawing a poem. Terrible. Rhymed 'light' with 'delight'. He headed for Kiryat Gat."
+  types_hint: "A fisher's tip: fluffy beats splashy, splashy beats sharp, sharp beats fluffy. It also works on fish."
+
+fisher_again:
+  again: "Kiryat Gat is ahead, past the big fountain. Mind the e-bikes on the road."
+
+omer_talk:
+  hello: "Sir Nati! Nice armour. Is it a costume party? Nobody told me."
+  ask: "Omer! A crow stole my Shiny Thing. I'm on a quest."
+  tease: "A crow beat the great Sir Nati? In armour? I'm not saying it's funny. I'm saying I'm smiling."
+  snacks: "Here. Snacks. A knight can't chase a crow on an empty stomach. The cats get some too."
+  thanks: "Omer. You're the best."
+  cover: "Go on. And if Nastia asks, I haven't seen you. Or the cape. Forget I said that."
+
+omer_again:
+  again: "Go get your Shiny Thing back. And if there are snacks left, I never gave you any."
+
+volt_boys_spotted:
+  silent: "Three e-bikes glide up without a sound. Ding-ding!"
+  aviators: "All three riders wear aviator sunglasses. One adjusts his slowly, for no reason, and nods to the beat."
+  groan: "Goddamn... those kids again? Why are they everywhere?!"
+  linux_hides: "Linux dives behind Sir Nati's cape. Every hair on his body stands up."
+  challenge: "Yo, knight! We're the Neo Rays! This road is ours! Wanna race?"
+  step_up: "Easy, friends. My cat is shy. Let's keep it civil."
+
+volt_boys_after:
+  after: "Whoa. Okay. You win. Our batteries are dead anyway."
+  sorry: "We'll turn down the speaker. A little. Maybe."
+  peek: "Linux peeks out from behind the cape. Decides everything is fine. Eats a snack."
+
+volt_boys_swagger:
+  pose: "The riders strike a pose, hands raised high, sunglasses glinting."
+  brake: "Braking! Now! We're stopping for that red light."
+
+pizza_courier_talk:
+  hello: "Sir Knight! Which way is Be'er Sheva? I have a pizza for a customer who is not answering."

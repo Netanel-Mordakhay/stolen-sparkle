@@ -1,0 +1,78 @@
+{
+ "_note": "Area creatures batch 2 (same format as creatures.json). origin bottom-centre.",
+ "scarab": {
+  "use": "dunes. scuttle loops; tween it in short dashes across sand.",
+  "scuttle": {
+   "file": "crt-scarab-scuttle.png",
+   "frame_w": 20,
+   "frame_h": 23,
+   "frames": 7,
+   "fps": 12,
+   "loop": true,
+   "origin_px": [
+    10,
+    22
+   ]
+  }
+ },
+ "snake": {
+  "use": "dunes, by rocks. idle loops (head sway, tongue). Stays put.",
+  "idle": {
+   "file": "crt-snake-idle.png",
+   "frame_w": 16,
+   "frame_h": 27,
+   "frames": 9,
+   "fps": 8,
+   "loop": true,
+   "origin_px": [
+    8,
+    26
+   ]
+  }
+ },
+ "fennec": {
+  "use": "dunes/oasis edge. idle loops (ear twitch); could dart away with a quick tween when the player is close.",
+  "idle": {
+   "file": "crt-fennec-idle.png",
+   "frame_w": 26,
+   "frame_h": 25,
+   "frames": 9,
+   "fps": 8,
+   "loop": true,
+   "origin_px": [
+    13,
+    24
+   ]
+  }
+ },
+ "camel": {
+  "use": "pizza oasis. idle loops (slow chew). Blocks like a prop: footprint = bottom 14 px of the frame.",
+  "idle": {
+   "file": "crt-camel-idle.png",
+   "frame_w": 26,
+   "frame_h": 34,
+   "frames": 9,
+   "fps": 8,
+   "loop": true,
+   "origin_px": [
+    13,
+    33
+   ]
+  }
+ },
+ "pelican": {
+  "use": "harbour, on its own post (post included). idle loops (beak gulp + shake); play every few seconds, hold frame 0 between.",
+  "idle": {
+   "file": "crt-pelican-idle.png",
+   "frame_w": 21,
+   "frame_h": 34,
+   "frames": 9,
+   "fps": 8,
+   "loop": true,
+   "origin_px": [
+    10,
+    33
+   ]
+  }
+ }
+}

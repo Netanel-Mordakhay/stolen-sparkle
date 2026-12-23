@@ -1,0 +1,107 @@
+# Party battle text (round 2): Snack, Guard, weak-spot reveals and turn quips.
+# {name} = the acting fighter, {monster} / {target} = the foe, {type} = the type name (battle.types.*).
+# Where a group has a/b/c(/d) variants the game picks one at random.
+
+# --- Attack (the plain strike). {user} = the attacker, {target} = the foe. One is picked at random.
+attack:
+  nati:
+    a: "Sir Nati swings his sword at {target}!"
+    b: "Sir Nati charges {target}, cape flapping!"
+    c: "Sir Nati lands a very dignified blow on {target}!"
+    d: "Sir Nati strikes {target}, then checks if anyone saw."
+    e: "Sir Nati swings at {target}. The cape does most of the work."
+    f: "Sir Nati attacks {target} with great confidence and mixed accuracy."
+    g: "Sir Nati announces his attack. Then does it, at {target}."
+    h: "Sir Nati hits {target} and strikes a pose. In that order."
+  grace:
+    a: "Grace swats {target} with a calm paw!"
+    b: "Grace strikes {target}. Then licks her paw like nothing happened."
+    c: "Grace pounces on {target}, gracefully."
+    d: "Grace taps {target} once. Politely. Firmly."
+    e: "Grace looks at {target}, then swats it. Both were necessary."
+    f: "Grace strikes {target} and walks away before it lands."
+    g: "Grace attacks {target}. She was not even hurrying."
+    h: "Grace hits {target} with one claw. One was plenty."
+  linux:
+    a: "Linux pounces on {target}!"
+    b: "Linux crashes into {target} at full speed!"
+    c: "Linux bites {target}. It might be a snack."
+    d: "Linux launches himself at {target}. He has not decided why."
+    e: "Linux charges {target} and forgets what comes next. Then remembers."
+    f: "Linux tackles {target}, rolls over, and calls it a win."
+    g: "Linux attacks {target} with his whole body and half a plan."
+    h: "Linux boops {target} very hard."
+
+# --- Snack (heal). Shown when a fighter uses Snack; the game then shows "{name} feels refreshed!" (battle.healed).
+snack:
+  nati:
+    a: "Sir Nati pulls a cold slice of pizza from his satchel. Knight fuel."
+    b: "Sir Nati takes a quick swig from the canteen and a bite of trail bread."
+    c: "Sir Nati eats an apple. Heroically."
+  grace:
+    a: "Grace nibbles one kibble. Delicately. Pinky out."
+    b: "Grace accepts a snack, as is her due."
+    c: "Grace eats a treat, then pretends she didn't."
+  linux:
+    a: "Linux inhales a snack. It was gone before it landed."
+    b: "Linux eats. Linux has been eating this entire battle. Linux wants more."
+    c: "Linux finds a crumb in his fur and celebrates."
+# A snack nobody needs (full HP).
+snack_full:
+  nati: "Sir Nati is already in top shape. He eats anyway. Morale."
+  grace: "Grace is full of dignity, and also of snack. Nothing happens."
+  linux: "Linux is at full health and still wants a snack. Nothing happens. He eats it anyway."
+
+# --- Guard (brace for the next hit).
+guard:
+  nati:
+    a: "Sir Nati raises his shield. His cape does too, for style."
+    b: "Sir Nati plants his feet. 'Come at me.'"
+    c: "Sir Nati hides behind his own shield. Strategically."
+  grace:
+    a: "Grace stretches out long and flat. A very hard target."
+    b: "Grace tucks in her paws and goes loaf. Very hard to hit."
+    c: "Grace slow-blinks at the enemy. It feels oddly judged."
+  linux:
+    a: "Linux hides behind Sir Nati's cape."
+    b: "Linux freezes, wide-eyed. He is committed to the bit."
+    c: "Linux curls into a ball. A fast ball. It's still guarding."
+# Shown when a guarding fighter takes a hit.
+guard_hit:
+  nati: "Sir Nati's shield takes the hit. It rings like a bell."
+  grace: "The hit slides right off Grace. Fluffy has its uses."
+  linux: "The hit lands on the cape. Linux is fine. Linux peeks out."
+
+# --- Weak spots (shown after a hit reveals a "?"). {monster} is the foe's name.
+weak:
+  found: "Weak spot found: {type}!"
+  resist: "{monster} shrugs off {type}."
+  shout:
+    sharp: "Sharp hits hard!"
+    fluffy: "Fluffy finds the soft spot!"
+    splashy: "Splashy soaks right through!"
+    silly: "Silly works on everybody!"
+  resist_shout:
+    sharp: "Sharp bounces right off."
+    fluffy: "Fluffy just gets stuck."
+    splashy: "Splashy beads up and rolls away."
+    silly: "Silly does nothing. Very serious foe."
+  # Optional: what the party says when a weak spot is found.
+  react:
+    nati: "'Aha!' says Sir Nati. 'Its weakness!'"
+    grace: "Grace makes a small, smug noise."
+    linux: "Linux meows. It means 'I knew that'."
+
+# --- Turn quips (rare, shown at the start of a fighter's turn).
+# A small gag between turns.
+party_bonk: "Grace bonks Linux on the head and walks away. No reason given."
+party_bonk_linux: "Linux doesn't mind. Linux has already forgotten."
+
+# --- The Red Dot: when a cat goes for it. {user} = the cat, {target} = the foe. Picked at random.
+distracted:
+  grace:
+    a: "Grace lunges for {target}. Her pupils are enormous. It's gone. She is deeply embarrassed."
+    b: "Grace stalks {target} with great dignity. Then she pounces like a kitten. Missed!"
+  linux:
+    a: "Linux chases {target} in circles. He has forgotten there is a battle."
+    b: "Linux pounces on {target}. It's not there. It was never there. Linux is thrilled anyway."

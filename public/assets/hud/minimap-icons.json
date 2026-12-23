@@ -1,0 +1,154 @@
+{
+ "frames": {
+  "player": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 7,
+    "h": 6
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 7,
+    "h": 6
+   },
+   "sourceSize": {
+    "w": 7,
+    "h": 6
+   }
+  },
+  "objective": {
+   "frame": {
+    "x": 8,
+    "y": 0,
+    "w": 4,
+    "h": 9
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 4,
+    "h": 9
+   },
+   "sourceSize": {
+    "w": 4,
+    "h": 9
+   }
+  },
+  "npc": {
+   "frame": {
+    "x": 13,
+    "y": 0,
+    "w": 7,
+    "h": 9
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 7,
+    "h": 9
+   },
+   "sourceSize": {
+    "w": 7,
+    "h": 9
+   }
+  },
+  "npc-trainer": {
+   "frame": {
+    "x": 21,
+    "y": 0,
+    "w": 7,
+    "h": 9
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 7,
+    "h": 9
+   },
+   "sourceSize": {
+    "w": 7,
+    "h": 9
+   }
+  },
+  "exit": {
+   "frame": {
+    "x": 29,
+    "y": 0,
+    "w": 7,
+    "h": 5
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 7,
+    "h": 5
+   },
+   "sourceSize": {
+    "w": 7,
+    "h": 5
+   }
+  },
+  "frame": {
+   "frame": {
+    "x": 37,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 18,
+    "h": 18
+   }
+  },
+  "memory": {
+   "frame": {
+    "x": 57,
+    "y": 0,
+    "w": 8,
+    "h": 7
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 8,
+    "h": 7
+   },
+   "sourceSize": {
+    "w": 8,
+    "h": 7
+   }
+  }
+ },
+ "meta": {
+  "image": "minimap-icons.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 66,
+   "h": 18
+  },
+  "scale": "1",
+  "note": "Minimap icons v3 (painted-map restyle), 1x, draw at 3x nearest. player: red triangle pointing up (rotate). objective: yellow \"!\". npc: yellow \"?\", npc-trainer: orange \"?\". exit: cream chevron pointing up. frame: square 9-slice, 6 px border, warm-red bevelled band, corners cut by one pixel, dark backing #1c2620. Outline #1a1210."
+ }
+}

@@ -1,0 +1,94 @@
+# Battle messages. {placeholders} are filled in by the game.
+
+trainer_wants: "{trainer} blocks the way!"
+sends_out: "{trainer} makes way for {monster}!"
+wild_appears: "Trouble ahead: {monster}!"
+go: "{fighter} steps up!"
+what_will: "{fighter} is thinking…"
+used: "{user} used {move}!"
+super_effective: That one really landed!
+not_very_effective: That barely tickled.
+missed: Missed!
+scared: "{name} is too scared to move!"
+scare_worked: "{name} looks nervous…"
+healed: "{name} feels refreshed!"
+buffed: "{name} feels mighty!"
+debuffed: "{name} feels less confident."
+nothing_happened: "The moment passes. It was a nice moment." # a heal nobody needed
+scare_failed: "{name} is not impressed. At all."
+fainted: "{name} can't fight anymore!"
+enemy_fainted: "{name} has had enough."
+choose_next: Who goes next?
+come_back: "{name}, come back!"
+all_down: Everyone is down…
+revive: "…but Linux refuses to accept defeat! The whole party gets back up!"
+won: You won!
+run_joke: Linux refuses to leave a fight.
+bag_empty: The bag is empty. Grace ate the snacks.
+already_out: "{name} is already out there!"
+cant_fight: "{name} needs a rest."
+
+menu:
+  fight: Fight
+  swap: Swap
+  bag: Bag
+  run: Run
+  back: Back
+  # Party battle (round 2)
+  attack: Attack
+  skills: Skills
+  snack: Snack
+  guard: Guard
+  auto: Auto
+
+# Party battle (round 2): the acting fighter's prompt, the snack bag, picking a target.
+party:
+  your_turn: "{fighter}'s turn"
+  snacks_left: "Snack ({count} left)"
+  bag_empty: The snack bag is empty. Someone ate them all.
+  pick_target: Which one?
+  attack_info: "{type}: a plain, honest hit."
+  skill_info: "{type}: {desc}"
+  snack_info: "Eat something. Heals half of {name}'s HP."
+  guard_info: "Brace. Takes half damage until {name}'s next turn."
+  down: "{name} is down!"
+  next: Next
+  first_strike: You strike first!
+  ambushed: They strike first!
+  now: NOW
+  # Auto battle: the menu hint, and the tag shown while it is on.
+  auto_info: "The party fights by itself. Press anything to take over again."
+  auto_tag: "AUTO · press any button to take over"
+  auto_tag_touch: "AUTO · tap to take over"
+  # The plain lines under the move plate (Story's per-fighter party_battle.attack.<id>.a-c win when there).
+  attack_line: "{user} goes for {target}!"
+  foe_line: "{user} comes at {target}!"
+  self_line: "{user} gets ready…"
+  distracted: "{user} chases {target} instead. It's gone. Missed!"
+
+hp: HP
+hp_numbers: "{hp}/{max}"
+damage_number: "-{damage}"
+move_info: "Type: {type}\n{desc}"
+party_row: "{name}   HP {hp}/{max}"
+
+types:
+  sharp: Sharp
+  fluffy: Fluffy
+  splashy: Splashy
+  silly: Silly
+# A character speaking in battle (Story's scripted lines).
+speech: "{name}: {text}"
+
+# Storybook battle style (draft b): the sound word on a hit, by move type, and the knock-out stamp.
+sound_words:
+  sharp: SHNK!
+  fluffy: FWUMP!
+  splashy: SPLOSH!
+  silly: BONK!
+ko_stamp: K.O.!
+# Foes that are more than one, and the verbs that change after their name ("The Neo Rays shrug", "The Neo Rays almost run").
+plural:
+  foes:
+    volt_boys: The Neo Rays
+  verbs: { is: are, has: have, goes: go, comes: come, gets: get, looks: look, feels: feel, shrugs: shrug, pops: pop, drops: drop, swipes: swipe, steps: step, runs: run, brakes: brake, squeezes: squeeze }

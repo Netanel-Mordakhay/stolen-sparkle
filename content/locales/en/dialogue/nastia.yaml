@@ -1,0 +1,85 @@
+# APPROVED by Netanel (2026-12-19): the playtest-1 rewrite of Anastasia's chapter (opening, clues, conclusion, Be'er Sheva glass lines). Final: change only if he asks.
+# English text for Anastasia's chapter. Draft: docs/story/nastia-chapter.md.
+# Netanel has approved only three lines so far (n_c3 here, g_close1 and g_prompt in pizza_oasis.yaml); the rest is easy to change.
+
+near_miss_1:
+  kg_see: "Anastasia walks into the square with a bag of bread. Straight toward the party."
+  kg_whisper: "Hide! Everybody hide! Behind anything!"
+  kg_hide: "Sir Nati hides behind a market sign. The sign is thinner than Sir Nati."
+  kg_hm: "Hm. That's a very tall sign."
+  kg_bush: "The sign holds its breath. The flowerpot has a tail."
+  kg_baker: "Funny. I could swear I heard armour."
+  kg_leave: "She shrugs, tears off a piece of bread, and walks on. Behind the sign, a knight remembers how to breathe."
+
+near_miss_2:
+  ap_see: "Ashdod Port. At the end of the pier, a woman with a very familiar walk is arguing with a fish seller."
+  ap_hide: "The party drops behind a stack of crates. Sir Nati's head sticks up over the top. Grace pulls him down by the cape."
+  ap_fish: "No, the other one. With the eyes. It looked at me."
+  ap_pigeon_pass: "A plump grey pigeon lands on her shoulder. She gives it a crumb and sends it off with a flick of her hand."
+  ap_leave: "She leaves along the pier, fish in one hand, hair blowing. Nobody behind the crates moves for a long minute."
+
+fish_seller_talk:
+  hello: "Fresh fish! Fresher than the wind. Almost."
+  eyes: "A lady just told me a fish looked at her. They all look at you. That's how you know they're fresh."
+
+nastia_open:
+  nastia_title: "Meanwhile, in Hadera..."
+  n_open: "Hadera, evening. The window is still broken. There's still glass all over the floor."
+  n_pigeon_back: "The pigeon lands on the garden sign with the reply in its beak. It looks exhausted."
+  n_read_none: "A note with no answer in it. Okay. Something's going on."
+nastia_open_sofa:
+  n_read: "'A friend, moving a sofa.' A sofa so heavy it takes three days, a cape and two cats? I'd like to meet this sofa."
+nastia_open_marathon:
+  n_read: "'Training for a marathon.' In armour. I've seen his shoes. They're not running shoes."
+nastia_open_keys:
+  n_read: "'Lost his keys, retracing his steps.' That's a lot of steps for one set of keys."
+nastia_open_end:
+  n_look_around: "He said 'a bird', took the cats and ran off in a cape. And he's still not home. Let's look around."
+nastia_open_wet:
+  n_wet_floor: "Water all over the floor by his bowl. Linux was here."
+  n_look_around: "He said 'a bird', took the cats and ran off in a cape. And he's still not home. Let's look around."
+
+nastia_window:
+  n_window_look: "The window. Still a bird-shaped hole. Still glass on the floor."
+  n_window_think: "Nobody gets a hole that bird-shaped by accident. And somebody has to fix it. Guess who."
+nastia_feather:
+  n_feather_look: "A black feather, lying very neatly by the glass."
+  n_feather_think: "Placed, not dropped. Somebody is up to something."
+nastia_hook:
+  n_hook_look: "The cape hook is empty. His keys are still on the next one."
+  n_hook_think: "He took the cape and left the keys. That's not popping out. That's a plan."
+
+nastia_gate:
+  gate_not_yet: "Not yet. I want to understand what happened here first."
+
+nastia_bowls_wet:
+  n_bowls: "A wet floor by the bowl. Linux, obviously. And not one cat in sight now. Even they went on this trip."
+
+nastia_bowls:
+  n_bowls: "Two empty bowls. Not one cat in sight. Even they went on this trip."
+nastia_mugs:
+  n_mugs: "Two mugs. One's mine. The other one's gone stale, which is rude."
+nastia_pigeon:
+  n_pigeon: "Don't look at me like that. You carry the notes. I carry the bread."
+
+nastia_conclusion:
+  n_c1: "A bird-shaped hole, a feather laid out like a clue, and a cape gone from its hook."
+  n_c2: "I don't know what he's up to. But he is definitely up to something."
+  n_c3: "That is the most Nati thing that has ever happened. I love him. He is a disaster."
+  n_c_glass: "Fine. The window won't fix itself. I'm going to Be'er Sheva to buy the glass. He can explain at home."
+
+crow_shadow_1:
+  shadow: "A shadow crosses the road, fast and crowned. A single black feather floats down."
+  nati: "Was that... a tiny crown?"
+  grace: "He is showing off."
+crow_shadow_2:
+  shadow: "Overhead: Caw! A crowned shadow dips over the cranes and is gone."
+  linux: "He is getting closer."
+  nati: "No. He is getting bored."
+crow_shadow_3:
+  shadow: "On the ridge, a small black bird in a big gold crown watches them, bows, and flaps off."
+  nati: "He bowed?!"
+  grace: "He bowed."
+crow_shadow_4:
+  shadow: "A last caw from the rooftops. The Crow King tips his crown, in a way that is somehow rude."
+  nati: "That way. Northeast. The tower."

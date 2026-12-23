@@ -1,0 +1,618 @@
+{
+ "_notes": {
+  "what": "Map props for every remaining legend symbol (2026-12-18). Same fields as objects.json: canvas, footprint [x0,y0,x1,y1] in canvas px (the blocking box), origin_px / origin (feet point for y-sorting), cast (shadow kind). split_row only on the tall ones: draw <name>-above over the player and <name>-base y-sorted.",
+  "symbols": {
+   "fruit-tree": "Y",
+   "palm": "P",
+   "cactus": "y",
+   "rock": "o",
+   "rock-sand": "o (desert maps)",
+   "fountain": "O",
+   "bench": "b",
+   "crate": "x",
+   "container": "C",
+   "crane": "K",
+   "garden-gate": "G",
+   "hoard-pile": "h",
+   "lantern": "l",
+   "broken-window": "X (on a wall)",
+   "cat-tree": "A",
+   "laundry-line": "L",
+   "cucumbers": "u",
+   "lighthouse": "I",
+   "throne": "Q",
+   "canopy": "n",
+   "jukebox": "j",
+   "tv": "v",
+   "mirror": "M",
+   "bed": "B",
+   "table": "t",
+   "counter": "c"
+  },
+  "no-footprint": "broken-window (decal over a wall tile) and cucumbers (walk-through garden patch) do not block."
+ },
+ "fruit-tree": {
+  "canvas": [
+   34,
+   39
+  ],
+  "origin_px": [
+   17,
+   38
+  ],
+  "origin": [
+   0.5,
+   0.9744
+  ],
+  "cast": "tree",
+  "symbol": "Y",
+  "footprint": [
+   9,
+   30,
+   24,
+   38
+  ],
+  "split_row": 20
+ },
+ "palm": {
+  "canvas": [
+   34,
+   53
+  ],
+  "origin_px": [
+   17,
+   52
+  ],
+  "origin": [
+   0.5,
+   0.9811
+  ],
+  "cast": "tree",
+  "symbol": "P",
+  "footprint": [
+   9,
+   46,
+   20,
+   52
+  ],
+  "split_row": 38
+ },
+ "cactus": {
+  "canvas": [
+   18,
+   20
+  ],
+  "origin_px": [
+   9,
+   19
+  ],
+  "origin": [
+   0.5,
+   0.95
+  ],
+  "cast": "prop",
+  "symbol": "y",
+  "footprint": [
+   3,
+   11,
+   14,
+   19
+  ]
+ },
+ "rock": {
+  "canvas": [
+   16,
+   14
+  ],
+  "origin_px": [
+   8,
+   13
+  ],
+  "origin": [
+   0.5,
+   0.9286
+  ],
+  "cast": "prop",
+  "symbol": "o",
+  "footprint": [
+   1,
+   3,
+   14,
+   13
+  ]
+ },
+ "rock-sand": {
+  "canvas": [
+   23,
+   25
+  ],
+  "origin_px": [
+   11,
+   24
+  ],
+  "origin": [
+   0.5,
+   0.96
+  ],
+  "cast": "prop",
+  "symbol": "o (desert maps)",
+  "footprint": [
+   1,
+   14,
+   21,
+   24
+  ]
+ },
+ "fountain": {
+  "canvas": [
+   34,
+   38
+  ],
+  "origin_px": [
+   17,
+   37
+  ],
+  "origin": [
+   0.5,
+   0.9737
+  ],
+  "cast": "prop",
+  "symbol": "O",
+  "footprint": [
+   1,
+   11,
+   32,
+   37
+  ]
+ },
+ "bench": {
+  "canvas": [
+   36,
+   27
+  ],
+  "origin_px": [
+   18,
+   26
+  ],
+  "origin": [
+   0.5,
+   0.963
+  ],
+  "cast": "prop",
+  "symbol": "b",
+  "footprint": [
+   1,
+   16,
+   34,
+   26
+  ]
+ },
+ "crate": {
+  "canvas": [
+   18,
+   24
+  ],
+  "origin_px": [
+   9,
+   23
+  ],
+  "origin": [
+   0.5,
+   0.9583
+  ],
+  "cast": "prop",
+  "symbol": "x",
+  "footprint": [
+   1,
+   9,
+   16,
+   23
+  ]
+ },
+ "container": {
+  "canvas": [
+   45,
+   58
+  ],
+  "origin_px": [
+   22,
+   57
+  ],
+  "origin": [
+   0.5,
+   0.9828
+  ],
+  "cast": "wall",
+  "symbol": "C",
+  "footprint": [
+   1,
+   27,
+   43,
+   57
+  ]
+ },
+ "crane": {
+  "canvas": [
+   37,
+   62
+  ],
+  "origin_px": [
+   18,
+   61
+  ],
+  "origin": [
+   0.5,
+   0.9839
+  ],
+  "cast": "wall",
+  "symbol": "K",
+  "footprint": [
+   1,
+   51,
+   16,
+   61
+  ],
+  "split_row": 43
+ },
+ "garden-gate": {
+  "canvas": [
+   30,
+   21
+  ],
+  "origin_px": [
+   15,
+   20
+  ],
+  "origin": [
+   0.5,
+   0.9524
+  ],
+  "cast": "prop",
+  "symbol": "G",
+  "footprint": [
+   1,
+   12,
+   28,
+   20
+  ]
+ },
+ "hoard-pile": {
+  "canvas": [
+   32,
+   29
+  ],
+  "origin_px": [
+   16,
+   28
+  ],
+  "origin": [
+   0.5,
+   0.9655
+  ],
+  "cast": "prop",
+  "symbol": "h",
+  "footprint": [
+   1,
+   12,
+   30,
+   28
+  ]
+ },
+ "lantern": {
+  "canvas": [
+   12,
+   49
+  ],
+  "origin_px": [
+   6,
+   48
+  ],
+  "origin": [
+   0.5,
+   0.9796
+  ],
+  "cast": "prop",
+  "symbol": "l",
+  "footprint": [
+   2,
+   42,
+   9,
+   48
+  ]
+ },
+ "broken-window": {
+  "canvas": [
+   20,
+   30
+  ],
+  "origin_px": [
+   10,
+   29
+  ],
+  "origin": [
+   0.5,
+   0.9667
+  ],
+  "cast": "none",
+  "symbol": "X (on a wall)",
+  "blocks": false
+ },
+ "cat-tree": {
+  "canvas": [
+   32,
+   67
+  ],
+  "origin_px": [
+   16,
+   66
+  ],
+  "origin": [
+   0.5,
+   0.9851
+  ],
+  "cast": "prop",
+  "symbol": "A",
+  "footprint": [
+   3,
+   54,
+   24,
+   66
+  ]
+ },
+ "laundry-line": {
+  "canvas": [
+   90,
+   48
+  ],
+  "origin_px": [
+   45,
+   47
+  ],
+  "origin": [
+   0.5,
+   0.9792
+  ],
+  "cast": "prop",
+  "symbol": "L",
+  "footprint": [
+   1,
+   41,
+   88,
+   47
+  ]
+ },
+ "cucumbers": {
+  "canvas": [
+   25,
+   27
+  ],
+  "origin_px": [
+   12,
+   26
+  ],
+  "origin": [
+   0.5,
+   0.963
+  ],
+  "cast": "none",
+  "symbol": "u",
+  "blocks": false
+ },
+ "lighthouse": {
+  "canvas": [
+   30,
+   75
+  ],
+  "origin_px": [
+   15,
+   74
+  ],
+  "origin": [
+   0.5,
+   0.9867
+  ],
+  "cast": "wall",
+  "symbol": "I",
+  "footprint": [
+   1,
+   54,
+   28,
+   74
+  ],
+  "split_row": 44
+ },
+ "throne": {
+  "canvas": [
+   41,
+   67
+  ],
+  "origin_px": [
+   20,
+   66
+  ],
+  "origin": [
+   0.5,
+   0.9851
+  ],
+  "cast": "prop",
+  "symbol": "Q",
+  "footprint": [
+   1,
+   46,
+   39,
+   66
+  ]
+ },
+ "canopy": {
+  "canvas": [
+   40,
+   43
+  ],
+  "origin_px": [
+   20,
+   42
+  ],
+  "origin": [
+   0.5,
+   0.9767
+  ],
+  "cast": "prop",
+  "symbol": "n",
+  "footprint": [
+   1,
+   34,
+   38,
+   42
+  ],
+  "split_row": 24
+ },
+ "jukebox": {
+  "canvas": [
+   30,
+   41
+  ],
+  "origin_px": [
+   15,
+   40
+  ],
+  "origin": [
+   0.5,
+   0.9756
+  ],
+  "cast": "prop",
+  "symbol": "j",
+  "footprint": [
+   1,
+   26,
+   28,
+   40
+  ]
+ },
+ "tv": {
+  "canvas": [
+   18,
+   26
+  ],
+  "origin_px": [
+   9,
+   25
+  ],
+  "origin": [
+   0.5,
+   0.9615
+  ],
+  "cast": "prop",
+  "symbol": "v",
+  "footprint": [
+   1,
+   13,
+   16,
+   25
+  ]
+ },
+ "mirror": {
+  "canvas": [
+   22,
+   44
+  ],
+  "origin_px": [
+   11,
+   43
+  ],
+  "origin": [
+   0.5,
+   0.9773
+  ],
+  "cast": "prop",
+  "symbol": "M",
+  "footprint": [
+   1,
+   35,
+   20,
+   43
+  ]
+ },
+ "bed": {
+  "canvas": [
+   28,
+   45
+  ],
+  "origin_px": [
+   14,
+   44
+  ],
+  "origin": [
+   0.5,
+   0.9778
+  ],
+  "cast": "prop",
+  "symbol": "B",
+  "footprint": [
+   1,
+   4,
+   26,
+   44
+  ]
+ },
+ "table": {
+  "canvas": [
+   61,
+   43
+  ],
+  "origin_px": [
+   30,
+   42
+  ],
+  "origin": [
+   0.5,
+   0.9767
+  ],
+  "cast": "prop",
+  "symbol": "t",
+  "footprint": [
+   1,
+   22,
+   59,
+   42
+  ]
+ },
+ "counter": {
+  "canvas": [
+   28,
+   24
+  ],
+  "origin_px": [
+   14,
+   23
+  ],
+  "origin": [
+   0.5,
+   0.9583
+  ],
+  "cast": "prop",
+  "symbol": "c",
+  "footprint": [
+   1,
+   7,
+   26,
+   23
+  ]
+ },
+ "window-bird": {
+  "canvas": [
+   46,
+   26
+  ],
+  "origin_px": [
+   23,
+   25
+  ],
+  "origin": [
+   0.5,
+   0.9615
+  ],
+  "cast": "none",
+  "symbol": "X (on a wall)",
+  "blocks": false
+ }
+}

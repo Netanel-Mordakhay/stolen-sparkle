@@ -1,0 +1,79 @@
+{
+ "_note": "Low sun at the left, half behind the trees; light rakes to the right. Fighters go after tree-right and before glow.",
+ "canvas": [
+  384,
+  192
+ ],
+ "view_offset": [
+  32,
+  6
+ ],
+ "horizon": 102,
+ "light": {
+  "x": 73,
+  "y": 52,
+  "tint": "#ffd890",
+  "shadow_dir": [
+   1,
+   0.45
+  ]
+ },
+ "layers": [
+  {
+   "key": "meadow6-sky",
+   "x": 0,
+   "y": 0,
+   "parallax": 0.1
+  },
+  {
+   "key": "meadow6-hills",
+   "x": 0,
+   "y": 51,
+   "parallax": 0.25
+  },
+  {
+   "key": "meadow6-floor",
+   "x": 0,
+   "y": 102,
+   "parallax": 0.6
+  },
+  {
+   "key": "meadow6-fence",
+   "x": 88,
+   "y": 102,
+   "parallax": 0.45
+  },
+  {
+   "key": "meadow6-tree-left",
+   "x": 8,
+   "y": 39,
+   "parallax": 0.5
+  },
+  {
+   "key": "meadow6-tree-right",
+   "x": 300,
+   "y": 9,
+   "parallax": 0.5
+  },
+  {
+   "key": "meadow6-glow",
+   "x": 0,
+   "y": 0,
+   "parallax": 0.3,
+   "blend": "ADD",
+   "over": 1
+  },
+  {
+   "key": "meadow6-front-left",
+   "x": 0,
+   "y": 160,
+   "parallax": 1.15
+  },
+  {
+   "key": "meadow6-front-right",
+   "x": 295,
+   "y": 161,
+   "parallax": 1.15
+  }
+ ]
+}

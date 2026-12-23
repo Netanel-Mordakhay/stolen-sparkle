@@ -1,0 +1,25 @@
+{
+ "_note": "Turn-order bar heads: 26x26 frames (24x24 face on a plate; gold border = party, red = foe). Draw at 2x nearest.",
+ "frame_w": 26,
+ "frame_h": 26,
+ "frames": {
+  "nati": 0,
+  "grace": 1,
+  "linux": 2,
+  "loud_voice": 3,
+  "cucumber_phantom": 4,
+  "seagull_thief": 5,
+  "bath_slime": 6,
+  "puddle_beetle": 7,
+  "grumpy_moth": 8,
+  "crow_king": 9,
+  "night_siren": 10,
+  "manager_gastro": 11,
+  "water_lady": 12,
+  "volt_boys": 13,
+  "freezing_sea_wind": 14,
+  "exam_week": 15,
+  "red_dot": 16,
+  "crow_king_2": 17
+ }
+}

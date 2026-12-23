@@ -1,0 +1,7 @@
+# The simple type chart. A move of type X does ×2 to types in `strong`, ×½ to types in `weak`, ×1 otherwise.
+# Placeholder types for the test slice; Story and Netanel pick the real ones. Names: locales battle.yaml → types.
+
+sharp:   { strong: [fluffy],  weak: [splashy] }
+fluffy:  { strong: [splashy], weak: [sharp] }
+splashy: { strong: [sharp],   weak: [fluffy] }
+silly:   { strong: [],        weak: [] }

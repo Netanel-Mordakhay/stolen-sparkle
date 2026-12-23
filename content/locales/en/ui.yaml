@@ -1,0 +1,17 @@
+# Prompts and system text. Keys: ui.<name>.
+
+press_start: Press any key
+tap_start: Tap to start
+loading: Loading…
+loading_percent: "{percent}%"
+skip: "Skip ▸▸"
+try_again: "That didn't load.\nPress any button to try again."
+version: "v{version}"
+button_a: A
+button_b: B
+button_y: Y
+key_snack: F
+# The title over a memory picture.
+memory_title: "Memory"
+
+feed_hint: "{button}: give the cats a snack"

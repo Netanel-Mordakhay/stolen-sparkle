@@ -1,0 +1,119 @@
+{
+ "_note": "Area life batch 2. Statics + looping animations. origin_px = feet point inside the anim frame (matches the static).",
+ "rowboat": {
+  "file": "rowboat.png",
+  "canvas": [
+   20,
+   31
+  ],
+  "origin_px": [
+   10,
+   30
+  ],
+  "origin": [
+   0.5,
+   0.9677
+  ],
+  "cast": "prop",
+  "note": "harbour water, moored by the boardwalk; does not block (it is on water)."
+ },
+ "rowboat-anim": {
+  "file": "rowboat-anim.png",
+  "frame_w": 42,
+  "frame_h": 31,
+  "frames": 9,
+  "fps": 8,
+  "loop": true,
+  "origin_px": [
+   21,
+   30
+  ],
+  "replaces": "rowboat.png"
+ },
+ "pennant": {
+  "file": "pennant.png",
+  "canvas": [
+   21,
+   47
+  ],
+  "origin_px": [
+   10,
+   46
+  ],
+  "origin": [
+   0.5,
+   0.9787
+  ],
+  "cast": "prop",
+  "note": "harbour/gate flagpole; footprint is just the pole base (4 px)."
+ },
+ "pennant-anim": {
+  "file": "pennant-anim.png",
+  "frame_w": 21,
+  "frame_h": 47,
+  "frames": 9,
+  "fps": 8,
+  "loop": true,
+  "origin_px": [
+   10,
+   46
+  ],
+  "replaces": "pennant.png"
+ },
+ "market-stall": {
+  "file": "market-stall.png",
+  "canvas": [
+   34,
+   38
+  ],
+  "origin_px": [
+   17,
+   37
+  ],
+  "origin": [
+   0.5,
+   0.9737
+  ],
+  "cast": "prop",
+  "note": "harbour market; blocks its bottom 16 px. The awning flaps in the anim."
+ },
+ "market-stall-anim": {
+  "file": "market-stall-anim.png",
+  "frame_w": 38,
+  "frame_h": 38,
+  "frames": 8,
+  "fps": 8,
+  "loop": true,
+  "origin_px": [
+   19,
+   37
+  ],
+  "replaces": "market-stall.png"
+ },
+ "pigeon-anim": {
+  "file": "pigeon-anim.png",
+  "frame_w": 16,
+  "frame_h": 20,
+  "frames": 9,
+  "fps": 8,
+  "loop": true,
+  "origin_px": [
+   8,
+   19
+  ],
+  "replaces": "pigeon.png"
+ },
+ "scarecrow-anim": {
+  "file": "scarecrow-anim.png",
+  "frame_w": 30,
+  "frame_h": 48,
+  "frames": 9,
+  "fps": 8,
+  "loop": true,
+  "origin_px": [
+   15,
+   47
+  ],
+  "replaces": "scarecrow.png"
+ }
+}

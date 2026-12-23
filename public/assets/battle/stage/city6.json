@@ -1,0 +1,73 @@
+{
+ "_note": "Be'er Sheva. Warm low light from the left; no sun in the picture. Fighters go after street-things and before glow.",
+ "canvas": [
+  384,
+  192
+ ],
+ "view_offset": [
+  32,
+  6
+ ],
+ "horizon": 104,
+ "light": {
+  "x": -150,
+  "y": 40,
+  "tint": "#ffd08c",
+  "shadow_dir": [
+   1,
+   0.4
+  ]
+ },
+ "layers": [
+  {
+   "key": "city6-sky",
+   "x": 0,
+   "y": 0,
+   "parallax": 0.1
+  },
+  {
+   "key": "city6-skyline",
+   "x": 0,
+   "y": 70,
+   "parallax": 0.22
+  },
+  {
+   "key": "city6-floor",
+   "x": 0,
+   "y": 104,
+   "parallax": 0.6
+  },
+  {
+   "key": "city6-campus",
+   "x": 36,
+   "y": 0,
+   "parallax": 0.4
+  },
+  {
+   "key": "city6-flats",
+   "x": 10,
+   "y": 0,
+   "parallax": 0.45
+  },
+  {
+   "key": "city6-mall",
+   "x": 239,
+   "y": 23,
+   "parallax": 0.45
+  },
+  {
+   "key": "city6-street-things",
+   "x": 92,
+   "y": 64,
+   "parallax": 0.52
+  },
+  {
+   "key": "city6-glow",
+   "x": 0,
+   "y": 0,
+   "parallax": 0.3,
+   "blend": "ADD",
+   "over": 1
+  }
+ ]
+}

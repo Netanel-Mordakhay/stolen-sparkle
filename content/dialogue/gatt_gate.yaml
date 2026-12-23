@@ -1,0 +1,67 @@
+# Town 1: Gatt Gate (Kiryat Gat, where they first met). Story-owned. Round 3: no gate guard; the bench memory is the heart of this stop.
+# Text: locales/<lang>/dialogue/gatt_gate.yaml
+
+gate_sign:
+  - narrator: sign
+
+fountain:
+  - narrator: look
+  - fx: linux question
+  - narrator: water
+  - fx: grace sigh
+  - narrator: no
+
+# Kiryat Gat in general, where it all started (no bench). First visit gives memory photo 1. Comes up by itself in the square.
+meeting_bench:
+  - if: photo_how_we_met
+    then: meeting_bench_again
+  - narrator: look
+  - narrator: smile
+  - fx: grace heart
+  - narrator: knowing
+  - photo: how_we_met
+
+meeting_bench_again:
+  - narrator: again
+  - photo: how_we_met
+
+# Her mum: feeds the party.
+lena_talk:
+  - if: lena_met
+    then: lena_again
+  - lena: hello
+  - lena: too_thin
+  - nati: no_time
+  - lena: eat
+  - heal: party
+  - fx: linux crumbs
+  - cutin: linux_eat
+  - narrator: fed
+  - lena: cats
+  - set: lena_met
+
+lena_again:
+  - lena: again
+  - heal: party
+
+# Her dad: first clue, the name gag.
+anatoli_talk:
+  - if: clue_gatt
+    then: anatoli_again
+  - anatoli: hello
+  - nati: name
+  - nati: bird
+  - anatoli: saw
+  - anatoli: harbor
+  - set: clue_gatt
+
+anatoli_again:
+  - anatoli: again
+
+backgammon_a_talk:
+  - backgammon_a: hello
+  - narrator: board
+
+backgammon_b_talk:
+  - backgammon_b: hello
+  - narrator: board

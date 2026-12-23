@@ -1,0 +1,61 @@
+trail_sign:
+  sign: "CROW TOWER: 1 km. Please keep cats on a leash. Please do not look at the red thing."
+
+red_dot_encounter:
+  appear: "A bright red dot skitters across the dirt, trailing a thin red beam from somewhere off to the side. It wiggles."
+  gasp: "Pupils: enormous. Tail: puffed. Every muscle: ready."
+  dot: "Cats. There's no enemy here. It's a laser pointer!"
+  tell_cats: "TELL THAT TO THE CATS."
+  frenzy: "Grace and Linux are no longer listening to anyone. They are staring at a dot."
+  stern: "Nobody has ever caught a dot. Come on, let's switch it off."
+
+red_dot_defeat:
+  fades: "Somewhere, a laser pointer clicks off. The dot is gone. Nobody caught it. Nobody could."
+  aftermath: "The cats declare victory anyway. Grace grooms, very smug. Linux has no idea what he won."
+  onward: "Onward. The tower is close."
+
+red_dot_taunt_1:
+  wiggle_left: "The dot wiggles left. Both cats pounce. Nothing there."
+red_dot_taunt_2:
+  zip_right: "The dot zips right. Linux crashes into Grace. Nobody is surprised."
+red_dot_taunt_3:
+  stops: "The dot stops dead. The cats pounce on empty ground. Again."
+
+anastasia_note_3:
+  pigeon: "The plump pigeon again. It looks tired. It has flown a very long way for three notes."
+  note_card: "Please be careful. Whatever you're doing. And come home soon. I've been counting the days and I'm out of fingers. —N"
+
+note3_soy:
+  ps: "P.S. Soy milk: bought it myself."
+note3_camel:
+  ps: "P.S. Tell the camel to move."
+note3_world:
+  ps: "P.S. Save the world. Then come home."
+note3_glass:
+  ps: "P.S. Glass is in. You hold the ladder."
+note3_crow:
+  ps: "P.S. A crow, huh. I want drawings."
+note3_area:
+  ps: "P.S. 'In the area.' Sure."
+
+note3_end:
+  e4_prompt: "What do I say now?"
+  e4_roof_pick: "The roof"
+  e4_chapter_pick: "One more chapter"
+  e4_queue_pick: "A queue"
+
+e4_roof:
+  almost: "Almost done! I'm almost done! Tell her I'm… fixing the roof."
+  grace_roof: "Grace sighs. The roof is fine. She has been sitting on it."
+e4_chapter:
+  reply: "Tell her I'm almost done. Just one more chapter."
+  cat: "Grace has heard that one before. In fact, so has everybody."
+e4_queue:
+  reply: "Tell her there is a very long queue. For a crow."
+  cat: "Are there snacks in the queue?"
+
+camel_trail_talk:
+  hello: "Somebody told a pigeon I was blocking the road. I am not blocking the road. I am standing near it. With feeling."
+
+lost_tourist_talk:
+  hello: "Excuse me! Is this the beach?"

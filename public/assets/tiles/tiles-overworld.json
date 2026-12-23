@@ -1,0 +1,1029 @@
+{
+ "tile_size": 32,
+ "columns": 16,
+ "rows": 9,
+ "wang_rule": "rows 0-4: one Wang set per row; column = NW*8 + NE*4 + SW*2 + SE*1 where a corner is 1 if it is the upper terrain. Column 0 = all lower, 15 = all upper.",
+ "rows_info": {
+  "0": "path (lower) / grass (upper)",
+  "1": "water (lower) / grass (upper)",
+  "2": "grass (lower) / tallgrass (upper)",
+  "3": "sand (lower) / grass (upper)",
+  "4": "water (lower) / boardwalk (upper)"
+ },
+ "tiles": {
+  "0": {
+   "set": "path/grass",
+   "corners": {
+    "NE": "path",
+    "NW": "path",
+    "SE": "path",
+    "SW": "path"
+   },
+   "blocks": false
+  },
+  "1": {
+   "set": "path/grass",
+   "corners": {
+    "NE": "path",
+    "NW": "path",
+    "SE": "grass",
+    "SW": "path"
+   },
+   "blocks": false
+  },
+  "2": {
+   "set": "path/grass",
+   "corners": {
+    "NE": "path",
+    "NW": "path",
+    "SE": "path",
+    "SW": "grass"
+   },
+   "blocks": false
+  },
+  "3": {
+   "set": "path/grass",
+   "corners": {
+    "NE": "path",
+    "NW": "path",
+    "SE": "grass",
+    "SW": "grass"
+   },
+   "blocks": false
+  },
+  "4": {
+   "set": "path/grass",
+   "corners": {
+    "NE": "grass",
+    "NW": "path",
+    "SE": "path",
+    "SW": "path"
+   },
+   "blocks": false
+  },
+  "5": {
+   "set": "path/grass",
+   "corners": {
+    "NE": "grass",
+    "NW": "path",
+    "SE": "grass",
+    "SW": "path"
+   },
+   "blocks": false
+  },
+  "6": {
+   "set": "path/grass",
+   "corners": {
+    "NE": "grass",
+    "NW": "path",
+    "SE": "path",
+    "SW": "grass"
+   },
+   "blocks": false
+  },
+  "7": {
+   "set": "path/grass",
+   "corners": {
+    "NE": "grass",
+    "NW": "path",
+    "SE": "grass",
+    "SW": "grass"
+   },
+   "blocks": false
+  },
+  "8": {
+   "set": "path/grass",
+   "corners": {
+    "NE": "path",
+    "NW": "grass",
+    "SE": "path",
+    "SW": "path"
+   },
+   "blocks": false
+  },
+  "9": {
+   "set": "path/grass",
+   "corners": {
+    "NE": "path",
+    "NW": "grass",
+    "SE": "grass",
+    "SW": "path"
+   },
+   "blocks": false
+  },
+  "10": {
+   "set": "path/grass",
+   "corners": {
+    "NE": "path",
+    "NW": "grass",
+    "SE": "path",
+    "SW": "grass"
+   },
+   "blocks": false
+  },
+  "11": {
+   "set": "path/grass",
+   "corners": {
+    "NE": "path",
+    "NW": "grass",
+    "SE": "grass",
+    "SW": "grass"
+   },
+   "blocks": false
+  },
+  "12": {
+   "set": "path/grass",
+   "corners": {
+    "NE": "grass",
+    "NW": "grass",
+    "SE": "path",
+    "SW": "path"
+   },
+   "blocks": false
+  },
+  "13": {
+   "set": "path/grass",
+   "corners": {
+    "NE": "grass",
+    "NW": "grass",
+    "SE": "grass",
+    "SW": "path"
+   },
+   "blocks": false
+  },
+  "14": {
+   "set": "path/grass",
+   "corners": {
+    "NE": "grass",
+    "NW": "grass",
+    "SE": "path",
+    "SW": "grass"
+   },
+   "blocks": false
+  },
+  "15": {
+   "set": "path/grass",
+   "corners": {
+    "NE": "grass",
+    "NW": "grass",
+    "SE": "grass",
+    "SW": "grass"
+   },
+   "blocks": false
+  },
+  "16": {
+   "set": "water/grass",
+   "corners": {
+    "NE": "water",
+    "NW": "water",
+    "SE": "water",
+    "SW": "water"
+   },
+   "blocks": true
+  },
+  "17": {
+   "set": "water/grass",
+   "corners": {
+    "NE": "water",
+    "NW": "water",
+    "SE": "grass",
+    "SW": "water"
+   },
+   "blocks": true
+  },
+  "18": {
+   "set": "water/grass",
+   "corners": {
+    "NE": "water",
+    "NW": "water",
+    "SE": "water",
+    "SW": "grass"
+   },
+   "blocks": true
+  },
+  "19": {
+   "set": "water/grass",
+   "corners": {
+    "NE": "water",
+    "NW": "water",
+    "SE": "grass",
+    "SW": "grass"
+   },
+   "blocks": true
+  },
+  "20": {
+   "set": "water/grass",
+   "corners": {
+    "NE": "grass",
+    "NW": "water",
+    "SE": "water",
+    "SW": "water"
+   },
+   "blocks": true
+  },
+  "21": {
+   "set": "water/grass",
+   "corners": {
+    "NE": "grass",
+    "NW": "water",
+    "SE": "grass",
+    "SW": "water"
+   },
+   "blocks": true
+  },
+  "22": {
+   "set": "water/grass",
+   "corners": {
+    "NE": "grass",
+    "NW": "water",
+    "SE": "water",
+    "SW": "grass"
+   },
+   "blocks": true
+  },
+  "23": {
+   "set": "water/grass",
+   "corners": {
+    "NE": "grass",
+    "NW": "water",
+    "SE": "grass",
+    "SW": "grass"
+   },
+   "blocks": false
+  },
+  "24": {
+   "set": "water/grass",
+   "corners": {
+    "NE": "water",
+    "NW": "grass",
+    "SE": "water",
+    "SW": "water"
+   },
+   "blocks": true
+  },
+  "25": {
+   "set": "water/grass",
+   "corners": {
+    "NE": "water",
+    "NW": "grass",
+    "SE": "grass",
+    "SW": "water"
+   },
+   "blocks": true
+  },
+  "26": {
+   "set": "water/grass",
+   "corners": {
+    "NE": "water",
+    "NW": "grass",
+    "SE": "water",
+    "SW": "grass"
+   },
+   "blocks": true
+  },
+  "27": {
+   "set": "water/grass",
+   "corners": {
+    "NE": "water",
+    "NW": "grass",
+    "SE": "grass",
+    "SW": "grass"
+   },
+   "blocks": false
+  },
+  "28": {
+   "set": "water/grass",
+   "corners": {
+    "NE": "grass",
+    "NW": "grass",
+    "SE": "water",
+    "SW": "water"
+   },
+   "blocks": true
+  },
+  "29": {
+   "set": "water/grass",
+   "corners": {
+    "NE": "grass",
+    "NW": "grass",
+    "SE": "grass",
+    "SW": "water"
+   },
+   "blocks": false
+  },
+  "30": {
+   "set": "water/grass",
+   "corners": {
+    "NE": "grass",
+    "NW": "grass",
+    "SE": "water",
+    "SW": "grass"
+   },
+   "blocks": false
+  },
+  "31": {
+   "set": "water/grass",
+   "corners": {
+    "NE": "grass",
+    "NW": "grass",
+    "SE": "grass",
+    "SW": "grass"
+   },
+   "blocks": false
+  },
+  "32": {
+   "set": "grass/tallgrass",
+   "corners": {
+    "NE": "grass",
+    "NW": "grass",
+    "SE": "grass",
+    "SW": "grass"
+   },
+   "blocks": false
+  },
+  "33": {
+   "set": "grass/tallgrass",
+   "corners": {
+    "NE": "grass",
+    "NW": "grass",
+    "SE": "tallgrass",
+    "SW": "grass"
+   },
+   "blocks": false
+  },
+  "34": {
+   "set": "grass/tallgrass",
+   "corners": {
+    "NE": "grass",
+    "NW": "grass",
+    "SE": "grass",
+    "SW": "tallgrass"
+   },
+   "blocks": false
+  },
+  "35": {
+   "set": "grass/tallgrass",
+   "corners": {
+    "NE": "grass",
+    "NW": "grass",
+    "SE": "tallgrass",
+    "SW": "tallgrass"
+   },
+   "blocks": false
+  },
+  "36": {
+   "set": "grass/tallgrass",
+   "corners": {
+    "NE": "tallgrass",
+    "NW": "grass",
+    "SE": "grass",
+    "SW": "grass"
+   },
+   "blocks": false
+  },
+  "37": {
+   "set": "grass/tallgrass",
+   "corners": {
+    "NE": "tallgrass",
+    "NW": "grass",
+    "SE": "tallgrass",
+    "SW": "grass"
+   },
+   "blocks": false
+  },
+  "38": {
+   "set": "grass/tallgrass",
+   "corners": {
+    "NE": "tallgrass",
+    "NW": "grass",
+    "SE": "grass",
+    "SW": "tallgrass"
+   },
+   "blocks": false
+  },
+  "39": {
+   "set": "grass/tallgrass",
+   "corners": {
+    "NE": "tallgrass",
+    "NW": "grass",
+    "SE": "tallgrass",
+    "SW": "tallgrass"
+   },
+   "blocks": false
+  },
+  "40": {
+   "set": "grass/tallgrass",
+   "corners": {
+    "NE": "grass",
+    "NW": "tallgrass",
+    "SE": "grass",
+    "SW": "grass"
+   },
+   "blocks": false
+  },
+  "41": {
+   "set": "grass/tallgrass",
+   "corners": {
+    "NE": "grass",
+    "NW": "tallgrass",
+    "SE": "tallgrass",
+    "SW": "grass"
+   },
+   "blocks": false
+  },
+  "42": {
+   "set": "grass/tallgrass",
+   "corners": {
+    "NE": "grass",
+    "NW": "tallgrass",
+    "SE": "grass",
+    "SW": "tallgrass"
+   },
+   "blocks": false
+  },
+  "43": {
+   "set": "grass/tallgrass",
+   "corners": {
+    "NE": "grass",
+    "NW": "tallgrass",
+    "SE": "tallgrass",
+    "SW": "tallgrass"
+   },
+   "blocks": false
+  },
+  "44": {
+   "set": "grass/tallgrass",
+   "corners": {
+    "NE": "tallgrass",
+    "NW": "tallgrass",
+    "SE": "grass",
+    "SW": "grass"
+   },
+   "blocks": false
+  },
+  "45": {
+   "set": "grass/tallgrass",
+   "corners": {
+    "NE": "tallgrass",
+    "NW": "tallgrass",
+    "SE": "tallgrass",
+    "SW": "grass"
+   },
+   "blocks": false
+  },
+  "46": {
+   "set": "grass/tallgrass",
+   "corners": {
+    "NE": "tallgrass",
+    "NW": "tallgrass",
+    "SE": "grass",
+    "SW": "tallgrass"
+   },
+   "blocks": false
+  },
+  "47": {
+   "set": "grass/tallgrass",
+   "corners": {
+    "NE": "tallgrass",
+    "NW": "tallgrass",
+    "SE": "tallgrass",
+    "SW": "tallgrass"
+   },
+   "blocks": false
+  },
+  "48": {
+   "set": "sand/grass",
+   "corners": {
+    "NE": "sand",
+    "NW": "sand",
+    "SE": "sand",
+    "SW": "sand"
+   },
+   "blocks": false
+  },
+  "49": {
+   "set": "sand/grass",
+   "corners": {
+    "NE": "sand",
+    "NW": "sand",
+    "SE": "grass",
+    "SW": "sand"
+   },
+   "blocks": false
+  },
+  "50": {
+   "set": "sand/grass",
+   "corners": {
+    "NE": "sand",
+    "NW": "sand",
+    "SE": "sand",
+    "SW": "grass"
+   },
+   "blocks": false
+  },
+  "51": {
+   "set": "sand/grass",
+   "corners": {
+    "NE": "sand",
+    "NW": "sand",
+    "SE": "grass",
+    "SW": "grass"
+   },
+   "blocks": false
+  },
+  "52": {
+   "set": "sand/grass",
+   "corners": {
+    "NE": "grass",
+    "NW": "sand",
+    "SE": "sand",
+    "SW": "sand"
+   },
+   "blocks": false
+  },
+  "53": {
+   "set": "sand/grass",
+   "corners": {
+    "NE": "grass",
+    "NW": "sand",
+    "SE": "grass",
+    "SW": "sand"
+   },
+   "blocks": false
+  },
+  "54": {
+   "set": "sand/grass",
+   "corners": {
+    "NE": "grass",
+    "NW": "sand",
+    "SE": "sand",
+    "SW": "grass"
+   },
+   "blocks": false
+  },
+  "55": {
+   "set": "sand/grass",
+   "corners": {
+    "NE": "grass",
+    "NW": "sand",
+    "SE": "grass",
+    "SW": "grass"
+   },
+   "blocks": false
+  },
+  "56": {
+   "set": "sand/grass",
+   "corners": {
+    "NE": "sand",
+    "NW": "grass",
+    "SE": "sand",
+    "SW": "sand"
+   },
+   "blocks": false
+  },
+  "57": {
+   "set": "sand/grass",
+   "corners": {
+    "NE": "sand",
+    "NW": "grass",
+    "SE": "grass",
+    "SW": "sand"
+   },
+   "blocks": false
+  },
+  "58": {
+   "set": "sand/grass",
+   "corners": {
+    "NE": "sand",
+    "NW": "grass",
+    "SE": "sand",
+    "SW": "grass"
+   },
+   "blocks": false
+  },
+  "59": {
+   "set": "sand/grass",
+   "corners": {
+    "NE": "sand",
+    "NW": "grass",
+    "SE": "grass",
+    "SW": "grass"
+   },
+   "blocks": false
+  },
+  "60": {
+   "set": "sand/grass",
+   "corners": {
+    "NE": "grass",
+    "NW": "grass",
+    "SE": "sand",
+    "SW": "sand"
+   },
+   "blocks": false
+  },
+  "61": {
+   "set": "sand/grass",
+   "corners": {
+    "NE": "grass",
+    "NW": "grass",
+    "SE": "grass",
+    "SW": "sand"
+   },
+   "blocks": false
+  },
+  "62": {
+   "set": "sand/grass",
+   "corners": {
+    "NE": "grass",
+    "NW": "grass",
+    "SE": "sand",
+    "SW": "grass"
+   },
+   "blocks": false
+  },
+  "63": {
+   "set": "sand/grass",
+   "corners": {
+    "NE": "grass",
+    "NW": "grass",
+    "SE": "grass",
+    "SW": "grass"
+   },
+   "blocks": false
+  },
+  "64": {
+   "set": "water/boardwalk",
+   "corners": {
+    "NE": "water",
+    "NW": "water",
+    "SE": "water",
+    "SW": "water"
+   },
+   "blocks": true
+  },
+  "65": {
+   "set": "water/boardwalk",
+   "corners": {
+    "NE": "water",
+    "NW": "water",
+    "SE": "boardwalk",
+    "SW": "water"
+   },
+   "blocks": true
+  },
+  "66": {
+   "set": "water/boardwalk",
+   "corners": {
+    "NE": "water",
+    "NW": "water",
+    "SE": "water",
+    "SW": "boardwalk"
+   },
+   "blocks": true
+  },
+  "67": {
+   "set": "water/boardwalk",
+   "corners": {
+    "NE": "water",
+    "NW": "water",
+    "SE": "boardwalk",
+    "SW": "boardwalk"
+   },
+   "blocks": true
+  },
+  "68": {
+   "set": "water/boardwalk",
+   "corners": {
+    "NE": "boardwalk",
+    "NW": "water",
+    "SE": "water",
+    "SW": "water"
+   },
+   "blocks": true
+  },
+  "69": {
+   "set": "water/boardwalk",
+   "corners": {
+    "NE": "boardwalk",
+    "NW": "water",
+    "SE": "boardwalk",
+    "SW": "water"
+   },
+   "blocks": true
+  },
+  "70": {
+   "set": "water/boardwalk",
+   "corners": {
+    "NE": "boardwalk",
+    "NW": "water",
+    "SE": "water",
+    "SW": "boardwalk"
+   },
+   "blocks": true
+  },
+  "71": {
+   "set": "water/boardwalk",
+   "corners": {
+    "NE": "boardwalk",
+    "NW": "water",
+    "SE": "boardwalk",
+    "SW": "boardwalk"
+   },
+   "blocks": false
+  },
+  "72": {
+   "set": "water/boardwalk",
+   "corners": {
+    "NE": "water",
+    "NW": "boardwalk",
+    "SE": "water",
+    "SW": "water"
+   },
+   "blocks": true
+  },
+  "73": {
+   "set": "water/boardwalk",
+   "corners": {
+    "NE": "water",
+    "NW": "boardwalk",
+    "SE": "boardwalk",
+    "SW": "water"
+   },
+   "blocks": true
+  },
+  "74": {
+   "set": "water/boardwalk",
+   "corners": {
+    "NE": "water",
+    "NW": "boardwalk",
+    "SE": "water",
+    "SW": "boardwalk"
+   },
+   "blocks": true
+  },
+  "75": {
+   "set": "water/boardwalk",
+   "corners": {
+    "NE": "water",
+    "NW": "boardwalk",
+    "SE": "boardwalk",
+    "SW": "boardwalk"
+   },
+   "blocks": false
+  },
+  "76": {
+   "set": "water/boardwalk",
+   "corners": {
+    "NE": "boardwalk",
+    "NW": "boardwalk",
+    "SE": "water",
+    "SW": "water"
+   },
+   "blocks": true
+  },
+  "77": {
+   "set": "water/boardwalk",
+   "corners": {
+    "NE": "boardwalk",
+    "NW": "boardwalk",
+    "SE": "boardwalk",
+    "SW": "water"
+   },
+   "blocks": false
+  },
+  "78": {
+   "set": "water/boardwalk",
+   "corners": {
+    "NE": "boardwalk",
+    "NW": "boardwalk",
+    "SE": "water",
+    "SW": "boardwalk"
+   },
+   "blocks": false
+  },
+  "79": {
+   "set": "water/boardwalk",
+   "corners": {
+    "NE": "boardwalk",
+    "NW": "boardwalk",
+    "SE": "boardwalk",
+    "SW": "boardwalk"
+   },
+   "blocks": false
+  },
+  "80": {
+   "object": "cottage",
+   "part": [
+    0,
+    0
+   ],
+   "blocks": true
+  },
+  "81": {
+   "object": "cottage",
+   "part": [
+    1,
+    0
+   ],
+   "blocks": true
+  },
+  "82": {
+   "object": "cottage",
+   "part": [
+    2,
+    0
+   ],
+   "blocks": true
+  },
+  "83": {
+   "object": "cottage",
+   "part": [
+    3,
+    0
+   ],
+   "blocks": true
+  },
+  "84": {
+   "object": "tree",
+   "part": [
+    0,
+    0
+   ],
+   "blocks": false,
+   "layer": "above"
+  },
+  "85": {
+   "object": "tree",
+   "part": [
+    1,
+    0
+   ],
+   "blocks": false,
+   "layer": "above"
+  },
+  "86": {
+   "object": "fence",
+   "part": [
+    0,
+    0
+   ],
+   "blocks": true
+  },
+  "87": {
+   "object": "fence",
+   "part": [
+    1,
+    0
+   ],
+   "blocks": true
+  },
+  "88": {
+   "object": "sign",
+   "part": [
+    0,
+    0
+   ],
+   "blocks": true
+  },
+  "89": {
+   "object": "flowers",
+   "part": [
+    0,
+    0
+   ],
+   "blocks": false
+  },
+  "96": {
+   "object": "cottage",
+   "part": [
+    0,
+    1
+   ],
+   "blocks": true
+  },
+  "97": {
+   "object": "cottage",
+   "part": [
+    1,
+    1
+   ],
+   "blocks": true
+  },
+  "98": {
+   "object": "cottage",
+   "part": [
+    2,
+    1
+   ],
+   "blocks": true
+  },
+  "99": {
+   "object": "cottage",
+   "part": [
+    3,
+    1
+   ],
+   "blocks": true
+  },
+  "100": {
+   "object": "tree",
+   "part": [
+    0,
+    1
+   ],
+   "blocks": false,
+   "layer": "above"
+  },
+  "101": {
+   "object": "tree",
+   "part": [
+    1,
+    1
+   ],
+   "blocks": false,
+   "layer": "above"
+  },
+  "112": {
+   "object": "cottage",
+   "part": [
+    0,
+    2
+   ],
+   "blocks": true
+  },
+  "113": {
+   "object": "cottage",
+   "part": [
+    1,
+    2
+   ],
+   "blocks": true
+  },
+  "114": {
+   "object": "cottage",
+   "part": [
+    2,
+    2
+   ],
+   "blocks": true
+  },
+  "115": {
+   "object": "cottage",
+   "part": [
+    3,
+    2
+   ],
+   "blocks": true
+  },
+  "116": {
+   "object": "tree",
+   "part": [
+    0,
+    2
+   ],
+   "blocks": true
+  },
+  "117": {
+   "object": "tree",
+   "part": [
+    1,
+    2
+   ],
+   "blocks": true
+  },
+  "128": {
+   "object": "cottage",
+   "part": [
+    0,
+    3
+   ],
+   "blocks": true
+  },
+  "129": {
+   "object": "cottage",
+   "part": [
+    1,
+    3
+   ],
+   "blocks": true,
+   "door": true
+  },
+  "130": {
+   "object": "cottage",
+   "part": [
+    2,
+    3
+   ],
+   "blocks": true,
+   "door": true
+  },
+  "131": {
+   "object": "cottage",
+   "part": [
+    3,
+    3
+   ],
+   "blocks": true
+  }
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "_note": "Generic status feedback, played over the fighter after a move resolves: up = attack up (buff), down = attack down (debuff), heal = HP restored, scared = may lose the next turn, faint = KO poof (one-shot, at the feet). 48x48 frames, origin [24,47], draw at 3x.",
+ "up": {
+  "file": "status-up.png",
+  "frame": [
+   48,
+   48
+  ],
+  "frames": 8,
+  "fps": 14,
+  "loop": true,
+  "origin": [
+   24,
+   47
+  ],
+  "play": "2 loops then fade"
+ },
+ "down": {
+  "file": "status-down.png",
+  "frame": [
+   48,
+   48
+  ],
+  "frames": 8,
+  "fps": 14,
+  "loop": true,
+  "origin": [
+   24,
+   47
+  ],
+  "play": "2 loops then fade"
+ },
+ "heal": {
+  "file": "status-heal.png",
+  "frame": [
+   48,
+   48
+  ],
+  "frames": 8,
+  "fps": 12,
+  "loop": true,
+  "origin": [
+   24,
+   47
+  ],
+  "play": "2 loops then fade"
+ },
+ "scared": {
+  "file": "status-scared.png",
+  "frame": [
+   48,
+   48
+  ],
+  "frames": 6,
+  "fps": 12,
+  "loop": true,
+  "origin": [
+   24,
+   47
+  ],
+  "play": "2 loops then fade"
+ },
+ "faint": {
+  "file": "status-faint.png",
+  "frame": [
+   48,
+   48
+  ],
+  "frames": 7,
+  "fps": 12,
+  "loop": false,
+  "origin": [
+   24,
+   47
+  ],
+  "play": "once"
+ }
+}

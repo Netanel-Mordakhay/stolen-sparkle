@@ -1,0 +1,32 @@
+# Party battle numbers (round 2 battle style "party": src/scenes/BattleParty.ts). Code owns these.
+# Text: locales/en/skills.yaml (skill names), party_battle.yaml (Snack/Guard/weak-spot lines), battle.yaml (menus).
+
+# Attack: each fighter's basic strike. fx: which of Assets' move effects it plays (fx.json id).
+attack:
+  nati:  { type: sharp,  power: 8, fx: sword_slash }
+  grace: { type: fluffy, power: 7, fx: precise_swipe }
+  linux: { type: silly,  power: 7, fx: zoomies }
+
+# Skills: move ids (numbers in moves.yaml, names in skills.yaml).
+skills:
+  nati:  [heroic_lunge, canteen_splash, dramatic_speech]
+  grace: [precise_swipe, fluff_up, judging_stare]
+  linux: [pounce, water_bowl_tip, loud_meow]
+
+# Snack: heals the fighter who eats it (share of max HP). The party shares the bag.
+snack: { heal: 0.5, bag: 4 }
+# Guard: damage taken until the fighter's next turn is multiplied by this.
+guard: 0.5
+# A hit on a weak spot / a resisted type.
+weak: 2
+resist: 0.5
+# A move this strong (or any weak-spot hit) gets the camera push-in.
+big_power: 10
+# Three fighters now: the foes' HP is multiplied (solo: the only foe; group: two or more).
+# battles.yaml foe_hp replaces it for one fight (the Crow King, Home Front Command Alert).
+foe_hp: { solo: 1.5, group: 1.6 }
+# Weak spots per foe. Default: the types that are strong against its type (types.yaml). List one here to replace that.
+weak_spots:
+  # Silly foes have no type weakness, so these give the menu something to find.
+  manager_gastro: [splashy]
+  exam_week: [fluffy]

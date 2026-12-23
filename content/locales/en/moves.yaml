@@ -1,0 +1,38 @@
+# Move names, short descriptions and (optional) custom use text. Placeholder moves for the test slice.
+
+sword_slash:     { name: Sword Slash,     desc: A classic. Knights love a classic. }
+shield_bash:     { name: Shield Bash,     desc: The shield is also a hammer if you believe hard enough. }
+dramatic_speech: { name: Dramatic Speech, desc: So long and so moving that the enemy loses the will to hit hard., use: "{user} gives a long, dramatic speech at {target}!" }
+heroic_pose:     { name: Heroic Pose,     desc: Wind blows through the cape. Attack rises. }
+precise_swipe:   { name: Precise Swipe,   desc: One paw. One swipe. No wasted effort., use: "{user} swipes at {target}, neat and exact!" }
+fluff_up:        { name: Fluff Up,        desc: Grace becomes twice her size. Physics disagrees. }
+judging_stare:   { name: Judging Stare,   desc: The enemy suddenly questions all its choices., use: "{user} gives {target} a long, judging stare." }
+cat_nap:         { name: Cat Nap,         desc: A strategic nap. Heals HP. }
+zoomies:         { name: Zoomies,         desc: Linux runs through the battle at 3 a.m. speed. }
+knock_it_over:   { name: Knock It Over,   desc: Something falls off a table. Onto the enemy. }
+loud_meow:       { name: Loud Meow,       desc: At a volume no small cat should be able to make. }
+pounce:          { name: Pounce,          desc: Wiggle, wiggle, wiggle… JUMP. }
+splash:          { name: Splash,          desc: It's mostly wet., use: "{user} splashes {target}!" }
+shell_bump:      { name: Shell Bump,      desc: Bonk. }
+soak:            { name: Soak,            desc: Very wet., use: "{user} soaks {target} through!" }
+skitter:         { name: Skitter,         desc: Fast little legs. Attack rises., use: "{user} skitters in circles around {target}!" }
+dust_cloud:      { name: Dust Cloud,      desc: Achoo., use: "{user} kicks up a cloud of dust. {target} sneezes!" }
+flutter_slap:    { name: Flutter Slap,    desc: A slap with a wing. Rude., use: "{user} slaps {target} with a wing!" }
+lamp_stare:      { name: Lamp Stare,      desc: The moth stares at you like you're a lamp. Unsettling., use: "{user} stares at {target} like a lamp. Unsettling." }
+grumble:         { name: Grumble,         desc: Mutters something mean. Attack falls., use: "{user} grumbles something mean at {target}." }
+# Foes v2
+wail:            { name: Wail,            desc: A long, sad sound. Everyone is wide awake now., use: "{user} wails at {target}. Everyone is wide awake now!" }
+bucket_drop:     { name: Bucket Drop,     desc: Plop. From two floors up., use: "Plop! {user} drops a bucket on {target}!" }
+reply_all:       { name: Reply All,       desc: Forty people now know you were late., use: "{user} hits Reply All. {target} is mortified!" }
+overtime:        { name: Overtime,        desc: Just one more shift. Attack falls., use: "{user} adds one more shift for {target}!" }
+wheelie:         { name: Almost Ran Over an Elder, desc: A close call on the zebra crossing. The elder is not amused., use: "{user} almost runs over an elder! The elder jumps aside and shouts a few words about manners!" }
+bass_drop:       { name: Braking Too Early, desc: Hits the brakes a full street before the stop sign., use: "{user} brakes far too early, two streets from anything. {target} has to dodge the pile-up!" }
+three_on_one:    { name: Three on One Bike, desc: One e-bike. Three riders. No room., use: "{user} squeezes three riders onto one bike. It wobbles straight at {target}!" }
+icy_gust:        { name: Icy Gust,        desc: Straight through the chain mail., use: "{user} blasts {target} with an icy gust!" }
+pop_quiz:        { name: Pop Quiz,        desc: Question one. You did not study., use: "{user} springs a pop quiz on {target}!" }
+spoon_storm:     { name: Spoon Storm,     desc: A barrel of mismatched spoons. Thrown with feeling., use: "{user} hurls a barrel of spoons at {target}! Very shiny. Very rude." }
+button_barrage:  { name: Button Barrage,  desc: Thousands of buttons. All of them aimed., use: "{user} flings a mountain of buttons at {target}! Clatter, clatter, clatter!" }
+bowl_slosh:      { name: Slosh,           desc: A big wet wave. Over the rim and on to you., use: "{user} sloshes water all over {target}!" }
+bowl_flood:      { name: Wet Floor,       desc: The floor is now a hazard. Nobody warned the floor., use: "{user} floods the floor. {target} skates, flails and sits down!" }
+bowl_splash_back: { name: Splash Back,    desc: Linux's own splash, returned with interest., use: "{user} splashes {target} right back!" }
+phone_buzz:      { name: Table Buzz,   desc: The phone vibrates itself off the edge of everything., use: "{user} buzzes itself across the table and bumps {target}!" }

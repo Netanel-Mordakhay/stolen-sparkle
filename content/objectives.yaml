@@ -1,0 +1,47 @@
+# The journey as an ordered list of objectives (Story). The first entry whose `done` flag is not set is the current one;
+# the minimap puts its star at `at` on `map`. It stops at the Crow King on purpose: after that the star disappears, so the map never points at the finale.
+# at: an npc id (npcs.yaml), an object script id, or warp:<map_id>.
+# The route is one straight line of maps, so `via` is not needed (the code finds the shortest route through the exits).
+# Anastasia's evening (only once it has begun; an older save past Ashdod skips it). First, so nothing left undone before it wins.
+- done: nastia_clue_window
+  if: nastia_started
+  map: hadera_hearth
+  at: nastia_window
+- done: nastia_clue_feather
+  if: nastia_started
+  map: hadera_hearth
+  at: nastia_feather
+- done: nastia_clue_hook
+  if: nastia_started
+  map: hadera_hearth
+  at: nastia_hook
+- done: natasha_met
+  map: hadera_hearth
+  at: natasha
+- done: volt_boys_beaten
+  map: meadow_road
+  at: volt_boys
+- done: clue_gatt
+  map: gatt_gate
+  at: anatoli
+- done: sea_wind_beaten
+  map: harbor_road
+  at: sea_wind_encounter
+- done: clue_tavern
+  map: port_ashdod_tavern
+  at: roei
+- done: exam_week_beaten
+  map: dusty_dunes
+  at: exam_week_encounter
+- done: clue_tower
+  map: pizza_oasis
+  at: eli
+- done: gastro_beaten
+  map: pizza_oasis
+  at: gastro_shift
+- done: red_dot_beaten
+  map: tower_trail
+  at: red_dot_encounter
+- done: crow_king_beaten
+  map: crow_tower_3
+  at: crow_king

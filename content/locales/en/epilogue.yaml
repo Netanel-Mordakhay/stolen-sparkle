@@ -1,0 +1,70 @@
+# Finale text. Encoded at build time. His words can be changed any time, keep the keys.
+
+finale:
+  home: "Hadera, at dusk. The cottage windows glow. Sir Nati comes up the path with the Shiny Thing wrapped in cloth. The door opens."
+  arrive: "There you are! Where have you BEEN all this time?"
+  ask: "Okay. What is going on? What did you go and find?"
+  answer: "I got the Shiny Thing back. And I'm sorry I hid it from you the whole way. Every excuse. Even the soy milk."
+  opens: "The cloth falls away. The ??? opens, and the glow softens into something small, warm and golden. All around the garden, the lanterns light up, one by one."
+  gasp: "Oh!"
+  speech_1: "Nastyoshka, I chased a crow across the whole kingdom. Over dunes, past a harbour, through a tower full of spoons."
+  speech_2: "And the whole way, I wasn't thinking about the treasure. I was thinking about getting home to you."
+  question: "Will you marry me?"
+  yes_a: "Yes"
+  yes_b: "Yes!"
+  said_yes: "Yes. Yes, yes, YES."
+  cheer: "Beyond the garden wall, a muffled cheer goes up. Right here, a very loud cat purrs."
+
+# ---- Relive the journey: the click lines (shown only after the finale is cleared) ----
+# Only REAL facts: Genia and Roei helped choose it; Johnny and Eli were told months ago; his parents were happy;
+# his brother said "about time". Her parents get warm lines only. No invented facts about real people: ask Main.
+memory_natasha:
+  a: "Do you remember what I said at the door? That you always make me proud? Today, even more."
+  b: "Now go and be with her."
+
+memory_albert:
+  a: "I had a feeling about that errand of yours, son. Now I know. I'm very happy for you."
+  b: "Go on. Enjoy the day."
+
+memory_anatoli_bro:
+  a: "I told you to get it back. Look at you."
+  b: "Go. She's waiting."
+
+memory_lena:
+  a: "You two are always welcome in this house. Always."
+  b: "Now eat something. Both of you."
+
+memory_anatoli:
+  a: "Another good day. You two are always welcome here."
+  b: "Eat. Celebrate. And don't let the cats out."
+
+memory_genia:
+  a: "I helped you choose it, remember? I just had to keep it a secret."
+  b: "Look at her face. Worth every secret."
+
+memory_katia:
+  a: "You never told me! The cats, the cape, the whole kingdom... I should have guessed."
+  b: "Go be with her."
+
+memory_roei:
+  a: "'Were you done with the…' You shushed me. I helped you choose it, you know. Side quest, main quest. Same thing."
+  b: "GG, man."
+
+memory_omer:
+  a: "I told you the snacks would come in handy. Best sidekick in the kingdom."
+  b: "Good going, my friend."
+
+memory_yonatan:
+  a: "A couple of months ago you told us what you were going to do. We kept the secret the whole time."
+  b: "Kindergarten, school, the band, and now this. I'm glad I'm here."
+
+memory_eli:
+  a: "Since school, I always knew you'd do something big. I'm so happy for you."
+  b: "From school to here. Good going, my friend."
+
+# Places that mean more now.
+memory_bench:
+  a: "Kiryat Gat. The square, the streets, the whole town. This is where it started."
+
+memory_table:
+  a: "The table outside by the water. The first date. Freezing, and I'd sit there again."

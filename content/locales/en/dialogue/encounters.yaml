@@ -1,0 +1,31 @@
+# Round 2 encounter text. Keys per script; pick-at-random groups are named <key>_a, _b, _c.
+setup_bug_kid:
+  net: "A net swooshes through the grass. Out jumps Tom, arms wide."
+  pose: "I'm Bug Catcher Tom, and I never miss! (I miss a lot. But I never miss.)"
+setup_crow_king:
+  spin: "The throne spins slowly around. A cape swishes. A crown glints."
+  entrance: "Behold! The one, the only, the glorious… me!"
+setup_red_dot:
+  dot_appears: "A bright red laser dot skitters across the floor, a thin red beam trailing from off screen."
+  alert: "!"
+first_strike_a:
+  napping: "You caught it napping!"
+first_strike_b:
+  napping: "Sneak attack! It never saw you coming."
+first_strike_c:
+  napping: "Sir Nati strikes first. The foe is still yawning."
+ambushed_a:
+  ambush: "It got the jump on you!"
+ambushed_b:
+  ambush: "Ambush! The party scrambles."
+ambushed_c:
+  ambush: "It spotted you first. Not great."
+grace_alert:
+  alert: "!"
+  grace_ears: "Grace's ears shoot straight up. Something's near."
+grace_alert_calm:
+  alert_calm: "Grace slowly lifts her head. Something is near. She is not impressed."
+linux_hide:
+  linux_hide: "Linux dives behind Sir Nati's cape. Only a tail sticks out."
+linux_hide_loud:
+  linux_hide_loud: "Linux squeaks and vanishes behind Sir Nati. The cape wobbles."

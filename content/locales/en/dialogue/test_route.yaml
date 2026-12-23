@@ -1,0 +1,9 @@
+route_sign:
+  text: "ROUTE 1 — North: Magpie Tower. South: Testville."
+
+bug_kid_spotted:
+  hey: Hey! You with the cats!
+  battle: My bug is the toughest bug on Route 1. Let's battle!
+
+bug_kid_after:
+  after: Your cats are scary. My bug needs a nap.

@@ -1,0 +1,144 @@
+{
+ "_note": "Ambient creatures (32x32 source, cropped). origin bottom-centre. Code moves them; frames animate in place.",
+ "songbird": {
+  "use": "meadow/town ground bird. peck loops; flyaway: play once while tweening the sprite up-right and fading (the frames flap in place).",
+  "peck": {
+   "file": "crt-songbird-peck.png",
+   "frame_w": 16,
+   "frame_h": 20,
+   "frames": 9,
+   "fps": 8,
+   "loop": true,
+   "origin_px": [
+    8,
+    19
+   ]
+  },
+  "flyaway": {
+   "file": "crt-songbird-flyaway.png",
+   "frame_w": 18,
+   "frame_h": 20,
+   "frames": 7,
+   "fps": 12,
+   "loop": false,
+   "origin_px": [
+    9,
+    19
+   ]
+  }
+ },
+ "gull": {
+  "use": "harbor. stand loops on posts/boardwalk; fly loops (front-on flap): tween it across the sky.",
+  "fly": {
+   "file": "crt-gull-fly.png",
+   "frame_w": 23,
+   "frame_h": 21,
+   "frames": 9,
+   "fps": 12,
+   "loop": true,
+   "origin_px": [
+    11,
+    20
+   ]
+  },
+  "stand": {
+   "file": "crt-gull-stand.png",
+   "frame_w": 18,
+   "frame_h": 20,
+   "frames": 9,
+   "fps": 6,
+   "loop": true,
+   "origin_px": [
+    9,
+    19
+   ]
+  }
+ },
+ "crab": {
+  "use": "beach/harbor sand. scuttle loops; tween it sideways a few px and back.",
+  "scuttle": {
+   "file": "crt-crab-scuttle.png",
+   "frame_w": 32,
+   "frame_h": 26,
+   "frames": 9,
+   "fps": 12,
+   "loop": true,
+   "origin_px": [
+    16,
+    25
+   ]
+  }
+ },
+ "lizard": {
+  "use": "dunes. scurry loops; tween in short dashes, pause on the idle frame 0.",
+  "scurry": {
+   "file": "crt-lizard-scurry.png",
+   "frame_w": 16,
+   "frame_h": 21,
+   "frames": 9,
+   "fps": 14,
+   "loop": true,
+   "origin_px": [
+    8,
+    20
+   ]
+  }
+ },
+ "crow": {
+  "use": "around the Crow Tower. perch loops on walls/roofs; takeoff once then tween up-right (or swap to amb-crows-takeoff for a flock).",
+  "perch": {
+   "file": "crt-crow-perch.png",
+   "frame_w": 18,
+   "frame_h": 24,
+   "frames": 8,
+   "fps": 6,
+   "loop": true,
+   "origin_px": [
+    9,
+    23
+   ]
+  },
+  "takeoff": {
+   "file": "crt-crow-takeoff.png",
+   "frame_w": 22,
+   "frame_h": 25,
+   "frames": 7,
+   "fps": 12,
+   "loop": false,
+   "origin_px": [
+    11,
+    24
+   ]
+  }
+ },
+ "fish": {
+  "use": "harbor water. jump once: tween in a small arc, pair fx-splash at start and end.",
+  "jump": {
+   "file": "crt-fish-jump.png",
+   "frame_w": 19,
+   "frame_h": 27,
+   "frames": 9,
+   "fps": 12,
+   "loop": false,
+   "origin_px": [
+    9,
+    26
+   ]
+  }
+ },
+ "hawk_shadow": {
+  "use": "dunes: a hawk passing overhead. Tween slowly across the screen over sand, frames alternate ~3 fps. Already semi-transparent.",
+  "glide": {
+   "file": "crt-hawk-shadow.png",
+   "frame_w": 32,
+   "frame_h": 16,
+   "frames": 2,
+   "fps": 3,
+   "loop": true,
+   "origin_px": [
+    16,
+    8
+   ]
+  }
+ }
+}

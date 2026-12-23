@@ -1,0 +1,40 @@
+# Test scripts for the placeholder town (milestone M2). Text: locales/<lang>/dialogue/test_town.yaml.
+
+town_sign:
+  - narrator: text
+
+door_locked:
+  - narrator: locked
+
+baker_intro:
+  - baker: hello
+  - nati: bird
+  - baker: crown
+  - linux: mrrp
+  - choice:
+      - say: ask_where
+        then: baker_where
+      - say: ask_bread
+        then: baker_bread
+
+baker_where:
+  - baker: north
+  - narrator: sigh
+  - set: met_baker
+
+baker_bread:
+  - baker: bread
+  - baker: north
+  - set: met_baker
+
+baker_again:
+  - baker: again
+
+grandma_hint:
+  - if: beat_route_trainer
+    then: grandma_after
+  - grandma: hint
+  - grandma: types
+
+grandma_after:
+  - grandma: proud

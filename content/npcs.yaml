@@ -1,0 +1,151 @@
+# NPCs placed on maps (Tiled object `npc: <id>`). Names: locales names.yaml; lines: locales dialogue/.
+# talk: the first entry whose `if` matches runs its script (`say`).
+
+baker:
+  sprite: baker
+  talk:
+    - if: met_baker
+      say: baker_again
+    - say: baker_intro
+
+grandma:
+  sprite: grandma
+  talk:
+    - say: grandma_hint
+
+bug_kid:
+  sprite: bug_kid
+  talk:                     # after the battle; before it, the trainer's battle runs instead
+    - say: bug_kid_after
+
+# Story additions: Hadera Hearth (home) and Route 1. Sprites are placeholders until Assets delivers.
+natasha:
+  sprite: natasha
+  talk:
+    - say: natasha_talk
+albert:
+  sprite: albert
+  talk:
+    - say: albert_talk
+anatoli_bro:
+  sprite: anatoli_bro
+  talk:
+    - say: anatoli_bro_talk
+fisher:
+  sprite: fisher
+  talk:
+    - say: pond_fisher_talk
+lena:
+  sprite: lena
+  talk:
+    - say: lena_talk
+anatoli:
+  sprite: anatoli
+  talk:
+    - say: anatoli_talk
+
+# Story additions: Harbor Road, Port Ashdod Tavern
+genia:
+  sprite: genia
+  talk:
+    - say: genia_talk
+katia:
+  sprite: katia
+  talk:
+    - say: katia_talk
+omer:
+  sprite: omer
+  talk:
+    - say: omer_talk
+roei:
+  sprite: roei
+  talk:
+    - say: roei_talk
+
+# Story additions: Be'er Sheva (Johnny = yonatan, Eli). Round 3: the gate guard, the Dune Hiker and the Oasis Elder are cut.
+yonatan:
+  sprite: yonatan
+  talk:
+    - if: band_jammed
+      say: yonatan_jammed
+    - say: yonatan_talk
+eli:
+  sprite: eli
+  talk:
+    - say: eli_talk
+
+# Story additions: Crow Tower
+crow_king:
+  sprite: crow_king
+  talk:
+    - say: crow_king_after_chat
+
+# Foes v2: the Volt Boys challenger on the Hadera streets (map sprite from Assets).
+volt_boys:
+  sprite: volt_boys
+  talk:
+    - say: volt_boys_after
+
+# Anastasia's chapter: the fish seller on the Ashdod pier.
+fish_seller:
+  sprite: fish_seller
+  talk:
+    - say: fish_seller_talk
+
+# Livelier world (docs/story/lively.md). Optional extras; Code places them. camel_trail only exists if e2_camel is set.
+laundry_neighbour:
+  sprite: laundry_neighbour
+  talk:
+    - say: laundry_neighbour_talk
+street_cat:
+  sprite: street_cat
+  talk:
+    - say: street_cat_talk
+pizza_courier:
+  sprite: pizza_courier
+  talk:
+    - say: pizza_courier_talk
+pizza_courier_oasis:
+  sprite: pizza_courier
+  talk:
+    - say: pizza_courier_oasis_talk
+backgammon_a:
+  sprite: backgammon_a
+  talk:
+    - say: backgammon_a_talk
+backgammon_b:
+  sprite: backgammon_b
+  talk:
+    - say: backgammon_b_talk
+matkot_a:
+  sprite: matkot_a
+  talk:
+    - say: matkot_a_talk
+matkot_b:
+  sprite: matkot_b
+  talk:
+    - say: matkot_b_talk
+gull:
+  sprite: gull
+  talk:
+    - say: gull_talk
+camel:
+  sprite: camel
+  talk:
+    - say: camel_talk
+camel_trail:
+  sprite: camel
+  talk:
+    - say: camel_trail_talk
+sleeping_student:
+  sprite: sleeping_student
+  talk:
+    - say: sleeping_student_talk
+trolley_grandma:
+  sprite: trolley_grandma
+  talk:
+    - say: trolley_grandma_talk
+lost_tourist:
+  sprite: lost_tourist
+  talk:
+    - say: lost_tourist_talk

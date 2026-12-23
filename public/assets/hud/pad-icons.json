@@ -1,0 +1,234 @@
+{
+ "frames": {
+  "pad-a": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 13,
+    "h": 13
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 13,
+    "h": 13
+   },
+   "sourceSize": {
+    "w": 13,
+    "h": 13
+   }
+  },
+  "pad-b": {
+   "frame": {
+    "x": 14,
+    "y": 0,
+    "w": 13,
+    "h": 13
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 13,
+    "h": 13
+   },
+   "sourceSize": {
+    "w": 13,
+    "h": 13
+   }
+  },
+  "pad-x": {
+   "frame": {
+    "x": 28,
+    "y": 0,
+    "w": 13,
+    "h": 13
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 13,
+    "h": 13
+   },
+   "sourceSize": {
+    "w": 13,
+    "h": 13
+   }
+  },
+  "pad-y": {
+   "frame": {
+    "x": 42,
+    "y": 0,
+    "w": 13,
+    "h": 13
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 13,
+    "h": 13
+   },
+   "sourceSize": {
+    "w": 13,
+    "h": 13
+   }
+  },
+  "pad-start": {
+   "frame": {
+    "x": 56,
+    "y": 0,
+    "w": 17,
+    "h": 9
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 17,
+    "h": 9
+   },
+   "sourceSize": {
+    "w": 17,
+    "h": 9
+   }
+  },
+  "pad-lb": {
+   "frame": {
+    "x": 74,
+    "y": 0,
+    "w": 17,
+    "h": 9
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 17,
+    "h": 9
+   },
+   "sourceSize": {
+    "w": 17,
+    "h": 9
+   }
+  },
+  "pad-rb": {
+   "frame": {
+    "x": 92,
+    "y": 0,
+    "w": 17,
+    "h": 9
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 17,
+    "h": 9
+   },
+   "sourceSize": {
+    "w": 17,
+    "h": 9
+   }
+  },
+  "pad-dpad": {
+   "frame": {
+    "x": 110,
+    "y": 0,
+    "w": 13,
+    "h": 13
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 13,
+    "h": 13
+   },
+   "sourceSize": {
+    "w": 13,
+    "h": 13
+   }
+  },
+  "key-enter": {
+   "frame": {
+    "x": 124,
+    "y": 0,
+    "w": 27,
+    "h": 13
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 27,
+    "h": 13
+   },
+   "sourceSize": {
+    "w": 27,
+    "h": 13
+   }
+  },
+  "key-esc": {
+   "frame": {
+    "x": 152,
+    "y": 0,
+    "w": 18,
+    "h": 13
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 18,
+    "h": 13
+   },
+   "sourceSize": {
+    "w": 18,
+    "h": 13
+   }
+  },
+  "key-m": {
+   "frame": {
+    "x": 171,
+    "y": 0,
+    "w": 13,
+    "h": 13
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 13,
+    "h": 13
+   },
+   "sourceSize": {
+    "w": 13,
+    "h": 13
+   }
+  }
+ },
+ "meta": {
+  "image": "pad-icons.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 185,
+   "h": 13
+  },
+  "scale": "1",
+  "note": "Controller and keyboard prompt glyphs, 1x, draw at 3x nearest. Xbox colours for A/B/X/Y. Keycaps are 13 px tall."
+ }
+}

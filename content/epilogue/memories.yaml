@@ -1,0 +1,54 @@
+# "Relive the journey": what the people who knew were really saying. Shown only after the finale has been cleared.
+# Lives with the finale (same lazily-loaded, encoded chunk). Story-owned. Text: locales/<lang>/epilogue.yaml
+# Used by NPCs when the `cleared` flag is set: each NPC's talk list starts with { if: cleared, say: memory_<id> }.
+
+memory_natasha:
+  - natasha: a
+  - natasha: b
+
+memory_albert:
+  - albert: a
+  - albert: b
+
+memory_anatoli_bro:
+  - anatoli_bro: a
+  - anatoli_bro: b
+
+memory_lena:
+  - lena: a
+  - lena: b
+
+memory_anatoli:
+  - anatoli: a
+  - anatoli: b
+
+memory_genia:
+  - genia: a
+  - genia: b
+
+memory_katia:
+  - katia: a
+  - katia: b
+
+memory_roei:
+  - roei: a
+  - roei: b
+
+memory_omer:
+  - omer: a
+  - omer: b
+
+memory_yonatan:
+  - yonatan: a
+  - yonatan: b
+
+memory_eli:
+  - eli: a
+  - eli: b
+
+# Places that mean more now.
+memory_bench:
+  - narrator: a
+
+memory_table:
+  - narrator: a

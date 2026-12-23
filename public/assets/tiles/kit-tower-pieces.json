@@ -1,0 +1,1508 @@
+{
+ "_note": "Placement data for kit-tower (2026-12-18, for Code's y-sorting). The kit pieces are already separate: walls carry no floor\npixels (checked: none match piece 0). This writes:\n - kit-tower-floor.png (piece 0, 32x32) and kit-tower-floor-roof.png (piece 44, 32x32): plain tiles for a tile layer\n - kit-tower-pieces.json: per piece, its trimmed box in the 52x98 cell, the draw offset from the floor cell's top-left\n   (cell floor box is [10,56,42,88] in the cell), and sort_y: the depth line in px below the cell top to y-sort at.\nRule: sort_y = the piece's base row (bbox bottom - 56). Elevated wall-top strips that never reach the cell (E/W sides,\ntheir corners) get sort_y 33 so they draw over a player standing in that cell. Roof pieces: layer 'above'.\nRun: python -I _build-kit-tower-pieces.py KIT_DIR OUT_DIR",
+ "cell": [
+  52,
+  98
+ ],
+ "floor_box_in_cell": [
+  10,
+  56,
+  42,
+  88
+ ],
+ "per_row": 10,
+ "floor_tile": "kit-tower-floor.png",
+ "floor_roof_tile": "kit-tower-floor-roof.png",
+ "pieces": {
+  "0": {
+   "name": "floor",
+   "box_in_cell": [
+    10,
+    56,
+    42,
+    88
+   ],
+   "offset_from_cell": [
+    0,
+    0
+   ],
+   "size": [
+    32,
+    32
+   ],
+   "layer": "floor"
+  },
+  "1": {
+   "name": "sides.N",
+   "box_in_cell": [
+    10,
+    10,
+    42,
+    68
+   ],
+   "offset_from_cell": [
+    0,
+    -46
+   ],
+   "size": [
+    32,
+    58
+   ],
+   "layer": "ysort",
+   "sort_y": 12
+  },
+  "2": {
+   "name": "sides.E",
+   "box_in_cell": [
+    30,
+    10,
+    42,
+    42
+   ],
+   "offset_from_cell": [
+    20,
+    -46
+   ],
+   "size": [
+    12,
+    32
+   ],
+   "layer": "ysort",
+   "sort_y": 33
+  },
+  "3": {
+   "name": "sides.S",
+   "box_in_cell": [
+    10,
+    30,
+    42,
+    88
+   ],
+   "offset_from_cell": [
+    0,
+    -26
+   ],
+   "size": [
+    32,
+    58
+   ],
+   "layer": "ysort",
+   "sort_y": 32
+  },
+  "4": {
+   "name": "sides.W",
+   "box_in_cell": [
+    10,
+    10,
+    22,
+    42
+   ],
+   "offset_from_cell": [
+    0,
+    -46
+   ],
+   "size": [
+    12,
+    32
+   ],
+   "layer": "ysort",
+   "sort_y": 33
+  },
+  "5": {
+   "name": "corners.NE",
+   "box_in_cell": [
+    30,
+    10,
+    42,
+    68
+   ],
+   "offset_from_cell": [
+    20,
+    -46
+   ],
+   "size": [
+    12,
+    58
+   ],
+   "layer": "ysort",
+   "sort_y": 12
+  },
+  "6": {
+   "name": "corners.SE",
+   "box_in_cell": [
+    30,
+    30,
+    42,
+    42
+   ],
+   "offset_from_cell": [
+    20,
+    -26
+   ],
+   "size": [
+    12,
+    12
+   ],
+   "layer": "ysort",
+   "sort_y": 33
+  },
+  "7": {
+   "name": "corners.SW",
+   "box_in_cell": [
+    10,
+    30,
+    22,
+    42
+   ],
+   "offset_from_cell": [
+    0,
+    -26
+   ],
+   "size": [
+    12,
+    12
+   ],
+   "layer": "ysort",
+   "sort_y": 33
+  },
+  "8": {
+   "name": "corners.NW",
+   "box_in_cell": [
+    10,
+    10,
+    22,
+    68
+   ],
+   "offset_from_cell": [
+    0,
+    -46
+   ],
+   "size": [
+    12,
+    58
+   ],
+   "layer": "ysort",
+   "sort_y": 12
+  },
+  "9": {
+   "name": "outer_corners.NE",
+   "box_in_cell": [
+    10,
+    10,
+    42,
+    68
+   ],
+   "offset_from_cell": [
+    0,
+    -46
+   ],
+   "size": [
+    32,
+    58
+   ],
+   "layer": "ysort",
+   "sort_y": 12
+  },
+  "10": {
+   "name": "outer_corners.SE",
+   "box_in_cell": [
+    10,
+    10,
+    42,
+    88
+   ],
+   "offset_from_cell": [
+    0,
+    -46
+   ],
+   "size": [
+    32,
+    78
+   ],
+   "layer": "ysort",
+   "sort_y": 32
+  },
+  "11": {
+   "name": "outer_corners.SW",
+   "box_in_cell": [
+    10,
+    10,
+    42,
+    88
+   ],
+   "offset_from_cell": [
+    0,
+    -46
+   ],
+   "size": [
+    32,
+    78
+   ],
+   "layer": "ysort",
+   "sort_y": 32
+  },
+  "12": {
+   "name": "outer_corners.NW",
+   "box_in_cell": [
+    10,
+    10,
+    42,
+    68
+   ],
+   "offset_from_cell": [
+    0,
+    -46
+   ],
+   "size": [
+    32,
+    58
+   ],
+   "layer": "ysort",
+   "sort_y": 12
+  },
+  "13": {
+   "name": "partition.hub",
+   "box_in_cell": [
+    20,
+    20,
+    32,
+    78
+   ],
+   "offset_from_cell": [
+    10,
+    -36
+   ],
+   "size": [
+    12,
+    58
+   ],
+   "layer": "ysort",
+   "sort_y": 22
+  },
+  "14": {
+   "name": "partition.N",
+   "box_in_cell": [
+    20,
+    10,
+    32,
+    78
+   ],
+   "offset_from_cell": [
+    10,
+    -46
+   ],
+   "size": [
+    12,
+    68
+   ],
+   "layer": "ysort",
+   "sort_y": 22
+  },
+  "15": {
+   "name": "partition.E",
+   "box_in_cell": [
+    20,
+    20,
+    42,
+    78
+   ],
+   "offset_from_cell": [
+    10,
+    -36
+   ],
+   "size": [
+    22,
+    58
+   ],
+   "layer": "ysort",
+   "sort_y": 22
+  },
+  "16": {
+   "name": "partition.S",
+   "box_in_cell": [
+    20,
+    20,
+    32,
+    42
+   ],
+   "offset_from_cell": [
+    10,
+    -36
+   ],
+   "size": [
+    12,
+    22
+   ],
+   "layer": "ysort",
+   "sort_y": 33
+  },
+  "17": {
+   "name": "partition.W",
+   "box_in_cell": [
+    10,
+    20,
+    32,
+    78
+   ],
+   "offset_from_cell": [
+    0,
+    -36
+   ],
+   "size": [
+    22,
+    58
+   ],
+   "layer": "ysort",
+   "sort_y": 22
+  },
+  "18": {
+   "name": "partition_wall.N",
+   "box_in_cell": [
+    10,
+    10,
+    42,
+    78
+   ],
+   "offset_from_cell": [
+    0,
+    -46
+   ],
+   "size": [
+    32,
+    68
+   ],
+   "layer": "ysort",
+   "sort_y": 22
+  },
+  "19": {
+   "name": "partition_wall.E",
+   "box_in_cell": [
+    20,
+    10,
+    42,
+    78
+   ],
+   "offset_from_cell": [
+    10,
+    -46
+   ],
+   "size": [
+    22,
+    68
+   ],
+   "layer": "ysort",
+   "sort_y": 22
+  },
+  "20": {
+   "name": "partition_wall.S",
+   "box_in_cell": [
+    10,
+    20,
+    42,
+    88
+   ],
+   "offset_from_cell": [
+    0,
+    -36
+   ],
+   "size": [
+    32,
+    68
+   ],
+   "layer": "ysort",
+   "sort_y": 32
+  },
+  "21": {
+   "name": "partition_wall.W",
+   "box_in_cell": [
+    10,
+    10,
+    32,
+    78
+   ],
+   "offset_from_cell": [
+    0,
+    -46
+   ],
+   "size": [
+    22,
+    68
+   ],
+   "layer": "ysort",
+   "sort_y": 22
+  },
+  "22": {
+   "name": "partition_multi.NE",
+   "box_in_cell": [
+    20,
+    10,
+    42,
+    78
+   ],
+   "offset_from_cell": [
+    10,
+    -46
+   ],
+   "size": [
+    22,
+    68
+   ],
+   "layer": "ysort",
+   "sort_y": 22
+  },
+  "23": {
+   "name": "partition_multi.NW",
+   "box_in_cell": [
+    10,
+    10,
+    32,
+    78
+   ],
+   "offset_from_cell": [
+    0,
+    -46
+   ],
+   "size": [
+    22,
+    68
+   ],
+   "layer": "ysort",
+   "sort_y": 22
+  },
+  "24": {
+   "name": "partition_multi.ES",
+   "box_in_cell": [
+    20,
+    20,
+    42,
+    78
+   ],
+   "offset_from_cell": [
+    10,
+    -36
+   ],
+   "size": [
+    22,
+    58
+   ],
+   "layer": "ysort",
+   "sort_y": 22
+  },
+  "25": {
+   "name": "partition_multi.SW",
+   "box_in_cell": [
+    10,
+    20,
+    32,
+    78
+   ],
+   "offset_from_cell": [
+    0,
+    -36
+   ],
+   "size": [
+    22,
+    58
+   ],
+   "layer": "ysort",
+   "sort_y": 22
+  },
+  "26": {
+   "name": "partition_multi.NES",
+   "box_in_cell": [
+    20,
+    10,
+    42,
+    78
+   ],
+   "offset_from_cell": [
+    10,
+    -46
+   ],
+   "size": [
+    22,
+    68
+   ],
+   "layer": "ysort",
+   "sort_y": 22
+  },
+  "27": {
+   "name": "partition_multi.NSW",
+   "box_in_cell": [
+    10,
+    10,
+    32,
+    78
+   ],
+   "offset_from_cell": [
+    0,
+    -46
+   ],
+   "size": [
+    22,
+    68
+   ],
+   "layer": "ysort",
+   "sort_y": 22
+  },
+  "28": {
+   "name": "partition_multi.NEW",
+   "box_in_cell": [
+    10,
+    10,
+    42,
+    78
+   ],
+   "offset_from_cell": [
+    0,
+    -46
+   ],
+   "size": [
+    32,
+    68
+   ],
+   "layer": "ysort",
+   "sort_y": 22
+  },
+  "29": {
+   "name": "partition_multi.ESW",
+   "box_in_cell": [
+    10,
+    20,
+    42,
+    78
+   ],
+   "offset_from_cell": [
+    0,
+    -36
+   ],
+   "size": [
+    32,
+    58
+   ],
+   "layer": "ysort",
+   "sort_y": 22
+  },
+  "30": {
+   "name": "partition_multi.NESW",
+   "box_in_cell": [
+    10,
+    10,
+    42,
+    78
+   ],
+   "offset_from_cell": [
+    0,
+    -46
+   ],
+   "size": [
+    32,
+    68
+   ],
+   "layer": "ysort",
+   "sort_y": 22
+  },
+  "31": {
+   "name": "pillar",
+   "box_in_cell": [
+    20,
+    20,
+    32,
+    78
+   ],
+   "offset_from_cell": [
+    10,
+    -36
+   ],
+   "size": [
+    12,
+    58
+   ],
+   "layer": "ysort",
+   "sort_y": 22
+  },
+  "32": {
+   "name": "doors.Na",
+   "box_in_cell": [
+    10,
+    10,
+    42,
+    68
+   ],
+   "offset_from_cell": [
+    0,
+    -46
+   ],
+   "size": [
+    32,
+    58
+   ],
+   "layer": "ysort",
+   "sort_y": 12
+  },
+  "33": {
+   "name": "doors.Nb",
+   "box_in_cell": [
+    10,
+    10,
+    42,
+    68
+   ],
+   "offset_from_cell": [
+    0,
+    -46
+   ],
+   "size": [
+    32,
+    58
+   ],
+   "layer": "ysort",
+   "sort_y": 12
+  },
+  "34": {
+   "name": "doors.Ea",
+   "box_in_cell": [
+    30,
+    10,
+    42,
+    65
+   ],
+   "offset_from_cell": [
+    20,
+    -46
+   ],
+   "size": [
+    12,
+    55
+   ],
+   "layer": "ysort",
+   "sort_y": 9
+  },
+  "35": {
+   "name": "doors.Eb",
+   "box_in_cell": [
+    30,
+    10,
+    42,
+    42
+   ],
+   "offset_from_cell": [
+    20,
+    -46
+   ],
+   "size": [
+    12,
+    32
+   ],
+   "layer": "ysort",
+   "sort_y": 33
+  },
+  "36": {
+   "name": "doors.Sa",
+   "box_in_cell": [
+    10,
+    30,
+    42,
+    88
+   ],
+   "offset_from_cell": [
+    0,
+    -26
+   ],
+   "size": [
+    32,
+    58
+   ],
+   "layer": "ysort",
+   "sort_y": 32
+  },
+  "37": {
+   "name": "doors.Sb",
+   "box_in_cell": [
+    10,
+    30,
+    42,
+    88
+   ],
+   "offset_from_cell": [
+    0,
+    -26
+   ],
+   "size": [
+    32,
+    58
+   ],
+   "layer": "ysort",
+   "sort_y": 32
+  },
+  "38": {
+   "name": "doors.Wa",
+   "box_in_cell": [
+    10,
+    10,
+    22,
+    65
+   ],
+   "offset_from_cell": [
+    0,
+    -46
+   ],
+   "size": [
+    12,
+    55
+   ],
+   "layer": "ysort",
+   "sort_y": 9
+  },
+  "39": {
+   "name": "doors.Wb",
+   "box_in_cell": [
+    10,
+    10,
+    22,
+    42
+   ],
+   "offset_from_cell": [
+    0,
+    -46
+   ],
+   "size": [
+    12,
+    32
+   ],
+   "layer": "ysort",
+   "sort_y": 33
+  },
+  "40": {
+   "name": "stairs[0]",
+   "box_in_cell": [
+    10,
+    45,
+    42,
+    88
+   ],
+   "offset_from_cell": [
+    0,
+    -11
+   ],
+   "size": [
+    32,
+    43
+   ],
+   "layer": "floor"
+  },
+  "41": {
+   "name": "stairs[1]",
+   "box_in_cell": [
+    10,
+    33,
+    42,
+    88
+   ],
+   "offset_from_cell": [
+    0,
+    -23
+   ],
+   "size": [
+    32,
+    55
+   ],
+   "layer": "floor"
+  },
+  "42": {
+   "name": "stairs_east[0]",
+   "box_in_cell": [
+    10,
+    45,
+    42,
+    88
+   ],
+   "offset_from_cell": [
+    0,
+    -11
+   ],
+   "size": [
+    32,
+    43
+   ],
+   "layer": "floor"
+  },
+  "43": {
+   "name": "stairs_east[1]",
+   "box_in_cell": [
+    10,
+    33,
+    42,
+    88
+   ],
+   "offset_from_cell": [
+    0,
+    -23
+   ],
+   "size": [
+    32,
+    55
+   ],
+   "layer": "floor"
+  },
+  "44": {
+   "name": "floor_roof",
+   "box_in_cell": [
+    10,
+    56,
+    42,
+    88
+   ],
+   "offset_from_cell": [
+    0,
+    0
+   ],
+   "size": [
+    32,
+    32
+   ],
+   "layer": "floor"
+  },
+  "45": {
+   "name": "partition_doors.Va",
+   "box_in_cell": [
+    20,
+    10,
+    32,
+    65
+   ],
+   "offset_from_cell": [
+    10,
+    -46
+   ],
+   "size": [
+    12,
+    55
+   ],
+   "layer": "ysort",
+   "sort_y": 9
+  },
+  "46": {
+   "name": "partition_doors.Vb",
+   "box_in_cell": [
+    20,
+    10,
+    32,
+    42
+   ],
+   "offset_from_cell": [
+    10,
+    -46
+   ],
+   "size": [
+    12,
+    32
+   ],
+   "layer": "ysort",
+   "sort_y": 33
+  },
+  "47": {
+   "name": "partition_doors.Ha",
+   "box_in_cell": [
+    10,
+    20,
+    42,
+    78
+   ],
+   "offset_from_cell": [
+    0,
+    -36
+   ],
+   "size": [
+    32,
+    58
+   ],
+   "layer": "ysort",
+   "sort_y": 22
+  },
+  "48": {
+   "name": "partition_doors.Hb",
+   "box_in_cell": [
+    10,
+    20,
+    42,
+    78
+   ],
+   "offset_from_cell": [
+    0,
+    -36
+   ],
+   "size": [
+    32,
+    58
+   ],
+   "layer": "ysort",
+   "sort_y": 22
+  },
+  "49": {
+   "name": "outer_multi.NES",
+   "box_in_cell": [
+    10,
+    10,
+    42,
+    88
+   ],
+   "offset_from_cell": [
+    0,
+    -46
+   ],
+   "size": [
+    32,
+    78
+   ],
+   "layer": "ysort",
+   "sort_y": 32
+  },
+  "50": {
+   "name": "outer_multi.NEW",
+   "box_in_cell": [
+    10,
+    10,
+    42,
+    88
+   ],
+   "offset_from_cell": [
+    0,
+    -46
+   ],
+   "size": [
+    32,
+    78
+   ],
+   "layer": "ysort",
+   "sort_y": 32
+  },
+  "51": {
+   "name": "outer_multi.NSW",
+   "box_in_cell": [
+    10,
+    10,
+    42,
+    88
+   ],
+   "offset_from_cell": [
+    0,
+    -46
+   ],
+   "size": [
+    32,
+    78
+   ],
+   "layer": "ysort",
+   "sort_y": 32
+  },
+  "52": {
+   "name": "outer_multi.ESW",
+   "box_in_cell": [
+    10,
+    10,
+    42,
+    88
+   ],
+   "offset_from_cell": [
+    0,
+    -46
+   ],
+   "size": [
+    32,
+    78
+   ],
+   "layer": "ysort",
+   "sort_y": 32
+  },
+  "53": {
+   "name": "outer_multi.NESW",
+   "box_in_cell": [
+    10,
+    10,
+    42,
+    88
+   ],
+   "offset_from_cell": [
+    0,
+    -46
+   ],
+   "size": [
+    32,
+    78
+   ],
+   "layer": "ysort",
+   "sort_y": 32
+  },
+  "54": {
+   "name": "outer_multi.NS",
+   "box_in_cell": [
+    10,
+    10,
+    42,
+    88
+   ],
+   "offset_from_cell": [
+    0,
+    -46
+   ],
+   "size": [
+    32,
+    78
+   ],
+   "layer": "ysort",
+   "sort_y": 32
+  },
+  "55": {
+   "name": "outer_multi.EW",
+   "box_in_cell": [
+    10,
+    10,
+    42,
+    88
+   ],
+   "offset_from_cell": [
+    0,
+    -46
+   ],
+   "size": [
+    32,
+    78
+   ],
+   "layer": "ysort",
+   "sort_y": 32
+  },
+  "56": {
+   "name": "slopes[0]",
+   "box_in_cell": [
+    10,
+    45,
+    42,
+    88
+   ],
+   "offset_from_cell": [
+    0,
+    -11
+   ],
+   "size": [
+    32,
+    43
+   ],
+   "layer": "floor"
+  },
+  "57": {
+   "name": "slopes[1]",
+   "box_in_cell": [
+    10,
+    33,
+    42,
+    88
+   ],
+   "offset_from_cell": [
+    0,
+    -23
+   ],
+   "size": [
+    32,
+    55
+   ],
+   "layer": "floor"
+  },
+  "58": {
+   "name": "slopes_east[0]",
+   "box_in_cell": [
+    10,
+    45,
+    42,
+    88
+   ],
+   "offset_from_cell": [
+    0,
+    -11
+   ],
+   "size": [
+    32,
+    43
+   ],
+   "layer": "floor"
+  },
+  "59": {
+   "name": "slopes_east[1]",
+   "box_in_cell": [
+    10,
+    33,
+    42,
+    88
+   ],
+   "offset_from_cell": [
+    0,
+    -23
+   ],
+   "size": [
+    32,
+    55
+   ],
+   "layer": "floor"
+  },
+  "60": {
+   "name": "roof.eaves.N",
+   "box_in_cell": [
+    0,
+    48,
+    52,
+    98
+   ],
+   "offset_from_cell": [
+    -10,
+    -8
+   ],
+   "size": [
+    52,
+    50
+   ],
+   "layer": "above"
+  },
+  "61": {
+   "name": "roof.eaves.E",
+   "box_in_cell": [
+    0,
+    23,
+    42,
+    98
+   ],
+   "offset_from_cell": [
+    -10,
+    -33
+   ],
+   "size": [
+    42,
+    75
+   ],
+   "layer": "above"
+  },
+  "62": {
+   "name": "roof.eaves.S",
+   "box_in_cell": [
+    0,
+    23,
+    52,
+    88
+   ],
+   "offset_from_cell": [
+    -10,
+    -33
+   ],
+   "size": [
+    52,
+    65
+   ],
+   "layer": "above"
+  },
+  "63": {
+   "name": "roof.eaves.W",
+   "box_in_cell": [
+    10,
+    23,
+    52,
+    98
+   ],
+   "offset_from_cell": [
+    0,
+    -33
+   ],
+   "size": [
+    42,
+    75
+   ],
+   "layer": "above"
+  },
+  "64": {
+   "name": "roof.hips.NE",
+   "box_in_cell": [
+    0,
+    48,
+    42,
+    98
+   ],
+   "offset_from_cell": [
+    -10,
+    -8
+   ],
+   "size": [
+    42,
+    50
+   ],
+   "layer": "above"
+  },
+  "65": {
+   "name": "roof.hips.SE",
+   "box_in_cell": [
+    0,
+    23,
+    42,
+    88
+   ],
+   "offset_from_cell": [
+    -10,
+    -33
+   ],
+   "size": [
+    42,
+    65
+   ],
+   "layer": "above"
+  },
+  "66": {
+   "name": "roof.hips.SW",
+   "box_in_cell": [
+    10,
+    23,
+    52,
+    88
+   ],
+   "offset_from_cell": [
+    0,
+    -33
+   ],
+   "size": [
+    42,
+    65
+   ],
+   "layer": "above"
+  },
+  "67": {
+   "name": "roof.hips.NW",
+   "box_in_cell": [
+    10,
+    48,
+    52,
+    98
+   ],
+   "offset_from_cell": [
+    0,
+    -8
+   ],
+   "size": [
+    42,
+    50
+   ],
+   "layer": "above"
+  },
+  "68": {
+   "name": "roof.valleys.NE",
+   "box_in_cell": [
+    0,
+    23,
+    52,
+    98
+   ],
+   "offset_from_cell": [
+    -10,
+    -33
+   ],
+   "size": [
+    52,
+    75
+   ],
+   "layer": "above"
+  },
+  "69": {
+   "name": "roof.valleys.SE",
+   "box_in_cell": [
+    0,
+    23,
+    52,
+    98
+   ],
+   "offset_from_cell": [
+    -10,
+    -33
+   ],
+   "size": [
+    52,
+    75
+   ],
+   "layer": "above"
+  },
+  "70": {
+   "name": "roof.valleys.SW",
+   "box_in_cell": [
+    0,
+    23,
+    52,
+    98
+   ],
+   "offset_from_cell": [
+    -10,
+    -33
+   ],
+   "size": [
+    52,
+    75
+   ],
+   "layer": "above"
+  },
+  "71": {
+   "name": "roof.valleys.NW",
+   "box_in_cell": [
+    0,
+    23,
+    52,
+    98
+   ],
+   "offset_from_cell": [
+    -10,
+    -33
+   ],
+   "size": [
+    52,
+    75
+   ],
+   "layer": "above"
+  },
+  "72": {
+   "name": "roof.ridges.EW",
+   "box_in_cell": [
+    0,
+    48,
+    52,
+    88
+   ],
+   "offset_from_cell": [
+    -10,
+    -8
+   ],
+   "size": [
+    52,
+    40
+   ],
+   "layer": "above"
+  },
+  "73": {
+   "name": "roof.ridges.NS",
+   "box_in_cell": [
+    10,
+    23,
+    42,
+    98
+   ],
+   "offset_from_cell": [
+    0,
+    -33
+   ],
+   "size": [
+    32,
+    75
+   ],
+   "layer": "above"
+  },
+  "74": {
+   "name": "roof.ends.E",
+   "box_in_cell": [
+    10,
+    48,
+    52,
+    88
+   ],
+   "offset_from_cell": [
+    0,
+    -8
+   ],
+   "size": [
+    42,
+    40
+   ],
+   "layer": "above"
+  },
+  "75": {
+   "name": "roof.ends.W",
+   "box_in_cell": [
+    0,
+    48,
+    42,
+    88
+   ],
+   "offset_from_cell": [
+    -10,
+    -8
+   ],
+   "size": [
+    42,
+    40
+   ],
+   "layer": "above"
+  },
+  "76": {
+   "name": "roof.ends.N",
+   "box_in_cell": [
+    10,
+    23,
+    42,
+    88
+   ],
+   "offset_from_cell": [
+    0,
+    -33
+   ],
+   "size": [
+    32,
+    65
+   ],
+   "layer": "above"
+  },
+  "77": {
+   "name": "roof.ends.S",
+   "box_in_cell": [
+    10,
+    48,
+    42,
+    98
+   ],
+   "offset_from_cell": [
+    0,
+    -8
+   ],
+   "size": [
+    32,
+    50
+   ],
+   "layer": "above"
+  },
+  "78": {
+   "name": "roof.pyramid",
+   "box_in_cell": [
+    10,
+    48,
+    42,
+    88
+   ],
+   "offset_from_cell": [
+    0,
+    -8
+   ],
+   "size": [
+    32,
+    40
+   ],
+   "layer": "above"
+  },
+  "79": {
+   "name": "roof.interior",
+   "box_in_cell": [
+    0,
+    23,
+    52,
+    98
+   ],
+   "offset_from_cell": [
+    -10,
+    -33
+   ],
+   "size": [
+    52,
+    75
+   ],
+   "layer": "above"
+  }
+ }
+}
